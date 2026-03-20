@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8" />
+<meta name="google" content="notranslate" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#020617" />
+<title>N1核心詞彙</title>
+<style>
+:root {
+
+  --primary: #5e6c77;
+  --primary-glow: transparent;
+
+  
+  --success: #7a8a6c;
+  --danger: #a67b7b;
+
+ 
+  --bg-dark: #1c1d1e;
+
+  
+  --card-glass: rgba(45, 48, 50, 0.4);
+
+  
+  --stroke: rgba(255, 255, 255, 0.03);
+
+  /* 文字 */
+  --text-main: #d1d4d6;
+  --text-dim: #70757a;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; outline: none; }
+
+body {
+  margin: 0;
+  color: var(--text-main);
+  font-family: 'PingFang TC', 'Noto Sans JP', 'Hiragino Mincho Pro', serif;
+  background: linear-gradient(180deg, #232526 0%, #1c1d1e 100%);
+  background-attachment: fixed;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.40;
+  background-image: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%202200%27%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%27sky%27%20x1%3D%270%27%20x2%3D%270%27%20y1%3D%270%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23d7ddd7%27%20stop-opacity%3D%270.05%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%238f978b%27%20stop-opacity%3D%270.02%27/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%27mount%27%20x1%3D%270%27%20x2%3D%270%27%20y1%3D%270%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%239da7a0%27%20stop-opacity%3D%270.28%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23657167%27%20stop-opacity%3D%270.18%27/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%27ground%27%20x1%3D%270%27%20x2%3D%270%27%20y1%3D%270%27%20y2%3D%271%27%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%236f7b6d%27%20stop-opacity%3D%270.18%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23445044%27%20stop-opacity%3D%270.10%27/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%0A%20%20%3C%21--%20soft%20mist%20--%3E%0A%20%20%3Crect%20width%3D%271200%27%20height%3D%272200%27%20fill%3D%27url%28%23sky%29%27/%3E%0A%20%20%3Cellipse%20cx%3D%27210%27%20cy%3D%27260%27%20rx%3D%27120%27%20ry%3D%2742%27%20fill%3D%27%23dcd7cf%27%20opacity%3D%270.07%27/%3E%0A%20%20%3Cellipse%20cx%3D%27990%27%20cy%3D%27320%27%20rx%3D%27135%27%20ry%3D%2745%27%20fill%3D%27%23dcd7cf%27%20opacity%3D%270.06%27/%3E%0A%20%20%3Cellipse%20cx%3D%27790%27%20cy%3D%27250%27%20rx%3D%2790%27%20ry%3D%2730%27%20fill%3D%27%23dcd7cf%27%20opacity%3D%270.05%27/%3E%0A%0A%20%20%3C%21--%20cartoon%20clouds%20--%3E%0A%20%20%3Cg%20opacity%3D%270.12%27%20fill%3D%27%23d9d3ca%27%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27165%27%20cy%3D%27230%27%20r%3D%2734%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27205%27%20cy%3D%27215%27%20r%3D%2724%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27235%27%20cy%3D%27234%27%20r%3D%2728%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%271005%27%20cy%3D%27286%27%20r%3D%2738%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%271050%27%20cy%3D%27268%27%20r%3D%2725%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%271086%27%20cy%3D%27290%27%20r%3D%2729%27/%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20Fuji%20--%3E%0A%20%20%3Cg%20transform%3D%27translate%280%2C1050%29%27%3E%0A%20%20%20%20%3Cpath%20d%3D%27M240%20400%20L600%2040%20L960%20400%20Z%27%20fill%3D%27url%28%23mount%29%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M520%20120%20L600%2040%20L680%20120%20L732%20174%20L468%20174%20Z%27%20fill%3D%27%23ece8e0%27%20opacity%3D%270.20%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M350%20395%20Q600%20320%20850%20395%27%20fill%3D%27none%27%20stroke%3D%27%23c9c1b7%27%20stroke-opacity%3D%270.10%27%20stroke-width%3D%276%27/%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20torii%20--%3E%0A%20%20%3Cg%20transform%3D%27translate%28150%2C1325%29%27%20opacity%3D%270.24%27%3E%0A%20%20%20%20%3Crect%20x%3D%2748%27%20y%3D%27122%27%20width%3D%2722%27%20height%3D%27220%27%20rx%3D%278%27%20fill%3D%27%238b6760%27/%3E%0A%20%20%20%20%3Crect%20x%3D%27208%27%20y%3D%27122%27%20width%3D%2722%27%20height%3D%27220%27%20rx%3D%278%27%20fill%3D%27%238b6760%27/%3E%0A%20%20%20%20%3Crect%20x%3D%2712%27%20y%3D%2795%27%20width%3D%27254%27%20height%3D%2724%27%20rx%3D%2712%27%20fill%3D%27%23927068%27/%3E%0A%20%20%20%20%3Crect%20x%3D%270%27%20y%3D%2770%27%20width%3D%27278%27%20height%3D%2718%27%20rx%3D%279%27%20fill%3D%27%23a8857a%27/%3E%0A%20%20%20%20%3Crect%20x%3D%2778%27%20y%3D%27145%27%20width%3D%27122%27%20height%3D%2714%27%20rx%3D%277%27%20fill%3D%27%2386655e%27/%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20garden%20ground%20--%3E%0A%20%20%3Cpath%20d%3D%27M0%201660%20C220%201540%2C%20420%201545%2C%20580%201605%20C760%201670%2C%20930%201670%2C%201200%201580%20L1200%202200%20L0%202200%20Z%27%20fill%3D%27url%28%23ground%29%27/%3E%0A%0A%20%20%3C%21--%20sand%20lines%20--%3E%0A%20%20%3Cg%20fill%3D%27none%27%20stroke%3D%27%23b4b0a8%27%20stroke-opacity%3D%270.10%27%20stroke-width%3D%274%27%3E%0A%20%20%20%20%3Cpath%20d%3D%27M40%201730%20C230%201690%2C%20420%201686%2C%20620%201724%20C830%201765%2C%201000%201760%2C%201180%201718%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M30%201790%20C240%201750%2C%20430%201744%2C%20630%201784%20C840%201826%2C%201010%201822%2C%201185%201778%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M25%201852%20C225%201814%2C%20420%201808%2C%20628%201846%20C840%201884%2C%201008%201880%2C%201182%201840%27/%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20stones%20--%3E%0A%20%20%3Cg%20opacity%3D%270.20%27%20fill%3D%27%23757d74%27%3E%0A%20%20%20%20%3Cellipse%20cx%3D%27255%27%20cy%3D%271796%27%20rx%3D%2792%27%20ry%3D%2742%27/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%27930%27%20cy%3D%271836%27%20rx%3D%27112%27%20ry%3D%2752%27/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%27690%27%20cy%3D%271890%27%20rx%3D%2762%27%20ry%3D%2728%27/%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20bamboo%20cluster%20--%3E%0A%20%20%3Cg%20transform%3D%27translate%28950%2C1330%29%27%20opacity%3D%270.26%27%3E%0A%20%20%20%20%3Cg%20stroke%3D%27%23809078%27%20stroke-linecap%3D%27round%27%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M40%200%20V560%27%20stroke-width%3D%2710%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M82%2038%20V560%27%20stroke-width%3D%2710%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M124%2078%20V560%27%20stroke-width%3D%2710%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M18%2096%20V560%27%20stroke-width%3D%2710%27/%3E%0A%20%20%20%20%3C/g%3E%0A%20%20%20%20%3Cg%20stroke%3D%27%2395a38a%27%20stroke-linecap%3D%27round%27%20stroke-width%3D%276%27%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M40%20108%20h10%27/%3E%3Cpath%20d%3D%27M40%20214%20h10%27/%3E%3Cpath%20d%3D%27M40%20320%20h10%27/%3E%3Cpath%20d%3D%27M40%20426%20h10%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M82%20144%20h10%27/%3E%3Cpath%20d%3D%27M82%20250%20h10%27/%3E%3Cpath%20d%3D%27M82%20356%20h10%27/%3E%3Cpath%20d%3D%27M82%20462%20h10%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M124%20182%20h10%27/%3E%3Cpath%20d%3D%27M124%20288%20h10%27/%3E%3Cpath%20d%3D%27M124%20394%20h10%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M18%20240%20h10%27/%3E%3Cpath%20d%3D%27M18%20346%20h10%27/%3E%3Cpath%20d%3D%27M18%20452%20h10%27/%3E%0A%20%20%20%20%3C/g%3E%0A%20%20%20%20%3Cg%20fill%3D%27none%27%20stroke%3D%27%23a9b69e%27%20stroke-linecap%3D%27round%27%20opacity%3D%270.95%27%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M40%20150%20C0%20120%20-18%2092%20-38%2048%27%20stroke-width%3D%276%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M40%20218%20C76%20190%2099%20164%20125%20122%27%20stroke-width%3D%276%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M82%20245%20C46%20216%2024%20194%20-8%20152%27%20stroke-width%3D%276%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M82%20308%20C124%20284%20150%20256%20180%20214%27%20stroke-width%3D%276%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M124%20280%20C92%20252%2072%20230%2044%20190%27%20stroke-width%3D%276%27/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%27M18%20340%20C-18%20314%20-44%20286%20-70%20246%27%20stroke-width%3D%276%27/%3E%0A%20%20%20%20%3C/g%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20sakura%20petals%20--%3E%0A%20%20%3Cg%20fill%3D%27%23d9c7c9%27%20opacity%3D%270.12%27%3E%0A%20%20%20%20%3Cpath%20d%3D%27M240%20760%20c12%20-15%2028%20-15%2040%200%20c-12%2014%20-28%2014%20-40%200z%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M300%20700%20c10%20-12%2024%20-12%2034%200%20c-10%2011%20-24%2011%20-34%200z%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M900%20820%20c12%20-15%2028%20-15%2040%200%20c-12%2014%20-28%2014%20-40%200z%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M980%20760%20c10%20-12%2024%20-12%2034%200%20c-10%2011%20-24%2011%20-34%200z%27/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+button, input { font: inherit; }
+button { appearance:none; }
+
+.app { width: 100%; max-width: 500px; margin: 0 auto; padding: 16px; position: relative; z-index: 1; }
+
+/* 頂部導航 */
+.topbar { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(12px); padding: 10px 0; margin-bottom: 20px; }
+.chips { display: flex; gap: 8px; background: rgba(0,0,0,0.3); padding: 4px; border-radius: 16px; border: 1px solid var(--stroke); }
+.chip { flex: 1; border: none; background: transparent; color: var(--text-dim); padding: 10px; border-radius: 12px; font-weight: 700; font-size: 13px; cursor: pointer; transition: 0.3s; }
+.chip.active { background: var(--primary); color: white; box-shadow: 0 4px 12px var(--primary-glow); }
+
+.statsRow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.miniStat {
+  background: rgba(60,63,65,0.65);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 10px;
+  text-align: center;
+}
+.miniStat .num {
+  font-size: 22px;
+  font-weight: 800;
+  color: #f0ebe3;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.45);
+}
+.miniStat .label {
+  font-size: 12px;
+  color: #b7babd;
+}
+
+/* 進度條 */
+.progressWrap { height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden; margin-top: 12px; }
+.progressBar { height: 100%; width: 0%; background: linear-gradient(90deg, #66785f 0%, #7b8d70 38%, #8ea083 52%, #7b8d70 66%, #66785f 100%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.03); transition: width 0.6s ease; }
+@keyframes shimmer { 0% { opacity: 1; } 100% { opacity: 1; } }
+
+/* 卡片主體 */
+.cardShell { perspective: 2000px; margin: 20px 0; min-height: 400px; }
+.flipCard { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.1); min-height: 400px;}
+.flipCard.flipped { transform: rotateY(180deg); }
+.face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  border: 1px solid var(--stroke);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0.008)),
+    repeating-linear-gradient(
+      90deg,
+      rgba(154, 144, 118, 0.035) 0px,
+      rgba(154, 144, 118, 0.035) 2px,
+      rgba(0,0,0,0) 2px,
+      rgba(0,0,0,0) 18px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(123, 112, 88, 0.02) 0px,
+      rgba(123, 112, 88, 0.02) 1px,
+      rgba(0,0,0,0) 1px,
+      rgba(0,0,0,0) 14px
+    ),
+    linear-gradient(135deg, rgba(117,103,79,0.05), rgba(57,61,58,0.03)),
+    var(--card-glass);
+  backdrop-filter: blur(30px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+.face.back { transform: rotateY(180deg); }
+
+.word {
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  background: linear-gradient(to bottom, #fff, #a1a1a1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  width: 100%;
+  line-height: 1.45;
+  word-break: break-word;
+}
+.reading { font-size: 20px; color: var(--primary); font-weight: 600; margin-top: 10px; }
+.meaningBox { width: 100%; font-size: 18px; margin-top: 10px; font-weight: 700; text-align: center; }
+.exampleBox { width: 100%; background: rgba(255,255,255,0.03); padding: 15px; border-radius: 20px; font-size: 15px; line-height: 1.6; border-left: 3px solid var(--primary); margin-top: 15px; overflow-y: auto; max-height: 180px;}
+.metaPill { position:absolute; top:18px; left:18px; background:rgba(255,255,255,0.05); border:1px solid var(--stroke); color:var(--text-dim); border-radius:12px; padding:6px 10px; font-size:12px; }
+.emptyCardText { font-size: 18px; color: var(--text-dim); text-align: center; line-height: 1.7; }
+
+/* 按鈕與底部控制面板 */
+.sectionTitle {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-dim);
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  opacity: 0.8;
+}
+.panel { background: var(--card-glass); border: 1px solid var(--stroke); border-radius: 28px; padding: 20px; margin-bottom: 16px; }
+
+.primaryBtn { width: 100%; height: 60px; background: #fff; color: #000; border:none; border-radius: 18px; font-size: 18px; font-weight: 800; cursor: pointer; transition: 0.2s; }
+.primaryBtn:active { transform: scale(0.97); }
+
+.rateGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rateBtn { border:none; height: 56px; border-radius: 18px; font-weight: 800; color: #fff; cursor: pointer; }
+.rateBtn.again { background: var(--danger); }
+.rateBtn.good { background: var(--success); }
+
+.summaryGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.summaryBox { background: rgba(255,255,255,0.03); border: 1px solid var(--stroke); border-radius: 16px; padding: 12px; text-align: center; }
+.summaryBox .num { font-size: 20px; font-weight: 800; color: #fff; }
+.summaryBox .label { font-size: 11px; color: var(--text-dim); margin-top: 4px; }
+
+.actionGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+.ghostBtn { background: rgba(255,255,255,0.028); border: 1px solid rgba(255,255,255,0.05); color: #d8d4ce; padding: 12px; border-radius: 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.ghostBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 彈窗樣式 */
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.8); backdrop-filter: blur(10px); display: none; z-index: 1000; align-items: flex-end; }
+.overlay.show { display: flex; }
+.sheet { width: 100%; max-height: 80vh; background: linear-gradient(180deg, rgba(39,42,43,0.98) 0%, rgba(29,30,31,0.99) 100%); border-radius: 28px 28px 0 0; padding: 24px; overflow-y: auto; border-top: 1px solid var(--stroke); box-shadow: 0 -12px 40px rgba(0,0,0,0.35); }
+.item { background: rgba(255,255,255,0.035); padding: 15px; border-radius: 15px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,0.04); }
+.itemMeta { color: var(--text-dim); font-size: 12px; margin-top: 6px; line-height: 1.6; }
+.empty { background: rgba(255,255,255,0.05); padding: 18px; border-radius: 15px; color: var(--text-dim); text-align: center; }
+.speakIcon { background: var(--primary); border: none; color: white; width: 44px; height: 44px; border-radius: 50%; font-size: 18px; cursor: pointer; margin-top: 10px;}
+.searchInput { width:100%; padding:15px; border-radius:12px; background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.05); color: var(--text-main); margin-bottom:15px; }
+
+@media (max-width: 480px) {
+  .word { font-size: 32px; }
+  .cardShell { min-height: 380px; }
+}
+
+h3 { font-weight: 500; letter-spacing: 0.08em; color: #d7d2ca; }
+
+
+.face::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 18% 14%, rgba(220,205,176,0.06), transparent 18%),
+    radial-gradient(circle at 82% 84%, rgba(196,184,156,0.05), transparent 20%),
+    linear-gradient(180deg, rgba(255,255,255,0.04), transparent 18%),
+    linear-gradient(90deg, rgba(196,176,132,0.04), transparent 14%, transparent 86%, rgba(196,176,132,0.04));
+  opacity:0.9;
+}
+
+.face::after{
+  content:"";
+  position:absolute;
+  inset:10px;
+  border-radius:14px;
+  pointer-events:none;
+  border:1px solid rgba(219,204,171,0.05);
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.015),
+    inset 0 20px 30px rgba(255,255,255,0.01);
+}
+
+.metaPill{
+  background: rgba(88, 84, 72, 0.35) !important;
+  border: 1px solid rgba(220, 207, 178, 0.06) !important;
+  color: #b8b1a3 !important;
+}
+
+.exampleBox{
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.018), rgba(255,255,255,0.006)),
+    repeating-linear-gradient(
+      90deg,
+      rgba(151,139,112,0.018) 0px,
+      rgba(151,139,112,0.018) 2px,
+      rgba(0,0,0,0) 2px,
+      rgba(0,0,0,0) 16px
+    ),
+    rgba(255,255,255,0.02) !important;
+  border-left: 3px solid rgba(143, 154, 124, 0.75) !important;
+  border-top: 1px solid rgba(255,255,255,0.025);
+  border-right: 1px solid rgba(255,255,255,0.02);
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+}
+
+.panel{
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.018), rgba(255,255,255,0.005)),
+    var(--card-glass) !important;
+}
+
+.speakIcon{
+  background: rgba(112, 125, 132, 0.86) !important;
+  border: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+
+html, body { overscroll-behavior-y: none; }
+.notranslate { translate: no; }
+
+.exampleBox {
+  -webkit-overflow-scrolling: touch !important;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+
+#backExamples, #backExamples * {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.word, .reading, .meaningBox, .exampleBox, .metaPill {
+  -webkit-touch-callout: none;
+}
+
+
+.pageJumpRow, .filterRow { display:grid; grid-template-columns: 1fr auto; gap:10px; margin-bottom:12px; }
+.compactInput, .compactSelect {
+  width:100%;
+  padding:12px 14px;
+  border-radius:12px;
+  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255,255,255,0.05);
+  color: var(--text-main);
+}
+.badgePill {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 12px;
+  border-radius:999px;
+  background: rgba(122,138,108,0.18);
+  border:1px solid rgba(122,138,108,0.35);
+  color:#dfe6d8;
+  font-size:12px;
+  font-weight:700;
+}
+.badgeMuted {
+  background: rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.06);
+  color: var(--text-dim);
+}
+.goalRow {
+  display:grid;
+  grid-template-columns: 1fr auto;
+  gap:10px;
+  margin-top:12px;
+}
+.historyCard {
+  background: rgba(255,255,255,0.035);
+  border:1px solid rgba(255,255,255,0.04);
+  border-radius:16px;
+  padding:14px;
+  margin-bottom:10px;
+}
+.historyTop {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:8px;
+}
+.historyDate {
+  font-weight:700;
+  color:#ddd8cf;
+}
+.historyMeta {
+  color: var(--text-dim);
+  font-size:12px;
+  line-height:1.7;
+}
+.inlineHint {
+  color: var(--text-dim);
+  font-size:12px;
+  margin: 4px 0 12px;
+}
+
+
+.goalBanner{
+ position:sticky;
+ top:0;
+ z-index:200;
+ text-align:center;
+ padding:10px 12px;
+ font-weight:700;
+ letter-spacing:1px;
+ background:linear-gradient(90deg,#c9b46b,#e6d38a,#c9b46b);
+ color:#3a3320;
+ border-bottom:1px solid rgba(0,0,0,0.2);
+ display:none;
+ box-shadow:0 4px 20px rgba(0,0,0,0.35);
+}
+.goalBanner.show{
+ display:block;
+}
+.badgePill{
+ background:linear-gradient(135deg,#d6c06b,#f2e29b);
+ color:#3a3320;
+ border:1px solid rgba(0,0,0,0.25);
+ font-weight:800;
+}
+
+</style>
+</head>
+<body>
+<div id="goalBanner" class="goalBanner">🏅 今日達成目標！你真的是太棒啦～</div>
+
+<div class="app">
+  <div class="topbar">
+    <div class="chips">
+      <button class="chip active" data-filter="due">今日學習</button>
+      <button class="chip" data-filter="all">全部</button>
+      <button class="chip" data-filter="review">還不會</button>
+      <button class="chip" data-filter="star">收藏</button>
+    </div>
+    <div class="statsRow">
+      <div class="miniStat"><div class="num" id="dueCount">0</div><div class="label">今日待練</div></div>
+      <div class="miniStat"><div class="num" id="visibleCount">0</div><div class="label">目前清單</div></div>
+      <div class="miniStat"><div class="num" id="streakCount">0</div><div class="label">還不會</div></div>
+    </div>
+    <div id="topGoalBadge" style="margin-top:10px;"></div>
+    <div class="progressWrap"><div class="progressBar" id="progressBar"></div></div>
+  </div>
+
+  <div class="cardShell">
+    <div id="flipCard" class="flipCard">
+      <div class="face front">
+        <div class="metaPill" id="frontMeta">第 1 張</div>
+        <div id="frontWord" class="word" lang="ja" translate="no">載入中...</div>
+        <div id="frontReading" class="reading" lang="ja" translate="no"></div>
+        <button class="speakIcon" id="ttsBtn" onclick="event.stopPropagation(); speakCurrent();">🔊</button>
+      </div>
+      <div class="face back">
+        <div class="metaPill" id="backMeta">第 1 張</div>
+        <div id="backWord" class="word" style="font-size: 24px;" lang="ja" translate="no"></div>
+        <div id="backMeaning" class="meaningBox" translate="no"></div>
+        <div id="backExamples" class="exampleBox" translate="no"></div>
+        <button class="speakIcon" id="ttsBtnBack" onclick="event.stopPropagation(); speakCurrent();">🔊</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <button id="mainBtn" class="primaryBtn">顯示解釋</button>
+    <div id="rateGrid" class="rateGrid" style="display:none;">
+      <button class="rateBtn again" data-rate="again">❌ 還不會</button>
+      <button class="rateBtn good" data-rate="good">✅ 記住了</button>
+    </div>
+    <div class="actionGrid" style="margin-top: 12px;">
+      <button class="ghostBtn" id="prevBtn">上一張</button>
+      <button id="starBtn" class="ghostBtn">收藏</button>
+      <button class="ghostBtn" id="nextBtn">下一張</button>
+    </div>
+    <button id="challengeBtn" onclick="extendTodayQueue(5)" class="primaryBtn" style="margin-top:12px; width:100%; display:none; background:#d8bf67; color:#2f2818;">繼續挑戰</button>
+  </div>
+
+  <div class="panel">
+    <div class="sectionTitle">數據與工具</div>
+    <div class="summaryGrid">
+      <div class="summaryBox"><div class="num" id="todaySeen">0</div><div class="label">今日練習</div></div>
+      <div class="summaryBox"><div class="num" id="todayGood">0</div><div class="label">今日記住</div></div>
+    </div>
+    <div class="summaryGrid" style="margin-top:10px;">
+      <div class="summaryBox"><div class="num" id="statLearned">0</div><div class="label">已學過</div></div>
+      <div class="summaryBox"><div class="num" id="statMastered">0</div><div class="label">較熟悉</div></div>
+      <div class="summaryBox"><div class="num" id="statLearning">0</div><div class="label">學習中</div></div>
+      <div class="summaryBox"><div class="num" id="statUnseen">0</div><div class="label">未學</div></div>
+    </div>
+    <div class="summaryGrid" style="margin-top:10px;">
+      <div class="summaryBox"><div class="num" id="statStreak">0</div><div class="label">連續天數</div></div>
+      <div class="summaryBox"><div class="num" id="statTotal">0</div><div class="label">總單字</div></div>
+    </div>
+    <div class="actionGrid">
+      <button class="ghostBtn" id="searchOpenBtn">🔍 搜尋</button>
+      <button class="ghostBtn" id="dateOpenBtn">📅 紀錄</button>
+      <button class="ghostBtn" id="resetBtn">⚙️ 重設</button>
+    </div>
+  </div>
+</div>
+
+<div id="searchOverlay" class="overlay">
+  <div class="sheet">
+    <div style="display:flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+        <h3 style="margin:0">搜尋單字</h3>
+        <button class="ghostBtn" data-close="searchOverlay">關閉</button>
+    </div>
+    <div class="pageJumpRow">
+      <input type="number" id="pageJumpInput" class="compactInput" placeholder="輸入頁碼，例如 100" min="1" />
+      <button class="ghostBtn" id="pageJumpBtn">跳頁</button>
+    </div>
+    <div class="filterRow" style="grid-template-columns: 1fr auto auto;">
+      <select id="kanaFilterSelect" class="compactSelect">
+        <option value="">依開頭字分類（全部）</option>
+      </select>
+      <button class="ghostBtn" id="kanaJumpBtn" style="white-space:nowrap; min-width:88px;">跳到該行</button>
+      <button class="ghostBtn" id="clearKanaBtn">清除</button>
+    </div>
+    <input type="text" id="searchInput" class="searchInput" placeholder="輸入關鍵字..." />
+    <div class="inlineHint">可用關鍵字、頁碼跳轉，或用開頭字下拉選單篩選。</div>
+    <div id="searchList"></div>
+  </div>
+</div>
+
+<div id="dateOverlay" class="overlay">
+  <div class="sheet">
+    <div style="display:flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+        <h3 style="margin:0">日期紀錄</h3>
+        <button class="ghostBtn" data-close="dateOverlay">關閉</button>
+    </div>
+
+    <div id="todayGoalBadge" style="margin: 8px 0 12px;"></div>
+    <div id="dateHistory"></div>
+  </div>
+</div>
+
+<script>
+const cards = [
+  {"page":88,"word":"あいそう【愛想】","reading":"あいそう","meaning":"【愛想】","examples":["◆ お酒ばかり飲む夫に愛想を盡かした妻は、離婚した。「厭煩」","◆ あの店員は愛想がよい。「招待」","◆ 愛想を言う。「客套話」","◆ 愛想がない。「親切」","◆ おーい、お愛想。「結帳」"]},{"page":88,"word":"あいだがら【間柄】","reading":"あいだがら","meaning":"【間柄】","examples":["◆ 林先生と山田さんは、師弟の間柄だそうです。「關系」"]},{"page":88,"word":"あえて【敢えて】","reading":"あえて","meaning":"【敢えて】","examples":["◆ あなたの將來のために、あえて忠告します。「特意、勉強」","◆ どうしても行きたいなら、私はあえて反対しない。「並不」"]},{"page":88,"word":"あくどい","reading":"あくどい","meaning":"","examples":["◆ あの男のあくどいやり方に泣かされた人も多い。「太過火、惡毒」","◆ 色があくどい、味があくどい。「過豔、太膩」"]},{"page":88,"word":"あざ【痣】","reading":"あざ","meaning":"【痣】","examples":["◆ 私は生まれながらに、左手に小さなあざがあります。"]},{"page":88,"word":"あさましい【淺ましい】","reading":"あさましい","meaning":"【淺ましい】","examples":["◆ 祖父が亡くなったとたん、遺産をめぐってあさましい爭いが始まった。「卑鄙、可恥」"]},{"page":88,"word":"あざむく【欺く】","reading":"あざむく","meaning":"【欺く】","examples":["◆ 敵を欺くために、一度退卻するふりをした。「欺騙」","◆ 花をあざむく器量。「賽過」"]},{"page":88,"word":"あざわらう【嘲笑】","reading":"あざわらう","meaning":"【嘲笑】","examples":["◆ 助けを求めにきた人を、何もせずあざわらっていたあの男はひどい。"]},{"page":88,"word":"あせる【焦る】","reading":"あせる","meaning":"【焦る】","examples":["◆ 朝寢坊をしたので焦って出かけた。「急躁、著急」"]},{"page":88,"word":"あせる【褪せる】","reading":"あせる","meaning":"【褪せる】","examples":["◆ 何度も洗濯したのでＴシャツの色が褪せた。「褪色」"]},{"page":88,"word":"あっけない","reading":"あっけない","meaning":"","examples":["◆ 有名な大學の試験だから、難しいと思ったが、あっけないほどやさしかった。「太簡單、沒意思」"]},{"page":88,"word":"あつらえる【誂える】","reading":"あつらえる","meaning":"【誂える】","examples":["◆ 兄は、既成服に合わない體形なので、服をあつらえている。「訂做」"]},{"page":88,"word":"あとまわし【後回し】","reading":"あとまわし","meaning":"【後回し】","examples":["◆ 彼は自分のことを後回しにしても、他の人を助けるような人だ。「推遲、緩辦」"]},{"page":88,"word":"あべこべ","reading":"あべこべ","meaning":"","examples":["◆ 道を曲がるのを間違えたらしく、あべこべの方向へ行ってしまった。「相反、顛倒」"]},{"page":88,"word":"あやつる【操る】","reading":"あやつる","meaning":"【操る】","examples":["◆ 彼女が橫領したのは、陰で誰かに操られたからに違いない。「操縱」"]},{"page":88,"word":"あやうむ【危ぶむ】","reading":"あやうむ","meaning":"【危ぶむ】","examples":["◆ 連難した船の行方は、いまだに分からず、乗組員の生存が危ぶまれている。「認為危險」"]},{"page":88,"word":"あやふや","reading":"あやふや","meaning":"","examples":["◆ 彼のあやふやな態度に、彼女は激怒した。「含糊」"]},{"page":89,"word":"あやまち【過ち】","reading":"あやまち","meaning":"【過ち】","examples":["◆ 誰でも若い時は、過ちの一つや二つはおかす。「過錯」"]},{"page":89,"word":"あらかじめ【予め】","reading":"あらかじめ","meaning":"【予め】","examples":["◆ あらかじめ必要なものをメモして行くと、無駄な買物をしない。「預先、事先」"]},{"page":89,"word":"あらっぽい【粗っぽい、荒っぽい】","reading":"あらっぽい","meaning":"【粗っぽい、荒っぽい】","examples":["◆ 彼はあらっぽい性格に見えますが、実は優しい人なんです。「粗暴、粗野」"]},{"page":89,"word":"ありさま【有様】","reading":"ありさま","meaning":"【有様】","examples":["◆ 田中君は、彼女に振られてからというもの、食事も喉を通らない有様だ。「狀態」"]},{"page":89,"word":"ありのまま","reading":"ありのまま","meaning":"","examples":["◆ ありのままの私を認めてくれる人と結婚したいと思っている。「老實、坦白」"]},{"page":89,"word":"ありふれる【有り觸れる】","reading":"ありふれる","meaning":"【有り觸れる】","examples":["◆ 親友の結婚祝いだから、ありふれた品ではなく、特別なものを贈りたい。「通常的、不稀奇的」"]},{"page":89,"word":"あんじ【暗示】","reading":"あんじ","meaning":"【暗示】","examples":["◆ この絵の曲線は、人間の叫びを暗示しているそうだ。「暗示、示意」"]},{"page":89,"word":"あんずる【案じる】","reading":"あんずる","meaning":"【案じる】","examples":["◆ 畑を荒らす野生の猿捕まえようと、一計を案じた。「(=あんずる)思考、想出一條辦法」","◆ 事の成り行きを案じる。「掛念、擔心」"]},{"page":89,"word":"あんのじょう【案の定】","reading":"あんのじょう","meaning":"【案の定】","examples":["◆ 連休中の新幹線は、案の定、込んでいた。「果然、果如所料」"]},{"page":89,"word":"いいかげん【いい加減】","reading":"いいかげん","meaning":"【いい加減】","examples":["◆ ちょうどいいかげんの溫度。／いいかげんにしなさい、と母親は子どもをしかった。「適當、適可而止」","◆ 彼はいいかげんな男だ。／僕の英語はいいかげんなものだ。「敷衍、不負責任、馬馬虎虎」","◆ もういいかげん酔った。「十分、很」"]},{"page":89,"word":"いいわけ【言い訳】","reading":"いいわけ","meaning":"【言い訳】","examples":["◆ あなたが言っていることは、言い訳にならない。「辯解」","◆ 言い訳の手紙を出す。道歉"]},{"page":89,"word":"いかに【如何に】","reading":"いかに","meaning":"【如何に】","examples":["◆ いかに熱弁をふるっても、彼に賛同する人はいなかった。「(いかに…ても)無論」"]},{"page":89,"word":"いかにも","reading":"いかにも","meaning":"","examples":["◆ いかにも、おっしゃるとおりです。彼はいかにも優等生のタイプだ。「果然」"]},{"page":89,"word":"いき【粋】","reading":"いき","meaning":"【粋】","examples":["◆ 小林さんは、なかなか粋な人だ。「瀟灑、帥」"]},{"page":89,"word":"いきがい【生甲斐】","reading":"いきがい","meaning":"【生甲斐】","examples":["◆ 彼から仕事をとりあげたら、生きがいがなくなってしまうだろう。「人生的意義」"]},{"page":89,"word":"いきごむ【意気込む】","reading":"いきごむ","meaning":"【意気込む】","examples":["◆ 山下さんを説得しようと、意気込んで訪ねたのに、留守だった。「興致勃勃」"]},{"page":89,"word":"いくた【幾多】","reading":"いくた","meaning":"【幾多】","examples":["◆ 父は、幾多の困難をのりこえて、會社を大きくしてきたそうだ。「許多」"]},{"page":89,"word":"いじる【弄る】","reading":"いじる","meaning":"【弄る】","examples":["◆ 彼女は、話しながら髪の毛をいじる癖がある。「撥弄、擺弄」","◆ 人事をやたらにいじる。「隨便改動」"]},{"page":89,"word":"いぜん【依然】","reading":"いぜん","meaning":"【依然】","examples":["◆ 彼には遅刻しないよう、何度も注意したが、依然として改まらない。「仍然」"]},{"page":90,"word":"いっそう【至って】","reading":"いっそう","meaning":"【至って】","examples":["◆ いたってのんきな弟は、よく宿題を忘れる。「甚、極」"]},{"page":90,"word":"いちがいに【一概に】","reading":"いちがいに","meaning":"【一概に】","examples":["◆ 田舎は住みやすいと言うが、一概にそうとも言いきれない。「一概、一律」"]},{"page":90,"word":"いちどき【一同】","reading":"いちどき","meaning":"【一同】","examples":["◆ 社の発展のために、社員一同、力を合わせて頑張っている。「全體」"]},{"page":90,"word":"いちもく【一目】","reading":"いちもく","meaning":"【一目】","examples":["◆ グラフに表すと、結果は一目然然だ。「一目瞭然」","◆ 彼女の才能は誰もが一目置く。「讓步、自認遜色」"]},{"page":90,"word":"いちよう【一様】","reading":"いちよう","meaning":"【一様】","examples":["◆ 社長の言葉に、みな一様にうなずいた。「同樣」"]},{"page":90,"word":"いちりつ【一律】","reading":"いちりつ","meaning":"【一律】","examples":["◆ 全社員一律２パーセントの昇給が決定した。「一律」"]},{"page":90,"word":"いちれん【一連】","reading":"いちれん","meaning":"【一連】","examples":["◆ 一連の問題解決にむけて、話し合いが行われている。「一連串」"]},{"page":90,"word":"いっかつ【一括】","reading":"いっかつ","meaning":"【一括】","examples":["◆ 時間がないので、三つの議案を一括して審議する。「總匯、一包在內」","◆ 一括払い「一次性付款」"]},{"page":90,"word":"いっき【一気】","reading":"いっき","meaning":"【一気】","examples":["◆ 田辺君が鍛えている彼は、120段の階段を一気にかけ上がった。「一口氣、一下子」"]},{"page":90,"word":"いっきょに【一挙に】","reading":"いっきょに","meaning":"【一挙に】","examples":["◆ 作品を一挙に完成させる。「一舉、一下子」"]},{"page":90,"word":"いっしん【一心】","reading":"いっしん","meaning":"【一心】","examples":["◆ 母は、息子の無事を一心に祈った。「一心一意」"]},{"page":90,"word":"いっそ","reading":"いっそ","meaning":"","examples":["◆ 毎月、こんなに高い家賃を払うのなら、いっそのことマンションでも買おうか。「索性、倒不如」"]},{"page":90,"word":"いっぺん【一変】","reading":"いっぺん","meaning":"【一変】","examples":["◆ 彼の言葉で、その場の雰囲気が一変した。「突然改變」"]},{"page":90,"word":"いと【意図】","reading":"いと","meaning":"【意図】","examples":["◆ 著者の意図がよく分からない本だった。「意圖」"]},{"page":90,"word":"いびき【鼾】","reading":"いびき","meaning":"【鼾】","examples":["◆ 昨夜は、同室の原田さんのいびきがうるさくて、眠れなかった。「打呼嚕」"]},{"page":90,"word":"いまさら【今更】","reading":"いまさら","meaning":"【今更】","examples":["◆ いまさら謝られても、もう遅い。「現在才、事到如今」"]},{"page":90,"word":"いまだ【未だ】","reading":"いまだ","meaning":"【未だ】","examples":["◆ もう12月だというのに、私はいまだに志望校を決めていない。「尚未、仍然」"]},{"page":90,"word":"いやいや【嫌々】","reading":"いやいや","meaning":"【嫌々】","examples":["◆ 上司からの依頼なので、その會合にいやいや參加した。「勉勉強強」"]},{"page":90,"word":"いやに","reading":"いやに","meaning":"","examples":["◆ 山中さんは、今日に限って、いやにおとなしい。「太、非常、過於」"]},{"page":90,"word":"いんき【陰気】","reading":"いんき","meaning":"【陰気】","examples":["◆ 彼女は美人だが、陰気な性格だ。「憂鬱、鬱悶」"]},{"page":90,"word":"うけとめる【受け止める】","reading":"うけとめる","meaning":"【受け止める】","examples":["◆ キャッチャーは、ピッチャーが投げた鋭い変化球を受け止めた。「擋住」","◆ 私の気持ちを受け止めてくださったのは先生だけです。「理解」"]},{"page":91,"word":"うちあける【打ち明ける】","reading":"うちあける","meaning":"【打ち明ける】","examples":["◆ 妻に転職したいと打ち明けたところ、賛成してくれた。「坦率說出，毫不隱瞞地說出」"]},{"page":91,"word":"うちきる【打ち切る】","reading":"うちきる","meaning":"【打ち切る】","examples":["◆ 発掘調査は、昨日で打ち切られた。「停止、截止」"]},{"page":91,"word":"うちこむ【打ち込む】","reading":"うちこむ","meaning":"【打ち込む】","examples":["◆ 相手のコートへ、球を強く打ち込んだ。「打入」","◆ 仕事に打ち込んでいる。「專心致志、全神貫注、迷戀」"]},{"page":91,"word":"うちわけ【內訳】","reading":"うちわけ","meaning":"【內訳】","examples":["◆ 出張費の內訳を説明した。「詳細內容、明細」"]},{"page":91,"word":"うっとうしい【鬱陶しい】","reading":"うっとうしい","meaning":"【鬱陶しい】","examples":["◆ 雨が多く、うっとうしい天気が続いている。「陰鬱、沉悶」"]},{"page":91,"word":"うつむく【俯く】","reading":"うつむく","meaning":"【俯く】","examples":["◆ 恥ずかしかったので、彼女はずっとうつむいていた。「低頭」"]},{"page":91,"word":"うつろ【虛ろ】","reading":"うつろ","meaning":"【虛ろ】","examples":["◆ 何を考えているのか、高橋さんの瞳は、ぼんやりとうつろだった。「空虛、發呆」"]},{"page":91,"word":"うつわ【器】","reading":"うつわ","meaning":"【器】","examples":["◆ 料理を器に盛る。「容器」","◆ 彼は全員をまとめるリーダーの器ではない。「才幹、人オ」"]},{"page":91,"word":"うでまえ【腕前】","reading":"うでまえ","meaning":"【腕前】","examples":["◆ たいした腕前だ。／結婚して３年もたつと、料理の腕前も上がる。「本領、手藝」"]},{"page":91,"word":"うぬぼれ【己惚れ】","reading":"うぬぼれ","meaning":"【己惚れ】","examples":["◆ ちやほやされて育った彼は、うぬぼれが強い。／彼女は美人だとうぬぼれている。「驕傲、自負」"]},{"page":91,"word":"うまれつき【生まれつき】","reading":"うまれつき","meaning":"【生まれつき】","examples":["◆ 彼女がそれにても優しいのは生まれつきの性格だ。「天性、天生」"]},{"page":91,"word":"うるおう【潤う】","reading":"うるおう","meaning":"【潤う】","examples":["◆ 畑が雨で潤った。「濕潤」","◆ 臨時収入で懐が潤った。「寬裕、補益」"]},{"page":91,"word":"うわまわる【上回る】","reading":"うわまわる","meaning":"【上回る】","examples":["◆ 今月の売上は、先月を大幅に上回っている。「超出、越出」"]},{"page":91,"word":"うんざり","reading":"うんざり","meaning":"","examples":["◆ 食べすぎたので、料理を見ただけでうんざりする。「厭煩、厭煩」"]},{"page":91,"word":"うんよう【運用】","reading":"うんよう","meaning":"【運用】","examples":["◆ 資産の運用を誤ると會社の経営が危なくなる。「運用」"]},{"page":91,"word":"えんかつ【円滑】","reading":"えんかつ","meaning":"【円滑】","examples":["◆ 交渉が円滑に進んで安心した。「圓滿、順利」"]},{"page":91,"word":"えんきょく【婉曲】","reading":"えんきょく","meaning":"【婉曲】","examples":["◆ 日本語の婉曲な言い回しには、苦労する。「婉轉、委婉」"]},{"page":91,"word":"えんまん【円満】","reading":"えんまん","meaning":"【円満】","examples":["◆ 紛爭が円満に解決することを祈っている。「圓滿、美滿」"]},{"page":91,"word":"おいこむ【追い込む】","reading":"おいこむ","meaning":"【追い込む】","examples":["◆ 彼女を自殺に追い込んだ原因は、友達のいじめだそうだ。「逼入、被迫..」","◆ 鶏を小屋に追い込む。「趕進」"]},{"page":92,"word":"おいて【於いて】","reading":"おいて","meaning":"【於いて】","examples":["◆ 學業においても、運動においても、彼の右に出る者はいない。「在…方面」"]},{"page":92,"word":"おう【負う】","reading":"おう","meaning":"【負う】","examples":["◆ 現在の彼の成功は、母親の教育に負うところが大きい。「多虧、有賴於」","◆ 失敗した責任を負う。「擔負、蒙受」","◆ 子どもを背中に負う。「背、負」"]},{"page":92,"word":"おおかた【大方】","reading":"おおかた","meaning":"【大方】","examples":["◆ おおかたの予想どおり、小林氏は當選した。「大家、廣泛的人們」","◆ おおかたの話は王さんから伺いました。「大部分、大致」"]},{"page":92,"word":"おおがら【大柄】","reading":"おおがら","meaning":"【大柄】","examples":["◆ 彼女には、大柄な模様の著物が似合う。「大花紋、大花樣」","◆ 大柄な體格のわりに、彼は小心者だ。「大骨架」"]},{"page":92,"word":"おおげさ【大袈裟】","reading":"おおげさ","meaning":"【大袈裟】","examples":["◆ 彼女の話は、いつも大げさだ。「誇張、誇大」"]},{"page":92,"word":"おおすじ【大筋】","reading":"おおすじ","meaning":"【大筋】","examples":["◆ 事件のおおすじが、警察側から発表された。「梗概、主要經過」"]},{"page":92,"word":"おおまか【大まか】","reading":"おおまか","meaning":"【大まか】","examples":["◆ 彼は、何事にも、おおまかな人だ。「草率、馬馬虎虎」"]},{"page":92,"word":"おくびょう【臆病】","reading":"おくびょう","meaning":"【臆病】","examples":["◆ うちの犬は、団體は大きいのにおく病で、貓を見ても逃げる。「膽小、怯懦」"]},{"page":92,"word":"おごる【奢る】","reading":"おごる","meaning":"【奢る】","examples":["◆ 今度夕食をおごるから、今日の殘業かわってくれない？「請客」","◆ 奢った生活をしている「奢侈」","◆ 口が奢る「講究喫、品味高」"]},{"page":92,"word":"おしきる【押し切る】","reading":"おしきる","meaning":"【押し切る】","examples":["◆ 彼女に押し切られて、卒後旅行はイギリスに行くことになった。「堅持到底、排除(反対、困難)」","◆ 幹し草を押し切りで馬の餌にする。「切斷」"]},{"page":92,"word":"おしこむ【押し込む】","reading":"おしこむ","meaning":"【押し込む】","examples":["◆ 朝のラッシュ時は、駅員が乗客を電車に押し込んでいる。「塞進」"]},{"page":92,"word":"おしよせる【押し寄せる】","reading":"おしよせる","meaning":"【押し寄せる】","examples":["◆ 突然の夕立に、広場にいた人々が一斉に駅構內に押し寄せた。「湧上來、蜂擁而至」","◆ 邪魔になる物は隅のほうに押し寄せておく。「擠到一邊」"]},{"page":92,"word":"おそくとも【遅くとも】","reading":"おそくとも","meaning":"【遅くとも】","examples":["◆ 今夜は、遅くとも８時には帰るよ。「至遅、最晚」"]},{"page":92,"word":"おそれ【恐れ】","reading":"おそれ","meaning":"【恐れ】","examples":["◆ 大型の臺風が上陸する恐れがあります。「憂慮、擔心」","◆ 恐れを知らぬ年ごろ「害怕、初生牛犢不怕虎」"]},{"page":92,"word":"おそれいる【恐れ入る】","reading":"おそれいる","meaning":"【恐れ入る】","examples":["◆ わざわざ屆けていただき、恐れ入ります。「是在下擔當、不勝感激」","◆ 君の腕前には恐れ入った。「佩服」","◆ こんなに寒いのに水泳とは、恐れ入った。「感到意外、喫驚」"]},{"page":92,"word":"おだてる【煽てる】","reading":"おだてる","meaning":"【煽てる】","examples":["◆ 彼は、おだてるとすぐいうことを聞いてくれる。「給戴高帽、煽動、慫恿」","◆ 豚もおだてりゃ木に登る。「受到吹捧就得意忘形」"]},{"page":93,"word":"おちこむ【落ち込む】","reading":"おちこむ","meaning":"【落ち込む】","examples":["◆ 不景気だから、収入も落ち込んでいる。「下降、下跌」","◆ 落選した野口候補は落ち込んでいる。「鬱悶、不痛快」","◆ やせてほおが落ち込んでいる。／井戸に落ち込んだ。「下陷、落入」"]},{"page":93,"word":"おてあげ【お手上げ】","reading":"おてあげ","meaning":"【お手上げ】","examples":["◆ 毎日、雨続きでは、道路工事の仕事はお手上げだ。「束手無策、毫無辦法」"]},{"page":93,"word":"おどおど","reading":"おどおど","meaning":"","examples":["◆ 少年は何かにおびえているかのように、おどおどした目つきをしていた。「惴惴不安、心驚膽戰」"]},{"page":93,"word":"おどす／おどかす【脅す】","reading":"おどす／おどかす","meaning":"【脅す】","examples":["◆ 彼は議員に対し、汚職を暴露するとおどしていた。「威脅、嚇唬」"]},{"page":93,"word":"おのずから【自ずから】","reading":"おのずから","meaning":"【自ずから】","examples":["◆ 今、何に興味があるか考えれば、おのずから、自分の進むべき道が見えてくる。「自然而然的」"]},{"page":93,"word":"おびえる【怯える】","reading":"おびえる","meaning":"【怯える】","examples":["◆ 小犬は、大きな犬が近くに寄ってきたのでおびえていた。「害怕、膽怯」"]},{"page":93,"word":"おびただしい【夥しい】","reading":"おびただしい","meaning":"【夥しい】","examples":["◆ 事故現場には、おびただしい量の血が流れていた。「大量、很多」"]},{"page":93,"word":"おびやかす【脅かす】","reading":"おびやかす","meaning":"【脅かす】","examples":["◆ あの選手も、新人選手に、レギュラーの座を脅かされている。「威脅」"]},{"page":93,"word":"おびる【帯びる】","reading":"おびる","meaning":"【帯びる】","examples":["◆ 秋になり、木の葉が赤みを帯びてきた。「帶有、含有」","◆ 剣を帯びる。「佩帶」","◆ 特別の使命を帯びている。「擔負」"]},{"page":93,"word":"おまけ","reading":"おまけ","meaning":"","examples":["◆ 100円のおまけ。「減價」","◆ 全部買ってくだされば、それをおまけに差し上げます。「作為贈品附送、白送」","◆ 子どもの頃、おまけが欲しくて、よくお菓子を買った。「作為贈品附送、白送」","◆ おまけにもう一つお話をしてあげます。「另外附帶的東西」","◆ おまけをつける。「添枝加葉、誇大其辭」"]},{"page":93,"word":"おもいつき【思いつき】","reading":"おもいつき","meaning":"【思いつき】","examples":["◆ ちょっとした思いつきから大発明が生まれることもある。「偶然的想法、設想」"]},{"page":93,"word":"おもむき【趣】","reading":"おもむき","meaning":"【趣】","examples":["◆ 時には趣を変えて、庭にテーブルといすを出して食事をしよう。「情趣、風趣」","◆ それは以前とは趣を異にしている「情形、局面」"]},{"page":93,"word":"おもんじる【重んじる】","reading":"おもんじる","meaning":"【重んじる】","examples":["◆ 最近は、學歴よりも能力を重んじる企業が増えてきたそうだ。「重視、器重、尊重」"]},{"page":93,"word":"およぶ【及ぶ】","reading":"およぶ","meaning":"【及ぶ】","examples":["◆ 私の日本語能力は、ジョンさんの足元にも及ばない。「趕得上、匹敵」","◆ 被害が全國に及ぶ。「涉及、達到」"]},{"page":93,"word":"おりかえす【折り返す】","reading":"おりかえす","meaning":"【折り返す】","examples":["◆ そこで口を折り返す。「摺疊」","◆ 急用で、途中から折り返す。「返回」","◆ 折り返しで電話する。「反覆」"]},{"page":94,"word":"おろそか【疎か】","reading":"おろそか","meaning":"【疎か】","examples":["◆ 一円でもおろそかにしてはいけない。「疏忽」"]},{"page":94,"word":"おんわ【溫和】","reading":"おんわ","meaning":"【溫和】","examples":["◆ この地方は、気候が溫和なため、みかんの栽培に適しているそうだ。「溫和」"]},{"page":94,"word":"～界(かい)","reading":"かい","meaning":"","examples":["◆ 芸能界で長く生きていけるのは、ほんの一部の人だけだそうだ。「範圍」"]},{"page":94,"word":"かいしゅう【回収】","reading":"かいしゅう","meaning":"【回収】","examples":["◆ アンケート用紙を回収した。「回收」"]},{"page":94,"word":"がいする【害する】","reading":"がいする","meaning":"【害する】","examples":["◆ 彼の一言で、気分を害してしまった。「傷害、損害」","◆ 交通を害する。「妨礙」","◆ 人を害せんとしてわが身を害する。「害人反害己」"]},{"page":94,"word":"がいとう【該當】","reading":"がいとう","meaning":"【該當】","examples":["◆ 該當事項に丸印をつける。「符合、適合」"]},{"page":94,"word":"がいとう【街頭】","reading":"がいとう","meaning":"【街頭】","examples":["◆ 卒業論文を書くために、街頭でアンケート調査をすることにした。「街頭」"]},{"page":94,"word":"かいにゅう【介入】","reading":"かいにゅう","meaning":"【介入】","examples":["◆ 両國の民間レベルの交流に、政治はできるだけ介入させたくない。「介入、插手」"]},{"page":94,"word":"かいほう【介抱】","reading":"かいほう","meaning":"【介抱】","examples":["◆ 病人を手厚く介抱した。「護理、服侍」"]},{"page":94,"word":"かえりみる【省みる】","reading":"かえりみる","meaning":"【省みる】","examples":["◆ 過ちを省みない人は、進歩しないと思う。「反省、自問」","◆ 省みてやましいところがない。「問心無愧」"]},{"page":94,"word":"かおつき【顔つき】","reading":"かおつき","meaning":"【顔つき】","examples":["◆ 息子は、性格も顔つきも、父親に似てきた。「相貌、樣子」"]},{"page":94,"word":"かきまわす【掻き回す】","reading":"かきまわす","meaning":"【掻き回す】","examples":["◆ スープの鍋をかきまわすと、いいにおいがした。「攪拌、攪勻」","◆ 會社の中をかきまわす。「攪亂、擾亂」"]},{"page":94,"word":"かくさ【格差】","reading":"かくさ","meaning":"【格差】","examples":["◆ 企業によって、社員の待遇に格差がある。「差別、差距」"]},{"page":94,"word":"かけ【賭け】","reading":"かけ","meaning":"【賭け】","examples":["◆ 佐藤さんは賭けごとに夢中になって、本業をおろそかにしている。「賭博」"]},{"page":94,"word":"かさばる【嵩張る】","reading":"かさばる","meaning":"【嵩張る】","examples":["◆ おみやげがかさばって、スーツケースのふたが閉まらない。「體積大、增大」"]},{"page":94,"word":"かさむ【嵩む】","reading":"かさむ","meaning":"【嵩む】","examples":["◆ 今月は冠婚葬祭が多かったので、出費がかさんだ。「增大、增多」"]},{"page":94,"word":"かじょうがき【箇條書き】","reading":"かじょうがき","meaning":"【箇條書き】","examples":["◆ 要點を箇條書きにした。「一條條寫、分項寫」"]},{"page":94,"word":"かすか【微か】","reading":"かすか","meaning":"【微か】","examples":["◆ 遠くのほうからかすかに波の音が聞こえる。「微弱的、隱約、微微的」"]},{"page":94,"word":"かすむ【霞む】","reading":"かすむ","meaning":"【霞む】","examples":["◆ 富士山の山頂は、かすんでいてよく見えない。「雲霧朦朧」","◆ 目がかすんで字がよく見えない。「模糊」"]},{"page":95,"word":"かする【掠る】","reading":"かする","meaning":"【掠る】","examples":["◆ バットは、ボールにかすっただけだった。「掠過、擦過」"]},{"page":95,"word":"かそ【過疎】","reading":"かそ","meaning":"【過疎】","examples":["◆ 町の過疎化に、町長は悩まされている。「過稀、過少」"]},{"page":95,"word":"～がたい","reading":"がたい","meaning":"","examples":["◆ ２年前の火災は、私にとっては忘れ難い出來事です。「不容易、難於」"]},{"page":95,"word":"かたこと【片言】","reading":"かたこと","meaning":"【片言】","examples":["◆ １歳半の娘は、片言だが話をするようになった。「隻言片語」"]},{"page":95,"word":"かためる【固める】","reading":"かためる","meaning":"【固める】","examples":["◆ 基礎をしっかり固めて建てたビルだったので、地震の被害も少なかった。「鞏固、加固」","◆ 荷物を固めておけ。「堆積、堆放」"]},{"page":95,"word":"かたわら【傍ら】","reading":"かたわら","meaning":"【傍ら】","examples":["◆ 私が絵を描く傍らで、貓が寢ている。 「旁邊」","◆ 彼は會社経営の傍ら、小説を書いている。 「一邊……一邊……」"]},{"page":95,"word":"かっきてき【畫期的】","reading":"かっきてき","meaning":"【畫期的】","examples":["◆ 彼は畫期的な発明をした。「劃時代的」"]},{"page":95,"word":"がっくり","reading":"がっくり","meaning":"","examples":["◆ 完走したとたん、がっくりと膝をついた。「突然無力的」","◆ 不合格と知り、がっくりときた。「頹喪、灰心」"]},{"page":95,"word":"がっしり","reading":"がっしり","meaning":"","examples":["◆ 彼は、體ががっしりしている。「粗壯、健壯」"]},{"page":95,"word":"がっち【合致】","reading":"がっち","meaning":"【合致】","examples":["◆ 雙方の希望が合致した。「一致、吻合」"]},{"page":95,"word":"がっちり","reading":"がっちり","meaning":"","examples":["◆ あのチームはがっちりとスクラムを組んで、最後まで戦った。「牢固、堅固、緊緊的」","◆ がっちり屋「守財奴」"]},{"page":95,"word":"かつて","reading":"かつて","meaning":"","examples":["◆ かつて見たこともないほど、美しい海だった。「至今(從未)」","◆ かつては記者だったこともある。「曾經」"]},{"page":95,"word":"かなう【葉う】","reading":"かなう","meaning":"【葉う】","examples":["◆ 思いがかなって、彼と結婚することになった。「希望實現、如願以償」"]},{"page":95,"word":"かなわない【葉わない／適わない／敵わない】","reading":"かなわない","meaning":"【葉わない／適わない／敵わない】","examples":["◆ 體力では、彼にかなわない。「比不上」","◆ 今日は暑くてかなわない。「經不起、受不了」","◆ 葉わぬ戀(実現不可能である)。／立つことも歩くことも敵わない(実現させる力がない)「不能實現」"]},{"page":95,"word":"かねて【予て】","reading":"かねて","meaning":"【予て】","examples":["◆ かねてから希望していた弁護士になることができた。「老早以前、事先」"]},{"page":95,"word":"かばう【庇う】","reading":"かばう","meaning":"【庇う】","examples":["◆ 正義感が強い彼は、子供の頃から弱い者をかばっていた。「庇護、袒護」"]},{"page":95,"word":"かぶれる","reading":"かぶれる","meaning":"","examples":["◆ 化粧品で肌がかぶれ、かゆい。「起炎症」","◆ 彼はすっかり哲學にかぶれている。「著迷、熱中」"]},{"page":95,"word":"かみ【加味】","reading":"かみ","meaning":"【加味】","examples":["◆ いろいろな事情を加味して判斷する。「斟酌、加進去」"]},{"page":96,"word":"からだつき【體つき】","reading":"からだつき","meaning":"【體つき】","examples":["◆ 山本さんは、モデルのような體つきをしている。「體形、身材」"]},{"page":96,"word":"からむ【絡む】","reading":"からむ","meaning":"【絡む】","examples":["◆ あの人は、お酒を飲むと、すぐに人にからむから、気を付けたほうがいい。「找茬糾纏、無理取鬧」","◆ 彼は義理に絡まれていやとは言いやれた。「密切相關、緊密相連」","◆ つる草が木に絡む。「纏上、繞上」"]},{"page":96,"word":"かり【仮】","reading":"かり","meaning":"【仮】","examples":["◆ 救急隊員は、かりの処置だけ行い、醫者に任せた。「臨時、暫時」","◆ これはかりのたとえ話だ。「假定」","◆ 仮の名。「化名」。仮の親「義父義母」"]},{"page":96,"word":"かれる【枯れる】","reading":"かれる","meaning":"【枯れる】","examples":["◆ このまま才能がかれていってしまうのだろうか。「枯竭衰竭」"]},{"page":96,"word":"かろうじて","reading":"かろうじて","meaning":"","examples":["◆ かろうじて、難を逃れることができた。「好容易辦到」"]},{"page":96,"word":"かわす【交わす】","reading":"かわす","meaning":"【交わす】","examples":["◆ 二人は、一年後に結婚する約束を交わした。「互相、交換」"]},{"page":96,"word":"かんげん【還元】","reading":"かんげん","meaning":"【還元】","examples":["◆ 企業の利益を、文化事業で社會に還元する。「歸還」"]},{"page":96,"word":"かんさん【換算】","reading":"かんさん","meaning":"【換算】","examples":["◆ １インチはセンチメートルに換算すると、約2.54センチメートルになる。「摺合、換算」"]},{"page":96,"word":"がんじょう【頑丈】","reading":"がんじょう","meaning":"【頑丈】","examples":["◆ あの人は體が頑丈で、一度も病気になったことがない。「健壯、強壯」"]},{"page":96,"word":"かんじん【肝心】","reading":"かんじん","meaning":"【肝心】","examples":["◆ 細かいことに気をとられて、肝心な點を見落とす。「重要、首要」"]},{"page":96,"word":"かんせい【歓聲】","reading":"かんせい","meaning":"【歓聲】","examples":["◆ プール開きの日、プール中に水しぶきと歓聲があがった。「歡聲」"]},{"page":96,"word":"かんぺき【完璧】","reading":"かんぺき","meaning":"【完璧】","examples":["◆ たくさん勉強したので、これでテストの準備は完璧だ。「完善、完美」"]},{"page":96,"word":"かんよう【寛容】","reading":"かんよう","meaning":"【寛容】","examples":["◆ 子供同士のケンカなので、寛容な態度で臨むことにした。「寬容」"]},{"page":96,"word":"がんらい【元來】","reading":"がんらい","meaning":"【元來】","examples":["◆ 馬は元來優しい動物だ。「生來、本來」"]},{"page":96,"word":"かんろく【貫祿】","reading":"かんろく","meaning":"【貫祿】","examples":["◆ 彼には部族の長としての貫祿がある。「尊嚴、威嚴、派頭」"]},{"page":96,"word":"きがい【危害】","reading":"きがい","meaning":"【危害】","examples":["◆ 熊が人に危害を加える事件が起こった。「危害」"]},{"page":96,"word":"きかざる【着飾る】","reading":"きかざる","meaning":"【着飾る】","examples":["◆ パーティーには、思い切り着飾って出かけましょう。「盛裝、打扮」"]},{"page":96,"word":"きがね【気兼ね】","reading":"きがね","meaning":"【気兼ね】","examples":["◆ 咳が止まらず、コンサートの間じゅう、まわりの人に気兼ねをした。「顧慮、拘謹、不自在」"]},{"page":96,"word":"きがる【気軽】","reading":"きがる","meaning":"【気軽】","examples":["◆ いつでも気軽に飲める本格的な味の缶コーヒーが増えてきた。「舒暢、爽快」"]},{"page":97,"word":"きき【危機】","reading":"きき","meaning":"【危機】","examples":["◆ あの芸能人同士のカップルは、しょっちゅう離婚の危機を噂されている。「危機」"]},{"page":97,"word":"ききめ【効き目】","reading":"ききめ","meaning":"【効き目】","examples":["◆ 塩分制限の効き目が出始め、近頃血圧が安定している。「效驗、效力、靈驗」"]},{"page":97,"word":"きざ【気障】","reading":"きざ","meaning":"【気障】","examples":["◆ あの男の紳士ぶったきざな振舞いは、みんなに嫌われている。「裝模作樣、擺臭架子」"]},{"page":97,"word":"きざし【兆し】","reading":"きざし","meaning":"【兆し】","examples":["◆ その少年が罪を犯すような兆しは、學校でもまったくなかった。「兆頭、徵兆」"]},{"page":97,"word":"きしつ【気質】","reading":"きしつ","meaning":"【気質】","examples":["◆ 彼は、おだやかな気質の人だ。「氣質」"]},{"page":97,"word":"きしむ【軋む】","reading":"きしむ","meaning":"【軋む】","examples":["◆ 古い建物の中を歩くと、牀がきしんで鳴った。「吱呀吱呀響」"]},{"page":97,"word":"きずく【築く】","reading":"きずく","meaning":"【築く】","examples":["◆ あの人は自分の力だけで、現在の地位を築き上げた。「建立、積累、築成」"]},{"page":97,"word":"きだて【気立て】","reading":"きだて","meaning":"【気立て】","examples":["◆ 彼女は気立てが優しいので、みんなに好かれている。「性情、脾氣」"]},{"page":97,"word":"きたる【來る】","reading":"きたる","meaning":"【來る】","examples":["◆ きたる10月10日に運動會を行う予定です。「下次的」"]},{"page":97,"word":"きちんと","reading":"きちんと","meaning":"","examples":["◆ 子供は、母の言いつけを、きちんと守った。「好好的、牢牢的」","◆ きちんと部屋を片付けた。「整整齊齊」","◆ 勘定をきちんと払う。「準時、如期」","◆ きちんと腰かける。きちんと訳す。「端正、恰當」"]},{"page":97,"word":"きちょうめん【幾帳面】","reading":"きちょうめん","meaning":"【幾帳面】","examples":["◆ 父は幾帳面な人なので、私の生活態度には口やかましかった。「規規矩矩、一絲不苟」"]},{"page":97,"word":"きっかり","reading":"きっかり","meaning":"","examples":["◆ ８人できっかり８等分した。「正好、恰好」"]},{"page":97,"word":"きっちり","reading":"きっちり","meaning":"","examples":["◆ きっちり３時に、この場所で會いましょう。","◆ きっちり蓋をする。「嚴、無誤差」"]},{"page":97,"word":"きっぱり","reading":"きっぱり","meaning":"","examples":["◆ 押し売りのような売り方なので、きっぱりと斷わった。「果斷、斬釘截鐵」"]},{"page":97,"word":"きどう【軌道】","reading":"きどう","meaning":"【軌道】","examples":["◆ モノレールは、１本の軌道にまたがって走る。「軌道」"]},{"page":97,"word":"きひん【気品】","reading":"きひん","meaning":"【気品】","examples":["◆ この絵は、実に巧みに描かれているが、気品に欠ける。「意境、品格、氣度」"]},{"page":97,"word":"きふく【起伏】","reading":"きふく","meaning":"【起伏】","examples":["◆ あの人は、山あり谷ありの、起伏の多い一生を送った。「起伏、起落」"]},{"page":97,"word":"きまぐれ【気まぐれ】","reading":"きまぐれ","meaning":"【気まぐれ】","examples":["◆ きまぐれに布をつないでいったら、きれいなパッチワークの作品になった。「心血來潮、反覆無常」"]},{"page":97,"word":"きまじめ【生真面目】","reading":"きまじめ","meaning":"【生真面目】","examples":["◆ あの人は生真面目すぎで、ときどき損をしている。「一本正經」"]},{"page":97,"word":"きまりわるい【決まり悪い】","reading":"きまりわるい","meaning":"【決まり悪い】","examples":["◆ 初めてパーティーに招待された彼女は、きまり悪そうにモジモジしていた。「不好意思、難爲情」"]},{"page":98,"word":"きゃしゃ【華奢】","reading":"きゃしゃ","meaning":"【華奢】","examples":["◆ このドレスは、きゃしゃな感じの女性に着て欲しい。「苗條、纖細」"]},{"page":98,"word":"きゅうきょく【究極】","reading":"きゅうきょく","meaning":"【究極】","examples":["◆ 自分で納得する究極の作品ができる前に、先生は亡くなってしまった。「最終、極端」"]},{"page":98,"word":"きゅうくつ【窮屈】","reading":"きゅうくつ","meaning":"【窮屈】","examples":["◆ 子供は成長が早いので、去年の服がもう窮屈だ。「緊、瘦小」","◆ おじの家にいるのは窮屈だ。「感覺受拘束」"]},{"page":98,"word":"きゅうち【舊知】","reading":"きゅうち","meaning":"【舊知】","examples":["◆ 今日の會は、舊知の人ばかりの集まりです。「故知、老友」"]},{"page":98,"word":"きょうい【驚異】","reading":"きょうい","meaning":"【驚異】","examples":["◆ あの人が合格するなんて、驚異だ。「驚異、驚奇」"]},{"page":98,"word":"きょうかん【共感】","reading":"きょうかん","meaning":"【共感】","examples":["◆ この本の著者の意見に共感した。「共感、共鳴」"]},{"page":98,"word":"きょうぐう【境遇】","reading":"きょうぐう","meaning":"【境遇】","examples":["◆ 親兄弟と引き離され、孤獨な境遇に育った。「環境、處境」"]},{"page":98,"word":"きょうじる【興じる】","reading":"きょうじる","meaning":"【興じる】","examples":["◆ 學生でありながら、芝居に興じて、學業をおろそかにしている。「感興趣、以…自娛」"]},{"page":98,"word":"きょうめい【共鳴】","reading":"きょうめい","meaning":"【共鳴】","examples":["◆ その政治家の発言に共鳴して、その人の屬する政黨に入った。「同感、贊同」"]},{"page":98,"word":"きょうれつ【強烈】","reading":"きょうれつ","meaning":"【強烈】","examples":["◆ あの人の強烈な個性は、彼の服裝に表れている。「強烈」"]},{"page":98,"word":"きょくたん【極端】","reading":"きょくたん","meaning":"【極端】","examples":["◆ あの人の発言は、いつでも極端だ。「極端、過火」"]},{"page":98,"word":"きよらか【清らか】","reading":"きよらか","meaning":"【清らか】","examples":["◆ 赤ちゃんの瞳は、清らかであどけない。「清潔、乾淨」"]},{"page":98,"word":"きらびやか","reading":"きらびやか","meaning":"","examples":["◆ 花嫁は、きらびやかな衣裝に身を包んでいた。「華麗、光輝燦爛」"]},{"page":98,"word":"きりかえる【切り替える】","reading":"きりかえる","meaning":"【切り替える】","examples":["◆ 休日には、頭を切り替えて、仕事を忘れたほうが良い。「轉換、改換」"]},{"page":98,"word":"きわめて【極めて】","reading":"きわめて","meaning":"【極めて】","examples":["◆ あなたには、努力を続けて、學問の道を極めて欲しい。","◆ 極めて重大な問題だ。「極其、非常」"]},{"page":98,"word":"ぎんみ【吟味】","reading":"ぎんみ","meaning":"【吟味】","examples":["◆ 良い料理は、材料を吟味することから始まる。「斟酌、挑選」"]},{"page":98,"word":"きんもつ【禁物】","reading":"きんもつ","meaning":"【禁物】","examples":["◆ 高血圧の人に、漬物など塩分の多い食物は禁物です。「切忌、忌諱」"]},{"page":98,"word":"くいちがい【食い違い】","reading":"くいちがい","meaning":"【食い違い】","examples":["◆ 意見が大きく食い違い、議論にもならなかった。「不一致、有分歧」"]},{"page":98,"word":"くぐる【潛る】","reading":"くぐる","meaning":"【潛る】","examples":["◆ のれんをくぐって店に入る。","◆ 法の網をくぐる。「鑽法律空子」"]},{"page":98,"word":"くじ【籤】","reading":"くじ","meaning":"【籤】","examples":["◆ 順順を決めるため、くじを引く。「抓鬮兒、抽籤」","◆ 賞金にひかれて寶くじを買った。「彩票、獎券」"]},{"page":98,"word":"くすぐったい","reading":"くすぐったい","meaning":"","examples":["◆ あまりにも大げさにほめられて、名だかくすぐったかった。「難爲情」"]},{"page":99,"word":"ぐち【愚癡】","reading":"ぐち","meaning":"【愚癡】","examples":["◆ 母は父のことで、いつも愚癡をこぼしていた。「發牢騷、抱怨」"]},{"page":99,"word":"くちずさむ【口ずさむ】","reading":"くちずさむ","meaning":"【口ずさむ】","examples":["◆ 幼い頃、一緒に歌った歌を皆で口ずさんだ。「哼、吟、誦」"]},{"page":99,"word":"くちる【朽ちる】","reading":"くちる","meaning":"【朽ちる】","examples":["◆ 彼の業績は、永遠に朽ちることなく、語りつがれる。「腐朽、衰敗」"]},{"page":99,"word":"くつがえす【覆す】","reading":"くつがえす","meaning":"【覆す】","examples":["◆ 今回の発見は、これまでの定説を覆す歴史的でないものだ。「翻轉、推翻」"]},{"page":99,"word":"くっきり","reading":"くっきり","meaning":"","examples":["◆ 空に、飛行機雲が、くっきりと見える。「清楚、顯眼」"]},{"page":99,"word":"くっせつ【屈折】","reading":"くっせつ","meaning":"【屈折】","examples":["◆ この小説家の心理狀態には、屈折したものがある。「歪曲、扭曲」","◆ 屈折の多い海岸線。「彎曲、曲折」","◆ 光線は水に入ると屈折する。「折射」"]},{"page":99,"word":"ぐっと","reading":"ぐっと","meaning":"","examples":["◆ 駅を出ると電車はぐっとスピードを上げた。「一下子、一氣的」","◆ 言葉にぐっと詰まる。「啞口無言」"]},{"page":99,"word":"くみあわせる【組み合わせる】","reading":"くみあわせる","meaning":"【組み合わせる】","examples":["◆ 対戦するチームを組み合わせる。「分組、搭配」","◆ ブロックをうまく組み合わせ、城を作る。「搭在一起」"]},{"page":99,"word":"くろうと【玄人】","reading":"くろうと","meaning":"【玄人】","examples":["◆ 彼女の書道の腕前は玄人も驚く。「內行、專家」"]},{"page":99,"word":"けいき【契機】","reading":"けいき","meaning":"【契機】","examples":["◆ 病気を契機にタバコをやめた。「契機、轉機」"]},{"page":99,"word":"けいそつ【軽率】","reading":"けいそつ","meaning":"【軽率】","examples":["◆ 列車事故の原因は、運転手の軽率な判斷にあった。「輕率、草率」"]},{"page":99,"word":"けがらわしい【汚らわしい】","reading":"けがらわしい","meaning":"【汚らわしい】","examples":["◆ そんなひどい噂話は、聞くのもけがらわしい。「卑鄙、骯髒、猥褻」"]},{"page":99,"word":"げっそり","reading":"げっそり","meaning":"","examples":["◆ 不合格の知らせに、息子はげっそりとやせてしまった。「急劇消瘦」","◆ 入試に落ちてげっそりする。「驟然灰心」"]},{"page":99,"word":"けつぼう【欠乏】","reading":"けつぼう","meaning":"【欠乏】","examples":["◆ 大雪に閉じ込められて、だんだん食料も欠乏してきた。「缺乏、缺少」"]},{"page":99,"word":"けとばす【蹴飛ばす】","reading":"けとばす","meaning":"【蹴飛ばす】","examples":["◆ 大男にむこうずねを蹴飛ばされ、痛さにしゃがみこんでしまった。「踢開、踢倒」","◆ 申し出を蹴飛ばした。「拒絕」"]},{"page":99,"word":"けなす【貶す】","reading":"けなす","meaning":"【貶す】","examples":["◆ お気に入りの洋服をけなされ、彼女は機嫌が悪い。「貶低、貶斥」"]},{"page":99,"word":"けんぎょう【兼業】","reading":"けんぎょう","meaning":"【兼業】","examples":["◆ 彼の家は農家といっても、お父さんが會社勤めをしている兼業農家だ。「兼營、兼職」"]},{"page":99,"word":"けんげん【権限】","reading":"けんげん","meaning":"【権限】","examples":["◆ 審判の権限で試合は中止になった。「權限、權力」"]},{"page":99,"word":"けんざい【健在】","reading":"けんざい","meaning":"【健在】","examples":["◆ 祖父は、田舎で健在だ。「健在」","◆ 彼の才能が健在であることをアピールした。「保持原有狀態」"]},{"page":100,"word":"けんぜん【健全】","reading":"けんぜん","meaning":"【健全】","examples":["◆ 會社経営が健全である。「制度面的健全」","◆ 彼は健全な肉體と精神を兼ね備えている。「心身面的健全」"]},{"page":100,"word":"けんち【見地】","reading":"けんち","meaning":"【見地】","examples":["◆ 消費者の見地からすると、この決定は妥當なものと言える。「觀點、立場」"]},{"page":100,"word":"けんみつ【厳密】","reading":"けんみつ","meaning":"","examples":[]},{"page":100,"word":"けんめい【賢明】","reading":"けんめい","meaning":"【賢明】","examples":["◆ あの人は賢明な人なので、考えを一度聞いてみた方がよい。「明智、高明」"]},{"page":100,"word":"けんやく【倹約】","reading":"けんやく","meaning":"【倹約】","examples":["◆ 彼女は倹約家なので、貯金が増える一方だ。「節約、省儉」"]},{"page":100,"word":"けんよう【兼用】","reading":"けんよう","meaning":"【兼用】","examples":["◆ そのＴシャツは男女兼用だ。「兩用、合用」"]},{"page":100,"word":"こうい【好意】","reading":"こうい","meaning":"【好意】","examples":["◆ 彼は、彼女にひそかに好意を抱いている。「好意、美意」"]},{"page":100,"word":"こうきょう【好況】","reading":"こうきょう","meaning":"【好況】","examples":["◆ 不況期が終わり、好況の兆しが見えてきた。「繁榮、景氣」"]},{"page":100,"word":"こうこう【煌々】","reading":"こうこう","meaning":"【煌々】","examples":["◆ クリスマスのイルミネーションが、夜空にこうこうと輝いていた。「亮堂堂、輝煌」"]},{"page":100,"word":"こうじょ【控除】","reading":"こうじょ","meaning":"【控除】","examples":["◆ 父は、稅金から祖母の分の扶養控除が受けられる。「扣除」"]},{"page":100,"word":"こうしょう【高尚】","reading":"こうしょう","meaning":"【高尚】","examples":["◆ 彼の趣味は、クラシック音楽の鑑賞と演奏で、実に高尚なものばかりだ。「高深、高尚」"]},{"page":100,"word":"こうたく【光沢】","reading":"こうたく","meaning":"【光沢】","examples":["◆ こんな美しい光沢の生地は見たことがない。「光澤」"]},{"page":100,"word":"こうみょう【巧妙】","reading":"こうみょう","meaning":"【巧妙】","examples":["◆ 詐欺師は巧妙な手口で、被害者を信用させた。「巧妙」"]},{"page":100,"word":"こがら【小柄】","reading":"こがら","meaning":"【小柄】","examples":["◆ 彼は小柄だが、一流の選手だ。「身材短小」","◆ 小柄な模様の服がよく似合う。「小花樣、碎花紋」"]},{"page":100,"word":"ここ【個々】","reading":"ここ","meaning":"【個々】","examples":["◆ 條件や環境が異なるので、この問題は個々に検討すべきだ。「每個、各自」"]},{"page":100,"word":"ここち【心地】","reading":"ここち","meaning":"【心地】","examples":["◆ 上司にほめられ、天にも昇る心地がした。「感覺、心情」","◆ 寢心地のよいベッドを買う。「躺着的感覺」"]},{"page":100,"word":"こころえ【心得】","reading":"こころえ","meaning":"【心得】","examples":["◆ 敬語の使い方の心得がないようでは、社會人として失格だ。「知識、經驗、心得」"]},{"page":100,"word":"こころがけ【心掛け】","reading":"こころがけ","meaning":"","examples":[]},{"page":100,"word":"こころざす【志す】","reading":"こころざす","meaning":"【志す】","examples":["◆ 彼は畫家を志して、學校を退學した。「立志、志向」"]},{"page":100,"word":"こころづよい【心強い】","reading":"こころづよい","meaning":"【心強い】","examples":["◆ あの人は、私たちにとって心強い味方だ。「放心、有把握」"]},{"page":101,"word":"こころぼそい【心細い】","reading":"こころぼそい","meaning":"【心細い】","examples":["◆ あの山に登るのに、この裝備では心細い。「心中沒底」","◆ 懐が心細くなる。「囊中羞澀」"]},{"page":101,"word":"こころみる【試みる】","reading":"こころみる","meaning":"【試みる】","examples":["◆ 新しい企畫を試みたが、結果は失敗に終った。「嘗試」"]},{"page":101,"word":"こころよい【快い】","reading":"こころよい","meaning":"【快い】","examples":["◆ 夕方の風が頬に快い。「愜意」","◆ 彼は私のお願いを快く引き受けてくれた。「痛快、爽快」"]},{"page":101,"word":"ごさ【誤差】","reading":"ごさ","meaning":"【誤差】","examples":["◆ 多小の誤差を、最初から計算に入れて設計する。「誤差」"]},{"page":101,"word":"こじれる【拗れる】","reading":"こじれる","meaning":"【拗れる】","examples":["◆ 田中さんが參加したら、もっと話がこじれてしまった。「複雜化」","◆ こじれると手がつけられない。「彆扭、執拗」"]},{"page":101,"word":"こだわる【拘る】","reading":"こだわる","meaning":"【拘る】","examples":["◆ 済んでしまったことに、いつまでも拘っていてもしょうがない。「執着」","◆ 小事に拘る。「拘泥」"]},{"page":101,"word":"ごちょう【誇張】","reading":"ごちょう","meaning":"【誇張】","examples":["◆ 彼は、自分の手柄を誇張して言い過ぎる。「誇張、誇大」"]},{"page":101,"word":"コツ","reading":"こつ","meaning":"","examples":[]},{"page":101,"word":"こっけい【滑稽】","reading":"こっけい","meaning":"【滑稽】","examples":["◆ 彼女は、はたから見ると滑稽なほど、髪の手入れに執着している。「滑稽、詼諧」"]},{"page":101,"word":"ことごとく【悉く】","reading":"ことごとく","meaning":"【悉く】","examples":["◆ 投資の失敗で、財産をことごとく失ってしまった。「一切、全部」"]},{"page":101,"word":"ことに【殊に】","reading":"ことに","meaning":"【殊に】","examples":["◆ 今年の冬は殊に冷え込みが厳しい。「特別、格外、尤其」"]},{"page":101,"word":"ことによると【事によると】","reading":"ことによると","meaning":"【事によると】","examples":["◆ 約束はしたが、ことによると彼女はこないかもしれない。「或許、說不定」"]},{"page":101,"word":"こなごな【粉々】","reading":"こなごな","meaning":"【粉々】","examples":["◆ ガラスが割れて粉々になった。「粉碎、粉末」"]},{"page":101,"word":"このましい【好ましい】","reading":"このましい","meaning":"【好ましい】","examples":["◆ この頃、好ましくない事件が続いている。「可喜、令人滿意」"]},{"page":101,"word":"こべつ【個別】","reading":"こべつ","meaning":"【個別】","examples":["◆ 今日から２年生の個別指導が始まる。「個別」"]},{"page":101,"word":"コマーシャル","reading":"コマーシャル","meaning":"","examples":["◆ 今の子供は、コマーシャルのおかげで、何でも知っている。「商務的、商業廣告」"]},{"page":101,"word":"ごまかす【誤魔化す】","reading":"ごまかす","meaning":"【誤魔化す】","examples":["◆ 彼は都合が悪いと笑ってごまかす。「敷衍、矇混」","◆ 稅金をごまかす。「舞弊、作假」"]},{"page":101,"word":"こまやか【細やか】","reading":"こまやか","meaning":"【細やか】","examples":["◆ このペンダントは、模様が細やかで美しい。「細緻」","◆ 下町は人情が細やかだ。「深厚、濃厚」"]},{"page":101,"word":"こめる【込める】","reading":"こめる","meaning":"【込める】","examples":["◆ この手料理は、母が心を込めて作ったものだ。「精心、貫注」","◆ 銃に弾丸を込める。「裝填」"]},{"page":102,"word":"こもる【籠る】","reading":"こもる","meaning":"【籠る】","examples":["◆ 部屋中にタバコの煙がこもってしまい、気分が悪い。「充滿、不通氣」","◆ 家に籠る。「閉門不出」","◆ 聲が籠る。「聲音(口齒)不清楚」","◆ 內に籠る。「悶在、憋在」"]},{"page":102,"word":"こゆう【固有】","reading":"こゆう","meaning":"【固有】","examples":["◆ 能は日本固有の伝統芸能だ。「固有、特有」"]},{"page":102,"word":"こらす【凝らす】","reading":"こらす","meaning":"【凝らす】","examples":["◆ 目を凝らしてのぞいてみると、水面下にきれいな魚が見える。「凝、集中」"]},{"page":102,"word":"こりる【懲りる】","reading":"こりる","meaning":"【懲りる】","examples":["◆ 何度も失敗しているが、彼は懲りずにまた商売を始めた。「教訓、懲罰(因喫過苦頭而不敢再嘗試)」"]},{"page":102,"word":"こる【凝る】","reading":"こる","meaning":"【凝る】","examples":["◆ 私は今、料理に凝っている。「熱中、狂信」","◆ 凝った模様のセーターを編む。「煞費苦心、下了功夫」"]},{"page":102,"word":"こんき【根気】","reading":"こんき","meaning":"【根気】","examples":["◆ レース編みは、根気のいる仕事です。「耐性、耐心」"]},{"page":102,"word":"さいく【細工】","reading":"さいく","meaning":"【細工】","examples":["◆ 手作りの傢俱は、細工が精巧で美しい。「工藝、精細」","◆ 陰で細工をする。「玩弄技巧、耍花招」"]},{"page":102,"word":"さえぎる【遮る】","reading":"さえぎる","meaning":"【遮る】","examples":["◆ 相手の言葉を遮ってしまい、口論になった。「遮攔、打斷、阻擋」","◆ 新ビルによって日光が遮られる。「遮蔽、遮擋」"]},{"page":102,"word":"さえる【冴える】","reading":"さえる","meaning":"【冴える】","examples":["◆ 疲れているのか、近頃顔色がさえない。「否定氣泄氣、失望、無精打采」","◆ さえた腕。「純熟、靈敏」","◆ 雨で紅葉がいちばんとさえる。「鮮明、清澈」"]},{"page":102,"word":"さける【裂ける】","reading":"さける","meaning":"【裂ける】","examples":["◆ 祕密にすると約束したので、口が裂けても言わない。「撕裂」"]},{"page":102,"word":"さしかかる【差し掛かる】","reading":"さしかかる","meaning":"【差し掛かる】","examples":["◆ 橋の上に差しかかった時、向こうからやってくる母を見つけた。「路過、靠近」","◆ そろそろ雨季に差し掛かる。「臨近」","◆ 木の枝が堀に差し掛かっている。「垂懸、籠罩在」"]},{"page":102,"word":"さしず【指図】","reading":"さしず","meaning":"【指図】","examples":["◆ 社長は部下たちに指図して、新しい契約をまとめさせた。「指示、吩咐、命令」"]},{"page":102,"word":"さしつかえる【差し支える】","reading":"さしつかえる","meaning":"【差し支える】","examples":["◆ あまり親しくなりすぎると、仕事に差しつかえる。「妨礙、有影響」"]},{"page":102,"word":"さする【擦る】","reading":"さする","meaning":"","examples":[]},{"page":102,"word":"さぞ","reading":"さぞ","meaning":"","examples":["◆ そんな手紙が屆いたなんて、さぞびっくりなさったことでしょう。「想必、一定是」"]},{"page":103,"word":"さだまる【定まる】","reading":"さだまる","meaning":"【定まる】","examples":["◆ お天気が定まらないので出発できない。「穩定、安定」","◆ 方針が定まった。「決定、確定」"]},{"page":103,"word":"ざつ【雑】","reading":"ざつ","meaning":"【雑】","examples":["◆ あの人は雑な性格なので、よく小さな失敗をする。「草率、粗枝大葉」"]},{"page":103,"word":"さっする【察する】","reading":"さっする","meaning":"【察する】","examples":["◆ 彼女の気持ちを察して、彼は優しい言葉をかけた。「推測、揣測」","◆ こちらの事情も少しは察してほしいものだ。「體諒、涼察」"]},{"page":103,"word":"さっと","reading":"さっと","meaning":"","examples":["◆ 冷たい風がさっと引き抜ける。「突然、驟然」","◆ メモにさっと目を通す。「很快」"]},{"page":103,"word":"さっぱりする","reading":"さっぱりする","meaning":"","examples":["◆ シャワーを浴びてさっぱりした。「爽快」","◆ 今日は何かさっぱりしたものが食べたい。「清淡、不油膩」","◆ 売り上げがさっぱりだ。「冷清、糟糕」","◆ 試験のことはきれいさっぱりと忘れてしまった。「完全、徹底」","◆ さっぱりした身なりをしている。「整潔、利落」"]},{"page":103,"word":"さなか【最中】","reading":"さなか","meaning":"【最中】","examples":["◆ 食事の最中、歯が痛み出した。「正當中、最高期」"]},{"page":103,"word":"さほど","reading":"さほど","meaning":"","examples":["◆ あの人は、さほど怒りっぽいわけではない。「並不那樣」"]},{"page":103,"word":"サボる","reading":"サボる","meaning":"","examples":["◆ 彼女は、會社をサボってバーゲンに行った。「怠工、偷懶」"]},{"page":103,"word":"さわる【障る】","reading":"さわる","meaning":"【障る】","examples":["◆ 彼の言うことは、いちいち気に障る。「得罪、傷害感情」","◆ 夜ふかしは健康に障るぞ。「妨礙」"]},{"page":103,"word":"さんび【賛美】","reading":"さんび","meaning":"【賛美】","examples":["◆ 彼女の気高さを、皆が賛美した。「讚美」"]},{"page":103,"word":"しあがり【仕上がり】","reading":"しあがり","meaning":"【仕上がり】","examples":["◆ 料理長は、すべての料理の仕上がりをチェックする。「完成情況、做好準備」"]},{"page":103,"word":"しあげ【仕上げ】","reading":"しあげ","meaning":"【仕上げ】","examples":["◆ あの大工さんの仕上げは、いつもきれいだ。「作完的結果」","◆ 仕上げが肝心。「一錘定音」"]},{"page":103,"word":"しいて【強いて】","reading":"しいて","meaning":"【強いて】","examples":["◆ こんな雨なのだから、強いて出かけることはない。「勉強一定」"]},{"page":103,"word":"しいる【強いる】","reading":"しいる","meaning":"【強いる】","examples":["◆ 近所の付き合いで、商店會の行事に寄付を強いられた。「強迫」"]},{"page":103,"word":"しいれる【仕入れる】","reading":"しいれる","meaning":"【仕入れる】","examples":["◆ その日の朝に仕入れた新鮮な材料で、料理を作る。「購入、買入」","◆ インターネットで最新情報を仕入れた。「取得、獲得」"]},{"page":103,"word":"しかける【仕掛ける】","reading":"しかける","meaning":"【仕掛ける】","examples":["◆ 明日の朝、早起きするため、目覚まし時計を仕掛けた。「設置、佈置」","◆ いたずらを仕掛ける。「挑釁」","◆ 夕食の準備をしかけたところで電話が鳴った。「開始做」"]},{"page":104,"word":"しきる【仕切る】","reading":"しきる","meaning":"【仕切る】","examples":["◆ 今回のパーティーの進行を、彼が仕切る。「主持、掌管」","◆ 部屋を二つに仕切って姉妹で使う。「隔開」"]},{"page":104,"word":"しくじる","reading":"しくじる","meaning":"","examples":["◆ 今度はしくじらないよう、準備を萬全にして試験に臨んだ「失敗、失策」"]},{"page":104,"word":"しくみ【仕組み】","reading":"しくみ","meaning":"【仕組み】","examples":["◆ 世の中の仕組みには、ときどき納得のいかないところがある。「規定、結構」"]},{"page":104,"word":"じざい【自在】","reading":"じざい","meaning":"【自在】","examples":["◆ 彼は新しい機械を自在に操る。「自由自在」"]},{"page":104,"word":"しじ【支持】","reading":"しじ","meaning":"【支持】","examples":["◆ 彼女の提案は、支持された。「支持、擁護」"]},{"page":104,"word":"したごころ【下心】","reading":"したごころ","meaning":"【下心】","examples":["◆ 彼が急に親切になったのは、下心があるからに違いない。「用心、企圖」","◆ 彼のしたごころを見抜く。「內心、本心」"]},{"page":104,"word":"したじ【下地】","reading":"したじ","meaning":"【下地】","examples":["◆ 彼女は下地ができていたので、上達が早かった。「素質、基礎」"]},{"page":104,"word":"したしらべ【下調べ】","reading":"したしらべ","meaning":"【下調べ】","examples":["◆ 今日の公開授業のため、入念な下調べをした。「預習、預先調查」"]},{"page":104,"word":"したどり【下取り】","reading":"したどり","meaning":"【下取り】","examples":["◆ 古い自動車を下取りしてもらい、新車を少々安く買った。「用舊物折價貼換新物」"]},{"page":104,"word":"したび【下火】","reading":"したび","meaning":"【下火】","examples":["◆ １時間の消火活動で、火はようやく下火になった。「衰退、微弱」"]},{"page":104,"word":"シック","reading":"シック","meaning":"","examples":["◆ この部屋のインテリアはとてもシックだ。「雅緻」"]},{"page":104,"word":"じっくり","reading":"じっくり","meaning":"","examples":["◆ 旅行の計畫を友人とじっくり相談する。「仔細的、踏踏實實」"]},{"page":104,"word":"しつけ【躾】","reading":"しつけ","meaning":"【躾】","examples":["◆ 彼女はしつけの厳しい家庭で育った。「教養、家教」"]},{"page":104,"word":"しとやか","reading":"しとやか","meaning":"","examples":["◆ あの人の歩き方は、しとやかで上品だ。「端莊、穩重」"]},{"page":104,"word":"しなびる【萎びる】","reading":"しなびる","meaning":"【萎びる】","examples":["◆ 水をやり忘れたので、花がしなびてしまった。「枯萎」"]},{"page":104,"word":"しなやか","reading":"しなやか","meaning":"","examples":["◆ 體操選手の體は、とてもしなやかだ。「柔美、優美」"]},{"page":104,"word":"しのぐ【凌ぐ】","reading":"しのぐ","meaning":"【凌ぐ】","examples":["◆ 輸出の増加は、円安當時をしのぐ勢いだ「擺脫、抵制」"]},{"page":104,"word":"しぶい【渋い】","reading":"しぶい","meaning":"【渋い】","examples":["◆ このお茶は渋すぎる。「澀」","◆ 彼女は若いわりに、洋服の好みが渋い。「素雅、質樸」","◆ 娘の話を聞いて父は渋い顔をした。「不快、不滿竟」"]},{"page":104,"word":"しぶとい","reading":"しぶとい","meaning":"","examples":["◆ 彼はしぶとい打者なので、ここでヒットを打つかもしれない。「頑強」","◆ まったくしぶといやつだ。「頑固、倔強」"]},{"page":105,"word":"しみる【染みる】","reading":"しみる","meaning":"【染みる】","examples":["◆ 寒さが厳しく、骨身にしみる。「刺(骨)」","◆ Ｔシャツの背中に汗がしみ出ている。「染上、滲浸」","◆ 教訓が身にしみる。「銘刻」"]},{"page":105,"word":"しめい【使命】","reading":"しめい","meaning":"【使命】","examples":["◆ 與えられた使命を実行する。「使命」"]},{"page":105,"word":"しや【視野】","reading":"しや","meaning":"【視野】","examples":["◆ 視力が落ちていなくても、視野が狹まったのなら、眼科で受診したほうがよい。「視野」","◆ 彼は広い視野に立ってものを考える。「眼界」"]},{"page":105,"word":"じゃっかん【若干】","reading":"じゃっかん","meaning":"【若干】","examples":["◆ 予算が若干餘ったので、新しいテレビを買った。「若干、少許」"]},{"page":105,"word":"ジャンル","reading":"ジャンル","meaning":"","examples":["◆ 本棚の本をジャンル別に整理してください。「種類、體裁、流派、風格」"]},{"page":105,"word":"しゅうし【終始】","reading":"しゅうし","meaning":"【終始】","examples":["◆ 彼の言い分は終始一貫していた。「從頭到尾」"]},{"page":105,"word":"しゅうちゃく【執着】","reading":"しゅうちゃく","meaning":"【執着】","examples":["◆ 父はこの土地に執着しているので、引っ越すことはないだろう。「留戀、執着、貪戀」"]},{"page":105,"word":"じゅうらい【従來】","reading":"じゅうらい","meaning":"【従來】","examples":["◆ 従來どおりのやり方には限界がある。「一如既往」"]},{"page":105,"word":"しゅくめい【宿命】","reading":"しゅくめい","meaning":"【宿命】","examples":["◆ 何をやっても失敗ばかり、これが宿命なのだろうか。「宿命」"]},{"page":105,"word":"しゅっせ【出世】","reading":"しゅっせ","meaning":"【出世】","examples":["◆ 彼は確実に出世するだろう。「成功、發跡、晉升」"]},{"page":105,"word":"じゅんじる【準じる】","reading":"じゅんじる","meaning":"【準じる】","examples":["◆ この場合は、今までの規則に準じて処罰するしかない。「以…爲標準」"]},{"page":105,"word":"しよう【仕様】","reading":"しよう","meaning":"【仕様】","examples":["◆ もはやどうにもしょうがなかった。「辦法」","◆ 箱の中にやり方の書かれた仕様書がある。「規格」"]},{"page":105,"word":"じょう【情】","reading":"じょう","meaning":"【情】","examples":["◆ 私は二人の情にうたれ、協力を申し出た。「情面、人情」"]},{"page":105,"word":"しょうする【稱する】","reading":"しょうする","meaning":"【稱する】","examples":["◆ あの人は、自分を完璧主義者と稱している。「自稱」","◆ 病気と稱して會社を休む。「假稱、僞稱」"]},{"page":105,"word":"しょざい【所在】","reading":"しょざい","meaning":"【所在】","examples":["◆ 宮城県の県庁所在地は仙台だ。「所在地」","◆ 責任の所在を明らかにする。「所在」"]},{"page":105,"word":"しょじ【所持】","reading":"しょじ","meaning":"【所持】","examples":["◆ 彼はいつもパスポートを所持している。「持、攜帶」"]},{"page":105,"word":"しょっちゅう","reading":"しょっちゅう","meaning":"","examples":["◆ 彼は、しょっちゅう遅刻している。「經常、總是」"]},{"page":105,"word":"しょゆう【所有】","reading":"しょゆう","meaning":"【所有】","examples":["◆ 彼がこの土地の所有者だ。「所有」"]},{"page":105,"word":"しんそう【真相】","reading":"しんそう","meaning":"【真相】","examples":["◆ 真相が明らかになるまで、事件の調査は続いた。「真相」"]},{"page":106,"word":"じんそく【迅速】","reading":"じんそく","meaning":"【迅速】","examples":["◆ 客の苦情を迅速に処理する。「迅速」"]},{"page":106,"word":"しんにん【信任】","reading":"しんにん","meaning":"【信任】","examples":["◆ 彼女を會長に信任する。「信任」"]},{"page":106,"word":"しんぼう【辛抱】","reading":"しんぼう","meaning":"【辛抱】","examples":["◆ 長年辛抱してきたが、やっと新しいアパートに移ることができた。「忍耐、忍受」"]},{"page":106,"word":"すえる【據える】","reading":"すえる","meaning":"【據える】","examples":["◆ 人形を臺座に據えて飾った。「安設、放置」","◆ 背中の痛い所に灸を據えた。「灸治」","◆ 目を據えて見る。「沉着、凝視」"]},{"page":106,"word":"すがすがしい【清々しい】","reading":"すがすがしい","meaning":"【清々しい】","examples":["◆ 高原の風と空気はすがすがしい。「清爽」"]},{"page":106,"word":"すくう【掬う】","reading":"すくう","meaning":"【掬う】","examples":["◆ 縁日の屋臺で金魚をすくう。「撈取、攫取」"]},{"page":106,"word":"すこやか【健やか】","reading":"すこやか","meaning":"【健やか】","examples":["◆ あの家の子供たちは、皆健やかに育っている。／身も心も健やかでありたい。「健壯、健康」"]},{"page":106,"word":"すすぐ【漱ぐ／濯ぐ／雪ぐ】","reading":"すすぐ","meaning":"【漱ぐ／濯ぐ／雪ぐ】","examples":["◆ 彼は、努力して過去の汚名をすすいだ。「洗刷」","◆ 丁寧にすすぎ洗いをする。「洗滌」"]},{"page":106,"word":"すそ【裾】","reading":"すそ","meaning":"【裾】","examples":["◆ スカート丈が長いので、５センチメートルぐらい裾を上げた。「下襬、褲腳」"]},{"page":106,"word":"すたれる【廃れる】","reading":"すたれる","meaning":"【廃れる】","examples":["◆ 最近の流行は、すぐに廃れる。「過時、衰退」"]},{"page":106,"word":"ストレス","reading":"ストレス","meaning":"","examples":["◆ 新しいお店の売り上げが伸びず、ストレスがたまる一方だ。「精神壓力」"]},{"page":106,"word":"すばしこい","reading":"すばしこい","meaning":"","examples":["◆ 泥棒はすばしこくて、逃げ足が早かった。「敏捷、利落」"]},{"page":106,"word":"すばやい【素早い】","reading":"すばやい","meaning":"【素早い】","examples":["◆ あの選手の攻撃はとても素早い。「快速、敏捷」"]},{"page":106,"word":"ずばり","reading":"ずばり","meaning":"","examples":["◆ あいまいな意見が多い中で、彼だけがずばりと答えを出した。「擊中要害、一語道破」"]},{"page":106,"word":"ずぶぬれ【ずぶ濡れ】","reading":"ずぶぬれ","meaning":"【ずぶ濡れ】","examples":["◆ 途中で川に落ちてしまい、小犬はずぶぬれだ。「全身溼透」"]},{"page":106,"word":"すみやかに【速やかに】","reading":"すみやかに","meaning":"【速やかに】","examples":["◆ この件に関しては、速やかに対策を立てる必要がある。「迅速、及時」"]},{"page":106,"word":"ずらっと","reading":"ずらっと","meaning":"","examples":["◆ あの店には、新商品がずらっと並んでいる。「成排的」"]},{"page":106,"word":"ずるずる","reading":"ずるずる","meaning":"","examples":["◆ あやふやな態度で、返事をずるずると引き延ばす。「拖拉、緩慢、不乾脆」"]},{"page":106,"word":"すれちがい【すれ違い】","reading":"すれちがい","meaning":"【すれ違い】","examples":["◆ 山登りの時は、知らない人同士でも、すれ違いざまに聲をかけあおう。「交錯」"]},{"page":106,"word":"すんなり","reading":"すんなり","meaning":"","examples":["◆ 彼女は、手足がすんなりとして背が高い。「苗條」","◆ 事件はすんなりと解決した。「順利、不費力」"]},{"page":107,"word":"せいか【成果】","reading":"せいか","meaning":"【成果】","examples":["◆ 彼は営業の仕事で成果を収めた。「成果」"]},{"page":107,"word":"せいぜん【整然】","reading":"せいぜん","meaning":"【整然】","examples":["◆ 棚の上に、植木鉢が整然と並んでいる。「井然有序、有條不紊」"]},{"page":107,"word":"せいとう【正當】","reading":"せいとう","meaning":"【正當】","examples":["◆ 彼の言い分は正當だ。「正當、合理」"]},{"page":107,"word":"せいめい【聲明】","reading":"せいめい","meaning":"【聲明】","examples":["◆ その小國の指導者は、內外に緊急聲明を発表した。「聲明」"]},{"page":107,"word":"せかす【急かす】","reading":"せかす","meaning":"【急かす】","examples":["◆ すぐに出発しますから、そう急かさないでください。「催促」"]},{"page":107,"word":"せじ【世辭】","reading":"せじ","meaning":"【世辭】","examples":["◆ 彼はだれにでもお世辭を言う。「恭維、奉承」"]},{"page":107,"word":"ぜせい【是正】","reading":"ぜせい","meaning":"【是正】","examples":["◆ 不公平な給與體系の是正をする。「更正、訂正」"]},{"page":107,"word":"せつじつ【切実】","reading":"せつじつ","meaning":"【切実】","examples":["◆ 今年の夏の水不足は切実だ。「切實、迫切」"]},{"page":107,"word":"せつない【切ない】","reading":"せつない","meaning":"【切ない】","examples":["◆ 卒業して友達と離ればなれになるのは切ない。「悲痛、悲傷」"]},{"page":107,"word":"センス","reading":"センス","meaning":"","examples":["◆ 彼女は洋服のセンスがよい。「品味、感覺」"]},{"page":107,"word":"ぜんてい【前提】","reading":"ぜんてい","meaning":"【前提】","examples":["◆ 全員參加を前提に旅行の計畫を立てる。「前提」"]},{"page":107,"word":"そっぽ","reading":"そっぽ","meaning":"","examples":["◆ けんかした後、妹は呼んでもそっぽを向いて返事をしなかった。「扭向一邊、不理睬」"]},{"page":107,"word":"そびえる","reading":"そびえる","meaning":"","examples":["◆ 富士山は他のどの山よりも高くそびえている。「聳立、佇立」"]},{"page":107,"word":"そらす【逸らす】","reading":"そらす","meaning":"【逸らす】","examples":["◆ 事故の悲慘さに思わず目にそらした。「迴避、轉移」"]},{"page":107,"word":"そる【反る】","reading":"そる","meaning":"【反る】","examples":["◆ 材木は乾燥させないと、あとで牀板などが反る。「彎曲、翹曲」","◆ 思いきり胸を反らせて深呼吸する。「身子向後彎、挺胸」"]},{"page":107,"word":"ぞんざい","reading":"ぞんざい","meaning":"","examples":["◆ ぞんざいな受け答えをすると、その人自身の印象を悪くします。「草率、馬虎」"]},{"page":107,"word":"たいしょ【対処】","reading":"たいしょ","meaning":"【対処】","examples":["◆ 相手が大物なので、対処を間違えると責任問題にもなりかねない。「處理、應付」"]},{"page":107,"word":"だいなし【臺無し】","reading":"だいなし","meaning":"【臺無し】","examples":["◆ 楽しみにしていたキャンプも、雨で臺無しになった。「斷送、糟蹋」"]},{"page":107,"word":"タイミング","reading":"タイミング","meaning":"","examples":["◆ いつ頼みごとを切りだそうかとタイミングを見計らっている。「時機」"]},{"page":107,"word":"たくましい【逞しい】","reading":"たくましい","meaning":"【逞しい】","examples":["◆ 弱だった彼も、苦労してからすっかりたくましくなった。「堅強、旺盛、健壯」"]},{"page":107,"word":"たくみ【巧み】","reading":"たくみ","meaning":"【巧み】","examples":[]},{"page":108,"word":"たずさわる【攜わる】","reading":"たずさわる","meaning":"【攜わる】","examples":["◆ この仕事に攜わるのが私の小さい時からの夢でした。「參與、從事」"]},{"page":108,"word":"たっせい【達成】","reading":"たっせい","meaning":"【達成】","examples":["◆ 売り上げの目標を達成する。「達成、完成」"]},{"page":108,"word":"たてまえ【建前】","reading":"たてまえ","meaning":"【建前】","examples":["◆ 商人は、お客さま第一を建前としている。「方針、原則」","◆ 本音と建前は別だ。「場面話」"]},{"page":108,"word":"たどる【辿る】","reading":"たどる","meaning":"【辿る】","examples":["◆ 歴史をたどって、ことばの意味の変化を知る。「追溯、探索」","◆ 破滅(はめつ)の運命をたどる。「走向」"]},{"page":108,"word":"たどりつく【辿り着く】","reading":"たどりつく","meaning":"【辿り着く】","examples":["◆ やっと富士山の頂上にたどり着いた。「好不容易達到」"]},{"page":108,"word":"たばねる【束ねる】","reading":"たばねる","meaning":"【束ねる】","examples":["◆ 洗った髪を一つに束ねる。「包、捆、束」","◆ 町內を束ねる。「管理、整頓」"]},{"page":108,"word":"だぶだぶ","reading":"だぶだぶ","meaning":"","examples":["◆ 今の若者のあいだでは、だぶだぶのズボンが流行している。「又肥又大」","◆ ジュースをだぶだぶにかける。「滿、盈」"]},{"page":108,"word":"たもつ【保つ】","reading":"たもつ","meaning":"【保つ】","examples":["◆ 安定した生活を保つためには、最低限の収入が必要だ。「保持、維持」"]},{"page":108,"word":"たやすい【容易い】","reading":"たやすい","meaning":"【容易い】","examples":["◆ 彼の技術があれば、一日で仕上げるのはたやすい。「容易、輕易」"]},{"page":108,"word":"たよう【多様】","reading":"たよう","meaning":"【多様】","examples":["◆ 日本でも、僱用形態は多様になってきた。「多種多樣」"]},{"page":108,"word":"だるい","reading":"だるい","meaning":"","examples":["◆ 月曜の朝は、少し體がだるいように思う。「發倦、慵懶」"]},{"page":108,"word":"たるむ【弛む】","reading":"たるむ","meaning":"【弛む】","examples":["◆ 大きな仕事を一つ片づけたら、気がたるんでしまった。「鬆懈」"]},{"page":108,"word":"たんいつ【単一】","reading":"たんいつ","meaning":"【単一】","examples":["◆ 単一民族から成る國家は數少ない。「單一」"]},{"page":108,"word":"ちゃくもく【着目】","reading":"ちゃくもく","meaning":"【着目】","examples":["◆ 着目すべき點を間違えると、問題が思わぬ方向へ進んでしまう。「着眼、注目」"]},{"page":108,"word":"ちやほや","reading":"ちやほや","meaning":"","examples":["◆ 田中さんは一人っ子なので、ちやほやされて育った。「溺愛、嬌養」"]},{"page":108,"word":"ちゅうこく【忠告】","reading":"ちゅうこく","meaning":"【忠告】","examples":["◆ あの時、君の忠告がなければ、今頃私はどうなっていたかわからない。「忠告」"]},{"page":108,"word":"ちゅうしょう【中傷】","reading":"ちゅうしょう","meaning":"【中傷】","examples":["◆ そんな噂は、私を陥れるための中傷にすぎない。「中傷、誹謗」"]},{"page":108,"word":"ちょうほう【重寶】","reading":"ちょうほう","meaning":"【重寶】","examples":["◆ 彼女はよく気がつくので、皆から重寶されている。「器重、愛惜」","◆ いろいろに使えて重寶な用具。「便利、適用」"]},{"page":108,"word":"ちょくちょく","reading":"ちょくちょく","meaning":"","examples":["◆ 彼はちょくちょくこの店にくるので、近いうちに會えると思う。「時常、往往」"]},{"page":109,"word":"ちらっと／ちらりと","reading":"ちらっと／ちらりと","meaning":"","examples":["◆ 電車の中でちらっと見ただけなので、よく覚えていない。「一閃、一晃」"]},{"page":109,"word":"ついやす【費やす】","reading":"ついやす","meaning":"【費やす】","examples":["◆ 彼女は、一日のほとんどを読書に費やす。「花費」","◆ つまらないことでむだに時間を費やした。「浪費」"]},{"page":109,"word":"つうせつ【痛切】","reading":"つうせつ","meaning":"【痛切】","examples":["◆ 挑戦者はチャンピオンに敗れて、力の差を痛切に実感した。「痛切、深切」"]},{"page":109,"word":"つかのま【束の間】","reading":"つかのま","meaning":"【束の間】","examples":["◆ 彼は、束の間の休暇を思いっきり楽しんだ。「轉瞬、轉眼之間」"]},{"page":109,"word":"つきなみ【月並み】","reading":"つきなみ","meaning":"【月並み】","examples":["◆ 企畫會議は長時間に及んだが、月並みな案しか出なかった。「平庸、平凡」","◆ 月並みの行事。「每月」"]},{"page":109,"word":"つきる【盡きる】","reading":"つきる","meaning":"【盡きる】","examples":["◆ がむしゃらに働いてばかりいると、體力がつきてしまう。「用完、窮盡」"]},{"page":109,"word":"つくす【盡くす】","reading":"つくす","meaning":"【盡くす】","examples":["◆ 全力を盡くして戦ったが、いま一歩及ばなかった。「盡力、竭盡」"]},{"page":109,"word":"つくづく","reading":"つくづく","meaning":"","examples":["◆ つくづく會社が嫌になった。「深切、痛切」","◆ つくづく考える。「仔細」"]},{"page":109,"word":"つげる【告げる】","reading":"つげる","meaning":"【告げる】","examples":["◆ 別れを告げる場面は、涙を誘われる。「告知、通知」"]},{"page":109,"word":"つじつま【辻褄】","reading":"つじつま","meaning":"【辻褄】","examples":["◆ この小説は前半と後半で矛盾があり、話のつじつまが合わない。「條理、首尾、前後」"]},{"page":109,"word":"つつしむ【慎む】","reading":"つつしむ","meaning":"【慎む】","examples":["◆ 失禮にならないよう言葉を慎む。「謹慎、慎重」","◆ 病気中はタバコを慎みなさい。「節制」","◆ 謹んで新年のお慶びを申し上げます。「謹、敬」"]},{"page":109,"word":"つっぱる【突っ張る】","reading":"つっぱる","meaning":"【突っ張る】","examples":["◆ そんなに最後まで突っ張るのなら、もう勝手にしなさい。「支撐、頂」","◆ 橫腹が突っ張る。「突然別痛」"]},{"page":109,"word":"つとめて【努めて】","reading":"つとめて","meaning":"【努めて】","examples":["◆ 複雑な話を、努めて簡単に伝えようとした。「儘量、儘可能」"]},{"page":109,"word":"つねる【抓る】","reading":"つねる","meaning":"【抓る】","examples":["◆ 彼はあまりのうれしさに、夢ではないかと自分のほおをつねってみた。「擰、掐」"]},{"page":109,"word":"つのる【募る】","reading":"つのる","meaning":"【募る】","examples":["◆ 交通安全の標語を、広く一般から募ることにした。「徵集、招募」","◆ 離れれば離れるほど戀しさが募る。「越來越厲害」"]},{"page":109,"word":"つぶやく【呟く】","reading":"つぶやく","meaning":"【呟く】","examples":["◆ 獨り暮らしを始めてから、老人はしょっちゅう何かつぶやくようになった。「發牢騷」"]},{"page":109,"word":"つぶら【円ら】","reading":"つぶら","meaning":"【円ら】","examples":["◆ 子供のつぶらな瞳を見ていると、心がなごむ。「圓」"]},{"page":109,"word":"つぶる【瞑る】","reading":"つぶる","meaning":"【瞑る】","examples":["◆ 顔の前で手を叩かれると、人は思わず目をつぶる。「閉眼」","◆ いましばらく目をつぶっていてください、そのうちに彼もわかってくれるでしょう。「假裝不知道」"]},{"page":110,"word":"つまむ【摘む／撮む】","reading":"つまむ","meaning":"【摘む／撮む】","examples":["◆ どうぞ手でつまんで食べてください。「抓、揀」","◆ 要點をつまんで話す。「摘取」"]},{"page":110,"word":"つらなる【連なる】","reading":"つらなる","meaning":"【連なる】","examples":["◆ 國境近くに山々が連なっていた。「成排、連綿」","◆ 國際問題につらなる事件。「牽涉」","◆ 委員の末席につらなる。「列席」"]},{"page":110,"word":"つらぬく【貫く】","reading":"つらぬく","meaning":"【貫く】","examples":["◆ 初志を貫いて、目的の大學に入った。「貫徹、堅持」","◆ 運河の中央を貫いて流れる。「穿過」"]},{"page":110,"word":"つらねる【連ねる】","reading":"つらねる","meaning":"【連ねる】","examples":["◆ 修學旅行の一行は、５臺のバスを連ねて出発した。「連成一排」"]},{"page":110,"word":"てあて【手當】","reading":"てあて","meaning":"【手當】","examples":["◆ 給料には家族手當や住宅手當が含まれている。「津貼、補貼」"]},{"page":110,"word":"ていぎ【定義】","reading":"ていぎ","meaning":"【定義】","examples":["◆ 美しさの定義は、人それぞれ違うものです。「定義」"]},{"page":110,"word":"ていけい【提攜】","reading":"ていけい","meaning":"【提攜】","examples":["◆ 関連企業との提攜が、唯一殘された會社再建の道です。「協作、合作」"]},{"page":110,"word":"ていさい【體裁】","reading":"ていさい","meaning":"【體裁】","examples":["◆ パーティーの會場を體裁よく飾る。「門面、樣式」","◆ 私はお體裁を言えない性格だ。「奉承話」"]},{"page":110,"word":"ておくれ【手遅れ】","reading":"ておくれ","meaning":"【手遅れ】","examples":["◆ 醫者に見せた時には、病気はかなり進行していて、もはや手遅れだった。「耽誤、錯過」"]},{"page":110,"word":"てがかり【手掛かり】","reading":"てがかり","meaning":"【手掛かり】","examples":["◆ 犯人逮捕の手がかりを、一般市民からの情報によって得た。「線索、頭緒」"]},{"page":110,"word":"てがける【手掛ける】","reading":"てがける","meaning":"【手掛ける】","examples":["◆ 彼が手掛けた仕事のほとんどは、人々の高い評価を得ている。「親自動手」"]},{"page":110,"word":"てかず【手數】","reading":"てかず","meaning":"【手數】","examples":["◆ 忙しいので、あまり手數がかかる料理は作らなかった。「麻煩、周折」","◆ 手數は多いが決定打がない。「出拳數」"]},{"page":110,"word":"てがる【手軽】","reading":"てがる","meaning":"【手軽】","examples":["◆ 朝は、時間がないので、パンとコーヒーで手軽に食事を済ませる。「簡單」"]},{"page":110,"word":"てきぎ【適宜】","reading":"てきぎ","meaning":"【適宜】","examples":["◆ この料理は、仕上げにパセリを適宜散らすと良いだろう。「酌情、適當」"]},{"page":110,"word":"てぎわ【手際】","reading":"てぎわ","meaning":"【手際】","examples":["◆ 彼は手際よく魚を料理した。「手法、本領」"]},{"page":110,"word":"でくわす【出會す】","reading":"でくわす","meaning":"【出會す】","examples":["◆ こんな所であなたとでくわすなんて、思いもよらなかった。「偶然碰見」"]},{"page":110,"word":"てじゅん【手順】","reading":"てじゅん","meaning":"【手順】","examples":["◆ 作業に入るまえに手順を確認しておく。「程序、次序」"]},{"page":110,"word":"てぢか【手近】","reading":"てぢか","meaning":"【手近】","examples":["◆ 彼は自分の手近にあった灰皿を差し出した。「手邊、眼前」","◆ てぢかな例を挙げる。「常見、淺近」"]},{"page":110,"word":"てっきり【手っきり】","reading":"てっきり","meaning":"【手っきり】","examples":["◆ てっきりあなたの上司だと思い挨拶したが、どうも人違いだったようだ。「一定、必定」"]},{"page":111,"word":"てっする【徹する】","reading":"てっする","meaning":"【徹する】","examples":["◆ 彼らは、夜を徹して、翌日の會議の資料を準備した。「徹(夜)」"]},{"page":111,"word":"てなおし【出直し】","reading":"てなおし","meaning":"【出直し】","examples":["◆ 人材が集まらないので、計畫は最初から出直しになった。「重新開始」"]},{"page":111,"word":"てはい【手配】","reading":"てはい","meaning":"【手配】","examples":["◆ 事件の容疑者が、今夜、指名手配された。「通緝」","◆ 食事の手配をする。「安排、部署」"]},{"page":111,"word":"てはず【手筈】","reading":"てはず","meaning":"【手筈】","examples":["◆ 手はず通りなら、彼はもう到着している頃だ。「步驟、程序」"]},{"page":111,"word":"てほん【手本】","reading":"てほん","meaning":"【手本】","examples":["◆ まず手本を見せますから、後から自分でやってみてください。「範本」","◆ 彼は學生のよい手本だ。「模範、榜樣」"]},{"page":111,"word":"てまわし【手回し】","reading":"てまわし","meaning":"【手回し】","examples":["◆ 司會者の手回しがよかったので、式は順調に進んだ。「預先籌劃」"]},{"page":111,"word":"てもと【手元】","reading":"てもと","meaning":"【手元】","examples":["◆ 今あなたの手元にある印鑑をお借りしたいのですが。「身邊、手頭」"]},{"page":111,"word":"てんじる【転じる】","reading":"てんじる","meaning":"【転じる】","examples":["◆ ドラマでは、急に場面が転じて10年後になることがある。「轉換、轉變」"]},{"page":111,"word":"てんで","reading":"てんで","meaning":"","examples":["◆ 彼女はてんで作法を知らないので困る。「絲毫、完全、根本」"]},{"page":111,"word":"といあわせる【問い合わせる】","reading":"といあわせる","meaning":"【問い合わせる】","examples":["◆ 電話で商品について問い合わせる。「打聽、查詢」"]},{"page":111,"word":"とう【當】","reading":"とう","meaning":"【當】","examples":["◆ 當社のキャッチフレーズはさんざんなものにしたい。「本、現在」"]},{"page":111,"word":"どうかん【同感】","reading":"どうかん","meaning":"【同感】","examples":["◆ 記事を読んで、著者の主張には同感できるところが多々あった。「同感」"]},{"page":111,"word":"どうてい【到底】","reading":"どうてい","meaning":"【到底】","examples":["◆ これだけ點差をつけられては、どうてい勝てないだろう。「無論如何也」"]},{"page":111,"word":"どうとう【同等】","reading":"どうとう","meaning":"【同等】","examples":["◆ 私は、生徒達を全員同等に扱っているつもりだ。「同等」"]},{"page":111,"word":"どうどう【堂々】","reading":"どうどう","meaning":"【堂々】","examples":["◆ 意見を発表する間、堂々とした態度をくずさないようにした。「堂堂正正、無所顧忌」"]},{"page":111,"word":"どうにか","reading":"どうにか","meaning":"","examples":["◆ どうにか彼はこの難地を切り抜けた。「總算、好歹」"]},{"page":111,"word":"どうやら","reading":"どうやら","meaning":"","examples":["◆ どうやら雨も上がったようだから、外に出掛けよう。「多半、大概」","◆ 10時の飛行機にどうやら間に合いそうだ。「好歹、好容易」"]},{"page":111,"word":"とおざかる【遠ざかる】","reading":"とおざかる","meaning":"【遠ざかる】","examples":["◆ 汽笛がだんだんと遠ざかる。「離遠」","◆ 心臓を患って以來久しく酒とはにかく遠ざかっている。「節制、疏遠」"]},{"page":111,"word":"とかく","reading":"とかく","meaning":"","examples":["◆ 12月はとかく忙しくて、おちつかない。「這樣那樣、不知不覺之間」","◆ 寒い時にはとかく風邪を引きやすい。「動不動、總是」"]},{"page":112,"word":"とがめる【咎める】","reading":"とがめる","meaning":"【咎める】","examples":["◆ 彼は理由もなく人をとがめることはしない。「責備、責難」","◆ 深夜、警官にとがめられる。［盤問］","◆ とがめるから傷をいじっちゃいけないよ。「紅腫、發炎」"]},{"page":112,"word":"ときおり【時折】","reading":"ときおり","meaning":"【時折】","examples":["◆ 時折彼はこの家にやってくる。「有時、偶爾」"]},{"page":112,"word":"とぎれる【途切れる】","reading":"とぎれる","meaning":"【途切れる】","examples":["◆ 話がとぎれて気まずい沈黙の時間が流れた。「間斷、中斷」"]},{"page":112,"word":"どくじ【獨自】","reading":"どくじ","meaning":"【獨自】","examples":["◆ 獨自の製品を開発しないと、會社の業績は上がらないだろう。「獨自」"]},{"page":112,"word":"とげる【遂げる】","reading":"とげる","meaning":"【遂げる】","examples":["◆ 彼は獣醫になるという目的を遂げた。「達到、完成」"]},{"page":112,"word":"とだえる【途絶える】","reading":"とだえる","meaning":"【途絶える】","examples":["◆ 犯人の足どりはここで途絶えている。「中斷、斷絕」"]},{"page":112,"word":"とっさ【咄嗟】","reading":"とっさ","meaning":"【咄嗟】","examples":["◆ 地震が起こった時、私はとっさにガスの火を消した。「猛然、立刻」","◆ とっさの機転。「急中生智」"]},{"page":112,"word":"とつじょ【突如】","reading":"とつじょ","meaning":"【突如】","examples":["◆ 突如彼は席を立ち、そのまま教室から出て行った。「突然」"]},{"page":112,"word":"とどこおる【滯る】","reading":"とどこおる","meaning":"【滯る】","examples":["◆ 朝、夕のラッシュ時は、車の流れが滯る。「堵塞」","◆ 事務の滯りのきっかける。［耽擱、延遲］"]},{"page":112,"word":"ととのえる【整える、調える】","reading":"ととのえる","meaning":"【整える、調える】","examples":["◆ 彼女はデートの前に、服裝をもう一度整えた。「整理」","◆ 交渉をととのえる。「達成、談妥」"]},{"page":112,"word":"となえる【唱える】","reading":"となえる","meaning":"【唱える】","examples":["◆ 彼はこの説を唱えた最初の人だ。「提倡、主張」"]},{"page":112,"word":"とぼける【惚ける】","reading":"とぼける","meaning":"【惚ける】","examples":["◆ 自分の立場が悪くなると、父はすぐとぼける。「裝胡塗」","◆ 惚けるのがうまい。［出洋相、搞滑稽］"]},{"page":112,"word":"とぼしい【乏しい】","reading":"とぼしい","meaning":"【乏しい】","examples":["◆ もう三ヶ月も失業中なので、貯金が乏しくなってきた。「缺乏」"]},{"page":112,"word":"ドライ","reading":"ドライ","meaning":"","examples":["◆ 娘はドライな性格だと思われているが、本當はあれで涙もろい。「淡漠、理智」","◆ ドライな取り扱い。［枯燥無味］"]},{"page":112,"word":"トラブル","reading":"トラブル","meaning":"","examples":["◆ お客様とのトラブルは絶対避けてください。「糾紛」","◆ エンジントラブルで車が走行不能になる。「故障、事故」"]},{"page":112,"word":"とりあえず【取り敢えず】","reading":"とりあえず","meaning":"【取り敢えず】","examples":["◆ 母が入院したとの知らせに、とるものもとりあえず病院に駆けつけた。「趕忙、急忙」","◆ とりあえずビールをくれ。「暫時、姑且」"]},{"page":112,"word":"とりわけ","reading":"とりわけ","meaning":"","examples":["◆ 素晴らしい作品ばかりだったが、とりわけ彼女の絵は際立っていた。「尤其、格外」"]},{"page":112,"word":"とろける【蕩ける】","reading":"とろける","meaning":"【蕩ける】","examples":["◆ 最高級のフランス料理を食べて、舌がとろけそうだった。「溶化」","◆ とろけそうな笑顔。「心蕩神馳」"]},{"page":112,"word":"どわすれ【度忘れ】","reading":"どわすれ","meaning":"【度忘れ】","examples":["◆ 先生の名前を度忘れして恥をかいた。「一時想不起來」"]},{"page":112,"word":"とんだ","reading":"とんだ","meaning":"","examples":["◆ 交通事故で人を死なせるなんて、とんだことをしてしまった。「意外的」","◆ おまえはとんだことをしてくれたね。「嚴重的」"]},{"page":113,"word":"ないし【乃至】","reading":"ないし","meaning":"【乃至】","examples":["◆ 英語を學ぶために、アメリカないしイギリスに行きたい。「或者」","◆ 完成には５年ないし10年かかるだろう。「到、至」"]},{"page":113,"word":"ないしょ【內緒】","reading":"ないしょ","meaning":"【內緒】","examples":["◆ 花びんを割ってしまったことを、父には內緒にしておいた。「瞞着、祕密」"]},{"page":113,"word":"ないしん【內心】","reading":"ないしん","meaning":"【內心】","examples":["◆ 間に合ったから良かったものの、內心冷や冷やした。「內心、心中」"]},{"page":113,"word":"なおさら【尚更】","reading":"なおさら","meaning":"【尚更】","examples":["◆ 熱があるのならなおさらのこと、旅行は中止した方がいい。「更加、越發」"]},{"page":113,"word":"なげく【嘆く】","reading":"なげく","meaning":"【嘆く】","examples":["◆ 母は、息子が勉強しないで遊んでばかりいると嘆いた。「嘆惋、哀嘆」"]},{"page":113,"word":"なげだす【投げ出す】","reading":"なげだす","meaning":"【投げ出す】","examples":["◆ 練習がつらくて、途中で投げ出してしまった。「放棄、拋棄」","◆ 泥棒は手提げ金庫を投げ出して逃げた。［扔下、甩］","◆ 命を投げ出す。「豁出」"]},{"page":113,"word":"なごやか","reading":"なごやか","meaning":"","examples":["◆ お茶を飲みながら和やかに語り合った。「和諧」"]},{"page":113,"word":"なごり【名殘】","reading":"なごり","meaning":"【名殘】","examples":["◆ 冬のなごりの雪が、まだあちこちに見えた。「殘餘」","◆ いつまで話しても名殘は盡きない。「惜別、依戀」"]},{"page":113,"word":"なさけ【情け】","reading":"なさけ","meaning":"【情け】","examples":["◆ 人の情けにすがるのもよいが、自分の努力が肝心だ。「同情、慈悲」","◆ 情けを知る年ごろ。［愛情、戀情］","◆ なさけ容赦もなく。「情面、情義」"]},{"page":113,"word":"なさけない【情けない】","reading":"なさけない","meaning":"【情けない】","examples":["◆ こんなやさしい漢字も書けないなんて、情けない。「令人遺憾、可憐」","◆ 試験に不正をやるとは情けない。「可恥、可鄙」"]},{"page":113,"word":"なさけぶかい【情け深い】","reading":"なさけぶかい","meaning":"【情け深い】","examples":["◆ 情け深い人が、捨てられた子貓を拾って育ててくれた。「仁慈、富於同情心」"]},{"page":113,"word":"なじる【詰る】","reading":"なじる","meaning":"【詰る】","examples":["◆ 他人の失敗をなじるだけでは、問題は解決しない。「責問、責備」"]},{"page":113,"word":"なだかい【名高い】","reading":"なだかい","meaning":"【名高い】","examples":["◆ この村はブドウの産地として名高い。「有名、著名」"]},{"page":113,"word":"なつく【懐く】","reading":"なつく","meaning":"【懐く】","examples":["◆ 大好きの山田さんにはどんな犬でもよくなつく。「接近、喜歡」"]},{"page":114,"word":"なにげない【何気ない】","reading":"なにげない","meaning":"【何気ない】","examples":["◆ 何気なく口にした一言が人を傷つけることもある。「無意、無心」","◆ 彼は何気ない様子で席についた。「若無其事、假裝沒事」"]},{"page":114,"word":"なにとぞ【何卒】","reading":"なにとぞ","meaning":"【何卒】","examples":["◆ 契約の件は、なにとぞよろしくお願いします。「請…」"]},{"page":114,"word":"なにより【何より】","reading":"なにより","meaning":"【何より】","examples":["◆ 健康には睡眠が何よりだ。「再好不過、最好」","◆ 漫畫が何より好きだ。「比什麼都」"]},{"page":114,"word":"なまぐさい【生臭い】","reading":"なまぐさい","meaning":"【生臭い】","examples":["◆ 料理した後、魚の生臭いにおいが消しきらない。「腥、臊」"]},{"page":114,"word":"なまぬるい【生ぬるい】","reading":"なまぬるい","meaning":"【生ぬるい】","examples":["◆ 真夏の太陽に溫められて、海の水は生ぬるくなっていた。「微暖」","◆ そんな生ぬるいやり方ではだめだ。「不太徹底、不太嚴格」"]},{"page":114,"word":"なまみ【生身】","reading":"なまみ","meaning":"【生身】","examples":["◆ 生身の人間だから涙も流すし、興奮して熱くもなる。「肉身、肉體」"]},{"page":114,"word":"なめる【嘗める、舐める】","reading":"なめる","meaning":"【嘗める、舐める】","examples":["◆ ネコは體をなめて傷を治す。「舔」","◆ 試験をなめてかかったら、０點を取ってしまった。「輕視、小看」","◆ 辛酸をなめる。［嘗受、經歷］"]},{"page":114,"word":"ならびに【並びに】","reading":"ならびに","meaning":"【並びに】","examples":["◆ 裁判官、検事並びに弁護士は、司法試験に合格しなければなれない。「以及」"]},{"page":114,"word":"なりたつ【成り立つ】","reading":"なりたつ","meaning":"【成り立つ】","examples":["◆ みんなが法律を守らなければ、社會は成り立たない。「不能維持」","◆ 両者の間で契約が成り立ちました。「談妥」","◆ 日本は大多數の島から成り立つ。「構成、組成」"]},{"page":114,"word":"なれなれしい【馴れ馴れしい】","reading":"なれなれしい","meaning":"【馴れ馴れしい】","examples":["◆ 一度お茶を飲んだだけなのに、戀人のようになれなれしい態度をとる。「過分親暱」"]},{"page":114,"word":"なんだかんだ【何だ彼んだ】","reading":"なんだかんだ","meaning":"【何だ彼んだ】","examples":["◆ 學校を卒業してから、なんだかんだで20年になる。「這樣、那樣」"]},{"page":114,"word":"なんなりと","reading":"なんなりと","meaning":"","examples":["◆ 困ったら、どうぞ遠慮せずになんなりと相談してください。「無論什麼、不管什麼」"]},{"page":114,"word":"にかよう【似通う】","reading":"にかよう","meaning":"【似通う】","examples":["◆ あの二人は、姉妹のように顔が似通っている。「相似、類似」"]},{"page":114,"word":"にぎわう【賑う】","reading":"にぎわう","meaning":"【賑う】","examples":["◆ 年末の大売出しで、デパートはにぎわっていた。「熱鬧、繁華」"]},{"page":114,"word":"にげだす【逃げ出す】","reading":"にげだす","meaning":"【逃げ出す】","examples":["◆ 困難にぶつかって逃げ出していては何も解決しない。「逃跑、逃避」"]},{"page":114,"word":"にじむ【滲む】","reading":"にじむ","meaning":"【滲む】","examples":["◆ 一生懸命働く父の額には、汗がにじんでいた。「滲」","◆ 手紙に思いやりがにじんでいる。「反映出」"]},{"page":114,"word":"にせもの【偽物】","reading":"にせもの","meaning":"【偽物】","examples":["◆ だまされて、にせものの絵を買わされた。「假冒者」"]},{"page":114,"word":"になう【擔う】","reading":"になう","meaning":"【擔う】","examples":["◆ 彼は、次の時代を擔う有能な人材だ。「肩負、負擔」"]},{"page":115,"word":"にゅうしゅ【入手】","reading":"にゅうしゅ","meaning":"【入手】","examples":["◆ マイケル・ジャクソンのコンサートの切符は、入手が困難だ。「得到、取得」"]},{"page":115,"word":"にんじょう【人情】","reading":"にんじょう","meaning":"【人情】","examples":["◆ 彼は人情が厚いので、困った時は頼りになる。「人情」"]},{"page":115,"word":"にんめい【任命】","reading":"にんめい","meaning":"【任命】","examples":["◆ 開発チームのリーダーに任命されて、責任の重さを感じた。「任命」"]},{"page":115,"word":"ぬけだす【抜け出す】","reading":"ぬけだす","meaning":"【抜け出す】","examples":["◆ 経済は、いよいよ不況を抜け出して、好況の局面に入った。「擺脫」"]},{"page":115,"word":"ね【音】","reading":"ね","meaning":"【音】","examples":["◆ 靜かな夜、誰かが吹く笛の音が聞こえてきた。「樂音」","◆ つらい練習に音を上げた。「叫苦」"]},{"page":115,"word":"ねいろ【音色】","reading":"ねいろ","meaning":"【音色】","examples":["◆ バイオリンの音色にはどこかさびしさがある。「音色」"]},{"page":115,"word":"ねうち【値打ち】","reading":"ねうち","meaning":"【値打ち】","examples":["◆ これは古い品だが、こっとう品としての値打ちはない。「價值」"]},{"page":115,"word":"ねじれる【捩れる】","reading":"ねじれる","meaning":"【捩れる】","examples":["◆ ねじれたさぎは使い物にならない。「彎曲、扭歪」","◆ あいつは性格がねじれている。「乖僻」"]},{"page":115,"word":"ねたむ【妬む】","reading":"ねたむ","meaning":"【妬む】","examples":["◆ 出世をねたんだ人から、彼はいじわるを受けた。「嫉妒」"]},{"page":115,"word":"ねだる","reading":"ねだる","meaning":"","examples":["◆ 結婚10年目の記念に、妻は夫にダイヤモンドの指輪をねだった。「死乞白賴的要求」"]},{"page":115,"word":"ねびき【値引き】","reading":"ねびき","meaning":"【値引き】","examples":["◆ 閉店近くになると、食品は一斉に値引きされて安くなる。「降價、減價」"]},{"page":115,"word":"ねまわし【根回し】","reading":"ねまわし","meaning":"【根回し】","examples":["◆ 會議の前に出席者に根回ししておいたので、提案はすんなり通った。「事前講明、打下基礎」"]},{"page":115,"word":"ねる【練る、錬る】","reading":"ねる","meaning":"【練る、錬る】","examples":["◆ うどんは、粉に水と塩を加えてよく練って作る。「攪拌、揉和」","◆ 膽力を錬る。「鍛鍊」","◆ 構想をねる。［斟酌、推敲］"]},{"page":115,"word":"ねんちょう【年長】","reading":"ねんちょう","meaning":"【年長】","examples":["◆ 彼は私より３歳、年長だ。「年長」"]},{"page":115,"word":"ノイローゼ","reading":"ノイローゼ","meaning":"","examples":["◆ 仕事が性格に合わなかったせいで、ノイローゼになった。「神經過敏、神經衰弱」"]},{"page":115,"word":"のうにゅう【納入】","reading":"のうにゅう","meaning":"【納入】","examples":["◆ 期限までに授業料を納入する。「交納、繳納」"]},{"page":115,"word":"のがす【逃す】","reading":"のがす","meaning":"【逃す】","examples":["◆ 釣り糸が切れて、大きな魚を逃してしまった。「放過、錯過」"]},{"page":115,"word":"のがれる【逃れる】","reading":"のがれる","meaning":"【逃れる】","examples":["◆ 臺風から逃れるために、漁船は進路を変えた。「逃避、擺脫」"]},{"page":115,"word":"のきなみ【軒並み】","reading":"のきなみ","meaning":"【軒並み】","examples":["◆ 隣近所が、軒並み泥棒の被害にあった。「每家」","◆ 公共料金がのきなみ値上げされた。「一律」"]},{"page":115,"word":"のぞましい【望ましい】","reading":"のぞましい","meaning":"【望ましい】","examples":["◆ 応募書類は、事前に書いてくることが望ましい。「最好、最理想」"]},{"page":116,"word":"のぞむ【臨む】","reading":"のぞむ","meaning":"【臨む】","examples":["◆ 十分に準備をして試験に臨んだ。「面對、參加」"]},{"page":116,"word":"のっとる【乗っ取る】","reading":"のっとる","meaning":"【乗っ取る】","examples":["◆ 飛行機が、武器を持った數人の男に乗っ取られた。「劫持、侵佔」"]},{"page":116,"word":"のどか【長閑】","reading":"のどか","meaning":"【長閑】","examples":["◆ 風もないのどかな春の１日を、戀人と過ごした。「和暖、晴朗」","◆ 試験が終わって、長閑な気持ちで一日を送る。「悠閒、寧靜」"]},{"page":116,"word":"ののしる【罵る】","reading":"ののしる","meaning":"【罵る】","examples":["◆ だまされた彼は、相手のことをののしった。「謾罵、咒罵」"]},{"page":116,"word":"のべ【延べ】","reading":"のべ","meaning":"【延べ】","examples":["◆ この建物の延べ牀面積は500平方メートルだ。「共計、總計」"]},{"page":116,"word":"はあく【把握】","reading":"はあく","meaning":"【把握】","examples":["◆ あまりに突然だったので、事態を把握するのに時間がかかった。「掌握」"]},{"page":116,"word":"はいけい【背景】","reading":"はいけい","meaning":"【背景】","examples":["◆ 犯罪の背景には、少年時代の貧しい環境がある。「背景」"]},{"page":116,"word":"はいご【背後】","reading":"はいご","meaning":"【背後】","examples":["◆ 事件の背後に、大物政治家の影がちらつく。「背後、幕後」"]},{"page":116,"word":"はいしゃく【拝借】","reading":"はいしゃく","meaning":"【拝借】","examples":["◆ 事態を解決するために、あなたのお知恵を拝借したい。「幫、借」"]},{"page":116,"word":"はいぶん【配分】","reading":"はいぶん","meaning":"【配分】","examples":["◆ 遺産の配分をめぐって、相続人の間で爭いが起きた。「分配」"]},{"page":116,"word":"はいれつ【配列】","reading":"はいれつ","meaning":"【配列】","examples":["◆ コンビニやスーパーでは、商品の配列に相當の工夫がある。「排列」"]},{"page":116,"word":"はかどる【捗る】","reading":"はかどる","meaning":"【捗る】","examples":["◆ 仕事が思ったよりはかどったので、早く帰ることができた。「進展順利」"]},{"page":116,"word":"はかない【儚い、果敢ない】","reading":"はかない","meaning":"【儚い、果敢ない】","examples":["◆ 10歳のはかない一生を終えた。「短暫」","◆ はかない夢に終わる。「虛幻」"]},{"page":116,"word":"はぐ【剝ぐ】","reading":"はぐ","meaning":"【剝ぐ】","examples":["◆ 罰として官位を剝ぐ。「剝奪」","◆ 強盜は、身ぐるみはいてすべてを持ち去った。「扒下、剝下」"]},{"page":116,"word":"はくがい【迫害】","reading":"はくがい","meaning":"【迫害】","examples":["◆ 権力者の迫害に耐えて正義を貫いた。「迫害」"]},{"page":116,"word":"はくじょう【白狀】","reading":"はくじょう","meaning":"【白狀】","examples":["◆ 今だから白狀するが、実は昔、悪いことをしたことがある。「坦白、招認」"]},{"page":116,"word":"はくぜん【漠然】","reading":"はくぜん","meaning":"【漠然】","examples":["◆ 彼のあいまいな態度に、彼女は漠然とした疑いをもった。「含糊、模糊、隱隱」"]},{"page":116,"word":"はげます【勵ます】","reading":"はげます","meaning":"【勵ます】","examples":["◆ 傷ついた友人を勵ました。「激勵、鼓勵」"]},{"page":116,"word":"はげる【剝げる】","reading":"はげる","meaning":"【剝げる】","examples":["◆ 壁のペンキがはげたので塗り直した。「剝落」"]},{"page":117,"word":"はじく【弾く】","reading":"はじく","meaning":"【弾く】","examples":["◆ このコートは防水加工がしてあって水をはじく。「防、抗」","◆ 弦を弾く。「彈」"]},{"page":117,"word":"はじらう【恥じらう】","reading":"はじらう","meaning":"【恥じらう】","examples":["◆ 彼女は恥じらって、呼ばれてもステージに上がらなかった。「害羞」"]},{"page":117,"word":"はじる【恥じる】","reading":"はじる","meaning":"【恥じる】","examples":["◆ 世間に恥じるような行為をしてはならない。「羞愧、慚愧」"]},{"page":117,"word":"はしわたし【橋渡し】","reading":"はしわたし","meaning":"【橋渡し】","examples":["◆ 家を売りたい人と買いたい人がいたので、その橋渡しをした。「搭橋、中間人」"]},{"page":117,"word":"はずむ【弾む】","reading":"はずむ","meaning":"【弾む】","examples":["◆ 新たな期待にこころが弾む。「情緒高漲」","◆ ５階まで駆け上がったら息が弾んだ。「氣喘」","◆ お禮は弾むからよろしく頼むよ。「一高興，一狠心拿出很多錢」","◆ このボールはよく弾む。「跳、蹦、彈」"]},{"page":117,"word":"はそん【破損】","reading":"はそん","meaning":"【破損】","examples":["◆ 破損したガラス窓から冷たい風が吹き込んできた。「破損、損壞」"]},{"page":117,"word":"はっせい【発生】","reading":"はっせい","meaning":"【発生】","examples":["◆ 霧が発生したので、高速道路で事故が多発した。「發生」"]},{"page":117,"word":"はつみみ【初耳】","reading":"はつみみ","meaning":"【初耳】","examples":["◆ そんなことを知らなかった。初耳だ。「初次聽到」"]},{"page":117,"word":"はて【果て】","reading":"はて","meaning":"【果て】","examples":["◆ 冒険を求めて世界の果てまで旅行した。「邊際、盡頭」"]},{"page":117,"word":"はてる","reading":"はてる","meaning":"","examples":["◆ 夏の暑さに、すっかりはててしまった。「疲乏、精疲力竭」"]},{"page":117,"word":"はなはだ【甚だ】","reading":"はなはだ","meaning":"【甚だ】","examples":["◆ あのチームが負けたのは、はなはだ殘念だ。「太、非常」"]},{"page":117,"word":"はなばなしい【華々しい】","reading":"はなばなしい","meaning":"【華々しい】","examples":["◆ 若い時は華々しく活躍したが、最近は目立たない。「轟轟烈烈」","◆ 華々しい結婚式。「豪華、堂皇」"]},{"page":117,"word":"はばむ【阻む】","reading":"はばむ","meaning":"【阻む】","examples":["◆ 氷の割れ目が阻み、冒険家は、それ以上進めなかった。「阻礙、阻擋」"]},{"page":117,"word":"はまる【嵌まる】","reading":"はまる","meaning":"【嵌まる】","examples":["◆ 型にはまったこれまでの生活を捨て、自由に生きることにした。「束縛、陷入」","◆ その條件にぴったりはまる。「恰好合適」","◆ テレビゲームにはまる。「熱中、入迷」"]},{"page":117,"word":"はやす【生やす】","reading":"はやす","meaning":"【生やす】","examples":["◆ 兄は最近ひげを生やしている。「留」","◆ ついに彼も、この土地に根を生やした。「紮根，使…生長」"]},{"page":117,"word":"はらはら","reading":"はらはら","meaning":"","examples":["◆ 運転手がスピードを出すのではらはらした。「捏一把汗、心驚膽戰」","◆ 桜の花びらがはらはらと舞う。「飄落」"]},{"page":117,"word":"ばらまく【ばら撒く】","reading":"ばらまく","meaning":"【ばら撒く】","examples":["◆ 財布の口が開いていたのに気付かず、小銭をばらまいてしまった。「散佈、到處」"]},{"page":117,"word":"はるか【遙か】","reading":"はるか","meaning":"【遙か】","examples":["◆ はるかかなたの水平線から朝日が昇ってきた。「遠方、遙遠」"]},{"page":118,"word":"はれる【腫れる】","reading":"はれる","meaning":"【腫れる】","examples":["◆ などられて、目の回りがはれた。「腫」"]},{"page":118,"word":"はんじょう【繁盛】","reading":"はんじょう","meaning":"【繁盛】","examples":["◆ 安くてうまいラーメンが評判になって、お店が繁盛している。「繁盛」"]},{"page":118,"word":"はんする【反する】","reading":"はんする","meaning":"【反する】","examples":["◆ 規則に反すると、罰を與えられる。「違反」","◆ 父親の希望に反して學者にはならなかった。「相反」"]},{"page":118,"word":"ばんのう【萬能】","reading":"ばんのう","meaning":"【萬能】","examples":["◆ この薬は萬能で、どんな病気にも効く。「萬能、全能」"]},{"page":118,"word":"はんぱ【半端】","reading":"はんぱ","meaning":"【半端】","examples":["◆ みんなで分けたら半端がでたので、ほしい人に餘計にあげた。「零碎、零散」","◆ 半端な態度はよくない。「不徹底」","◆ 半端な人間になるな。「無用的人」"]},{"page":118,"word":"はんぱつ【反発】","reading":"はんぱつ","meaning":"【反発】","examples":["◆ 學生の反発が強いので、夏休みの補習は中止した。「反抗、反感」","◆ 磁石の同極は反発しあう。「排斥」"]},{"page":118,"word":"ひいては","reading":"ひいては","meaning":"","examples":["◆ 人の世話をすることが、ひいては自分のためにもなる。「不但…而且、進而」"]},{"page":118,"word":"ひかえる【控える】","reading":"ひかえる","meaning":"【控える】","examples":["◆ 最近太ったので、甘い物をひかえている。「控制、抑制」","◆ 大切なことを手帳にひかえておく。「記錄」","◆ 戦車部隊が次の攻撃に備えて控えている。「等候、待命」"]},{"page":118,"word":"ひかん【悲観】","reading":"ひかん","meaning":"【悲観】","examples":["◆ いつまでたっても成績が上がらないのを悲観して、退學してしまった。「悲觀」"]},{"page":118,"word":"ひごろ【日頃】","reading":"ひごろ","meaning":"【日頃】","examples":["◆ 彼の成功は、日頃の努力が実を結んだものだ。「平時、平常」"]},{"page":118,"word":"ひそか【密か】","reading":"ひそか","meaning":"【密か】","examples":["◆ 二人は誰にも気付かれず、ひそかに愛し合っていた。「暗中、悄悄」"]},{"page":118,"word":"ひたす【浸す】","reading":"ひたす","meaning":"【浸す】","examples":["◆ 幹しシイタケは、水に浸して、戻してから料理する。「浸泡」"]},{"page":118,"word":"ひたすら","reading":"ひたすら","meaning":"","examples":["◆ 彼は、ただひたすら小説を書き続けた。「只顧、一味」"]},{"page":118,"word":"ひっかく【引っ掻く】","reading":"ひっかく","meaning":"【引っ掻く】","examples":["◆ 貓を無理に抱こうとしたら、つめで腕をひっかかれた。「搔、抓」"]},{"page":118,"word":"ひっしゅう【必修】","reading":"ひっしゅう","meaning":"【必修】","examples":["◆ 英語は必修だが、美術は選択科目だ。「必修」"]},{"page":118,"word":"びっしょり","reading":"びっしょり","meaning":"","examples":["◆ 暑かったので、汗をびっしょりかいた。「溼透」"]},{"page":118,"word":"ひつぜん【必然】","reading":"ひつぜん","meaning":"【必然】","examples":["◆ 古いものが消え去り、新しいものが主流になるのは、歴史の必然だ。「必然」"]},{"page":118,"word":"ひってき【匹敵】","reading":"ひってき","meaning":"【匹敵】","examples":["◆ 彼は高校生だが、大人の選手に匹敵する実力を持っている。「匹敵、比得上」"]},{"page":118,"word":"ひといき【一息】","reading":"ひといき","meaning":"【一息】","examples":["◆ この仕事が終ったら、一息入れてコーヒーでも飲もう。「稍微休息一下」","◆ 一息つくひまもないぐらい忙しい。「歇口氣」","◆ 一息に仕上げる。「一口氣」","◆ 彼はもう一息のところで負けた。「一把勁兒」"]},{"page":119,"word":"ひとがら【人柄】","reading":"ひとがら","meaning":"【人柄】","examples":["◆ 彼女は美人な上に、人柄もいいので、みんなに好かれている。「人品、人格」"]},{"page":119,"word":"ひとすじ【一筋】","reading":"ひとすじ","meaning":"【一筋】","examples":["◆ 彼は忍耐一筋の苦労人なので、失敗してもくじけない。「一心一意」"]},{"page":119,"word":"ひとめ【人目】","reading":"ひとめ","meaning":"【人目】","examples":["◆ 逃亡中の犯人は、晝間は人目につくので、夜行動した。「衆目」"]},{"page":119,"word":"ひどり【日取り】","reading":"ひどり","meaning":"【日取り】","examples":["◆ 退院の日取りは、今週中に決まる。「日期、日程」"]},{"page":119,"word":"ひなた【日向】","reading":"ひなた","meaning":"【日向】","examples":["◆ 貓が、日向で気持ちよさそうに眠っている。「朝陽的地方」","◆ 日向でほこりを立てる。「沒事找事」"]},{"page":119,"word":"ひび【罅】","reading":"ひび","meaning":"【罅】","examples":["◆ そのアパートは、建ってから30年にもなるので、壁にひびが入っている。「裂縫、裂紋」","◆ 友情にひびが入った。「人的關係發生裂痕」"]},{"page":119,"word":"ひやかす【冷やかす】","reading":"ひやかす","meaning":"【冷やかす】","examples":["◆ 新婚の彼を周りの女子社員がいつも冷やかしている。「調侃、開玩笑」"]},{"page":119,"word":"ひょっとしたら","reading":"ひょっとしたら","meaning":"","examples":["◆ ひょっとしたら雨が降るかもしれないから、傘を持って行こう。「也許、或許」"]},{"page":119,"word":"ひらたい【平たい】","reading":"ひらたい","meaning":"【平たい】","examples":["◆ 平たい皿に料理を美しく盛り付ける。「平、扁平」","◆ 平たい言葉で述べる。「淺顯、簡潔」"]},{"page":119,"word":"ふい【不意】","reading":"ふい","meaning":"【不意】","examples":["◆ 不意に呼び止められて、びっくりした。「冷不防、突然」"]},{"page":119,"word":"ブーム","reading":"ブーム","meaning":"","examples":["◆ 社交ダンスが、最近ブームになっている。「流行、潮流」"]},{"page":119,"word":"ふかぶか","reading":"ふかぶか","meaning":"","examples":["◆ 靴がぶかぶかだったので、走ったら脫げてしまった。「肥大」"]},{"page":119,"word":"ふくれる【膨れる】","reading":"ふくれる","meaning":"【膨れる】","examples":["◆ 夕食後、お腹がふくれたので、眠くなった。「膨脹」","◆ あの子は、叱られるとふくれる。「噘嘴、不高興」"]},{"page":119,"word":"ふさわしい【相応しい】","reading":"ふさわしい","meaning":"【相応しい】","examples":["◆ ホテルでのパーティーには、その場にふさわしい服裝で出かける。「相稱、相符」"]},{"page":119,"word":"ふしん【不審】","reading":"ふしん","meaning":"【不審】","examples":["◆ 夜遅く一人でぶらついていたら、不審に思われて、警察に通報された。「可疑」"]},{"page":119,"word":"ふしん【不振】","reading":"ふしん","meaning":"【不振】","examples":["◆ 心配事があって、食慾不振になった。「不佳」"]},{"page":119,"word":"ぶつぎ【物議】","reading":"ぶつぎ","meaning":"【物議】","examples":["◆ 胸死の判定基準が公表され、物議をかもしている。「公衆的批評」"]},{"page":119,"word":"ふっきゅう【復舊】","reading":"ふっきゅう","meaning":"【復舊】","examples":["◆ 大地震のあと、懸命の復舊作業が続けられた。「恢復原狀」"]},{"page":120,"word":"ぶっし【物資】","reading":"ぶっし","meaning":"【物資】","examples":["◆ 災害にあった國に、食料や醫薬品などの物資を援助する。「物資」"]},{"page":120,"word":"ふとう【不當】","reading":"ふとう","meaning":"【不當】","examples":["◆ みんなと同じように働いているのに、私だけ給料が不當に低い。「不合理」"]},{"page":120,"word":"ぶなん【無難】","reading":"ぶなん","meaning":"【無難】","examples":["◆ 良く知らない人に対しては、丁寧に接する方が無難だ。「無可非議、說得過去」"]},{"page":120,"word":"ふつう【普通】","reading":"ふつう","meaning":"【普通】","examples":["◆ 教科書の記述は、普通的なものが望ましい。「普通」"]},{"page":120,"word":"ふまえる【踏まえる】","reading":"ふまえる","meaning":"【踏まえる】","examples":["◆ 理想もよいが、常に現実を踏まえて計畫を立てるべきだ。「依據、根據」","◆ 揺れている甲板をしっかり踏まえた。「踏、踩」"]},{"page":120,"word":"ふみこむ【踏み込む】","reading":"ふみこむ","meaning":"【踏み込む】","examples":["◆ 表面だけの議論ではなく、もう一歩踏み込んだ意見がほしい。「跨進」"]},{"page":120,"word":"ふらふら","reading":"ふらふら","meaning":"","examples":["◆ 徹夜した次の日は疲れてふらふらだった。「搖晃、暈乎乎」","◆ 考えがふらふらと定まらない。「遊移不定」"]},{"page":120,"word":"ぶらぶら","reading":"ぶらぶら","meaning":"","examples":["◆ 暇なので、町をぶらぶらした。「溜達」","◆ 定年退職した父は、家でぶらぶらしている。「賦閒」"]},{"page":120,"word":"ふり","reading":"ふり","meaning":"","examples":["◆ お年寄りが困っていたら、知らないふりをせずに助けよう。「裝作、假裝」"]},{"page":120,"word":"ふりかえる【振り返る】","reading":"ふりかえる","meaning":"【振り返る】","examples":["◆ 聲をかけられて振り返ると、學生時代の友人だった。「回頭看」","◆ 過去を振り返って反省する。「回顧、回首」"]},{"page":120,"word":"ふりだし【振り出し】","reading":"ふりだし","meaning":"【振り出し】","examples":["◆ 容疑者が犯人ではなかったことが判明し、捜査は振り出しに戻った。「出發點、最初」","◆ 振り出しの日付。「開出票據」"]},{"page":120,"word":"ふるわせる【震わせる】","reading":"ふるわせる","meaning":"【震わせる】","examples":["◆ 小犬は、雨にぬれて全身を震わせていた。「使…哆嗦」"]},{"page":120,"word":"ふんしつ【紛失】","reading":"ふんしつ","meaning":"【紛失】","examples":["◆ 旅行中パスポートを紛失し、予約した飛行機に乗れなかった。「丟失」"]},{"page":120,"word":"ふんだん","reading":"ふんだん","meaning":"","examples":["◆ ハリウッド映畫は、資金をふんだんに使って作られるので、豪華で面白い。「大量、很多」"]},{"page":120,"word":"へいこう【閉口】","reading":"へいこう","meaning":"【閉口】","examples":["◆ 暑い日に、クーラーもないところで、１時間も待たされて閉口した。「受不了、喫不消」","◆ 彼は問い詰められて閉口した。「閉口無言」"]},{"page":120,"word":"へきえき","reading":"へきえき","meaning":"","examples":["◆ あの人の自慢話にはへきえきする。「感到爲難、夠人」"]},{"page":120,"word":"ぺこぺこ","reading":"ぺこぺこ","meaning":"","examples":["◆ お腹がすいてぺこぺこだ。「餓、空」","◆ 上役にぺこぺこする。「點頭哈腰」"]},{"page":120,"word":"へだたる【隔たる】","reading":"へだたる","meaning":"【隔たる】","examples":["◆ 街から遠く隔たった農村に、彼女は暮らしている。「距離、相隔」"]},{"page":120,"word":"べんかい【弁解】","reading":"べんかい","meaning":"【弁解】","examples":["◆ みんなに迷惑をかけたのだから、弁解するより、まず謝るのが先だ。「辯解」"]},{"page":121,"word":"ほうしき【方式】","reading":"ほうしき","meaning":"【方式】","examples":["◆ 正確な統計資料を作るため、新しい計算方式を採用した。「方式」"]},{"page":121,"word":"ほうじる【報じる】","reading":"ほうじる","meaning":"【報じる】","examples":["◆ 犯人逮捕のニュースが報じられた。「報知」","◆ 恩に報じる。「報答」"]},{"page":121,"word":"ぼうぜん【茫然】","reading":"ぼうぜん","meaning":"【茫然】","examples":["◆ 地震で家が全壊し、しばらくぼう然としていた。「茫然若失」"]},{"page":121,"word":"ほうりこむ【放り込む】","reading":"ほうりこむ","meaning":"【放り込む】","examples":["◆ 突然お客さんが來たので、荷物を押し入れに放り込んだ。「投入、扔進去」"]},{"page":121,"word":"ほうりだす【放り出す】","reading":"ほうりだす","meaning":"【放り出す】","examples":["◆ 疲れると、勉強を放り出してテレビを見る。「放棄、丟開」","◆ 學校を放り出される。「開除」"]},{"page":121,"word":"ぼける【惚ける、呆ける、暈ける】","reading":"ぼける","meaning":"【惚ける、呆ける、暈ける】","examples":["◆ この寫真はピントがぼけている。「模糊」","◆ 年を取って頭がぼけてしまった。「糊塗、發呆」"]},{"page":121,"word":"ほころびる【綻びる】","reading":"ほころびる","meaning":"【綻びる】","examples":["◆ 古いシャツの縫い目がほころびていた。「開線」","◆ 梅の蕾が綻び始める。「綻開」"]},{"page":121,"word":"ほっさ【発作】","reading":"ほっさ","meaning":"【発作】","examples":["◆ 彼の自殺は、遺書もなく、発作的なものだったらしい。「突然性的、發作性的」"]},{"page":121,"word":"ぼっしゅう【沒収】","reading":"ぼっしゅう","meaning":"【沒収】","examples":["◆ ブランド品のにせものを製造していた業者が逮捕され、製品は全部沒収された。「沒收」"]},{"page":121,"word":"ほっそく【発足】","reading":"ほっそく","meaning":"【発足】","examples":["◆ ボランティアの連絡組織が発足した。「成立」"]},{"page":121,"word":"ほっと","reading":"ほっと","meaning":"","examples":["◆ けがが意外と軽かったので、ほっとした。「鬆了一口氣」"]},{"page":121,"word":"ほどける【解ける】","reading":"ほどける","meaning":"【解ける】","examples":["◆ 固く結んであったので、ひもがなかなかほどけなかった。「解開、鬆開」"]},{"page":121,"word":"ほどこす【施す】","reading":"ほどこす","meaning":"【施す】","examples":["◆ 救急車が到着する前に、応急処置を施した。「施行」","◆ 恩恵を施す。「賙濟、施捨」","◆ おのれの欲せざるところを人に施すことなかれ。「己所不欲勿施於人」"]},{"page":121,"word":"ほとり","reading":"ほとり","meaning":"","examples":["◆ そのホテルは、湖のほとりにあって景色が良かった。「邊、畔」"]},{"page":121,"word":"ぼやく","reading":"ぼやく","meaning":"","examples":["◆ 彼は、給料が安いと、いつもぼやいている。「嘟噥、發牢騷」"]},{"page":121,"word":"ぼやける","reading":"ぼやける","meaning":"","examples":["◆ 霧のため、景色がぼやけてよく見えない。「模糊、不清楚」"]},{"page":121,"word":"ほろびる【滅びる】","reading":"ほろびる","meaning":"【滅びる】","examples":["◆ 千年続いた王國は、隣國との戦爭に敗れ滅びた。「滅亡、滅絕」"]},{"page":121,"word":"ほんかく【本格】","reading":"ほんかく","meaning":"【本格】","examples":["◆ 畫家の弟子になって、油絵を本格的に學んだ。「正規、正式」"]},{"page":121,"word":"ほんね【本音】","reading":"ほんね","meaning":"【本音】","examples":["◆ 本音を聞き出そうとしたが、彼はなかなか明かそうとしなかった。「真心話」"]},{"page":121,"word":"ほんば【本場】","reading":"ほんば","meaning":"【本場】","examples":["◆ 上海で本場の中華料理を味わう。「發源地」"]},{"page":122,"word":"まえおき【前置き】","reading":"まえおき","meaning":"【前置き】","examples":["◆ 前置きは抜きにして、すぐに本題に入ろう。「開場白」"]},{"page":122,"word":"まえもって【前もって】","reading":"まえもって","meaning":"","examples":["◆ 前もって地図で調べておいたので、道に迷わないですんだ。「事先、預先」"]},{"page":122,"word":"まかなう【賄う】","reading":"まかなう","meaning":"【賄う】","examples":["◆ 生活は夫の給料で賄っている。「維持、提供」"]},{"page":122,"word":"まぎらわしい【紛らわしい】","reading":"まぎらわしい","meaning":"【紛らわしい】","examples":["◆ 最近は似たような名前の會社が多いので、紛らわしい。「容易混淆、不易分辨」"]},{"page":122,"word":"まぎれる【紛れる】","reading":"まぎれる","meaning":"【紛れる】","examples":["◆ たいくつな時、音楽を聞いていると、気が紛れる。「解悶、派遣」"]},{"page":122,"word":"まごつく【間誤付く】","reading":"まごつく","meaning":"【間誤付く】","examples":["◆ 初めてのところなので、何がどこにあるのかわからず、まごついた。「茫然不知所措」"]},{"page":122,"word":"まことに【誠に】","reading":"まことに","meaning":"【誠に】","examples":["◆ わざわざお見舞いにきていただき、まことにありがとうございました。「實在、非常」"]},{"page":122,"word":"まさしく【正しく】","reading":"まさしく","meaning":"【正しく】","examples":["◆ 食器といってもここまで美しく仕上げてあると、これはまさしく芸術だ。「的確、沒錯」"]},{"page":122,"word":"まし","reading":"まし","meaning":"","examples":["◆ ランチにコーヒーをつけると、100円増しになります。「增加、增多」","◆ こんなのなら、ないほうがましだ。「比…好些」"]},{"page":122,"word":"まじえる【交える】","reading":"まじえる","meaning":"【交える】","examples":["◆ 講師は冗談を交えて面白く話したので、難しい講義も退屈しなかった。「夾雜、摻雜」","◆ 言葉を交える。「交換」"]},{"page":122,"word":"まして【況して】","reading":"まして","meaning":"【況して】","examples":["◆ 健康な人でさえ、この暑さはこたえる。まして病人は、なおさらだ。「何況、況且」"]},{"page":122,"word":"マスコミ【マスコミュニケーション】","reading":"マスコミ","meaning":"【マスコミュニケーション】","examples":["◆ その小説は、テレビや雑誌などのマスコミに取り上げられ、売れ行きが伸びた。「宣傳媒介」"]},{"page":122,"word":"またがる【跨る】","reading":"またがる","meaning":"【跨る】","examples":["◆ 登山ルートは、富山県と長野県にまたがっている。「橫跨」"]},{"page":122,"word":"まちどおしい【待ち遠しい】","reading":"まちどおしい","meaning":"【待ち遠しい】","examples":["◆ ７月になると、夏休みが待ち遠しい。「盼望、急切等待」"]},{"page":122,"word":"まちのぞむ【待ち望む】","reading":"まちのぞむ","meaning":"【待ち望む】","examples":["◆ 待ち望んでいた友人との再會が、やっと実現した。「期待、殷切希望」"]},{"page":122,"word":"まちまち【區々】","reading":"まちまち","meaning":"【區々】","examples":["◆ 學生の國籍はまちまちで、中國人もいればアメリカ人もいる。「形形色色」"]},{"page":122,"word":"まぬかれる【免れる】","reading":"まぬかれる","meaning":"【免れる】","examples":["◆ 彼だけホテルのフロントに貴重品を預けておいたので、盜難の被害を免れた。「避免、擺脫」"]},{"page":122,"word":"またたき【瞬き】","reading":"またたき","meaning":"【瞬き】","examples":["◆ びっくりして、まばたきもせずに相手の顔を見つめた。「眨眼」"]},{"page":122,"word":"まひ【麻痺】","reading":"まひ","meaning":"【麻痺】","examples":["◆ 脳の血管が詰まり、手足がまひして動かない。「麻痹」","◆ 地震で交通機関がまひする。「癱瘓」"]},{"page":123,"word":"まるごと【丸ごと】","reading":"まるごと","meaning":"【丸ごと】","examples":["◆ リンゴを切らないで、丸ごとかじる。「整個、完整」"]},{"page":123,"word":"まるっきり","reading":"まるっきり","meaning":"","examples":["◆ 朝からずっと釣りをしているが、まるっきり釣れない。「全然、根本」"]},{"page":123,"word":"まるまる","reading":"まるまる","meaning":"","examples":["◆ まるまる３時間勉強しつづけた。「完全、全部、整整」","◆ 赤ん坊は、まるまると太っていた。「蜷曲」"]},{"page":123,"word":"まるめる【丸める】","reading":"まるめる","meaning":"【丸める】","examples":["◆ 大きな紙を丸めて筒に入れる。「揉成團」"]},{"page":123,"word":"まんじょう【満場】","reading":"まんじょう","meaning":"【満場】","examples":["◆ 提案は満場一致で可決された。「全場」"]},{"page":123,"word":"みあわせる【見合わせる】","reading":"みあわせる","meaning":"【見合わせる】","examples":["◆ 臺風が近づいているというので、出発を見合わせた。「暫緩、推遲」","◆ 諸條件を見合わせた上で決める。「比較、對照」"]},{"page":123,"word":"みおとす【見落とす】","reading":"みおとす","meaning":"【見落とす】","examples":["◆ 數字の間違いを見落とし、會議で指摘されて恥をかいた。「看漏、忽略過去」"]},{"page":123,"word":"みかく【味覚】","reading":"みかく","meaning":"【味覚】","examples":["◆ スイカは、夏の味覚として親しまれている。「味覺」"]},{"page":123,"word":"みぐるしい【見苦しい】","reading":"みぐるしい","meaning":"【見苦しい】","examples":["◆ 子供の前で、夫婦げんかをするのは見苦しい。「難看、沒面子」"]},{"page":123,"word":"みこみ【見込み】","reading":"みこみ","meaning":"【見込み】","examples":["◆ 雨は今日いっぱい降り続く見込みだ。「估計」","◆ 將來見込みのある人物。「希望」"]},{"page":123,"word":"みじん【微塵】","reading":"みじん","meaning":"【微塵】","examples":["◆ たまねぎをみじん切りにする。「碎末」","◆ もうけるつもりはみじんもない。「一點」"]},{"page":123,"word":"みすぼらしい","reading":"みすぼらしい","meaning":"","examples":["◆ 服裝はみすぼらしいが、彼は有名な學者だ。「寒酸、破舊」"]},{"page":123,"word":"みせびらかす","reading":"みせびらかす","meaning":"","examples":["◆ 新しい車を買ったので、みんなに見せびらかしている。「賣弄、炫耀」"]},{"page":123,"word":"みたす【満たす】","reading":"みたす","meaning":"【満たす】","examples":["◆ 大きなコップになみなみとビールを満たす。「充滿」","◆ 長い間の希望を満たす。「滿足」"]},{"page":123,"word":"みだす【亂す】","reading":"みだす","meaning":"【亂す】","examples":["◆ 風が吹いてきて、私の髪を亂した。「弄亂」"]},{"page":123,"word":"みぢか【身近】","reading":"みぢか","meaning":"【身近】","examples":["◆ 身近に知っている人がいないと、何かあった時に不安だ。「身邊、近旁」"]},{"page":123,"word":"みっしゅう【密集】","reading":"みっしゅう","meaning":"【密集】","examples":["◆ 密集した住宅地のため、火はまたたく間に広がった。「密集、稠密」"]},{"page":123,"word":"みっせつ【密接】","reading":"みっせつ","meaning":"【密接】","examples":["◆ 日本とアメリカは、経済的に密接な関係にある。「密切」"]},{"page":123,"word":"みつもり【見積り】","reading":"みつもり","meaning":"【見積り】","examples":["◆ 建設會社に、建築費の見積りを出させる。「估價」"]},{"page":124,"word":"みとおし【見通し】","reading":"みとおし","meaning":"【見通し】","examples":["◆ 建物は今週中に完成する見通しだ。「預料、推測」","◆ 見通しのきく場所。「瞭望、眺望」","◆ おまえの考えていることは何もかもお見通しだ。「看穿」"]},{"page":124,"word":"みなす【見なす】","reading":"みなす","meaning":"【見なす】","examples":["◆ 30分以上の遅刻は欠席とみなす。「看作、認爲」"]},{"page":124,"word":"みなり【身なり】","reading":"みなり","meaning":"【身なり】","examples":["◆ 立派な身なりをしていたので、お金持ちだと思った。「裝束、服飾」"]},{"page":124,"word":"みのうえ【身の上】","reading":"みのうえ","meaning":"【身の上】","examples":["◆ 彼は、少年時代に両親を失った不幸な身の上を語った。「身世、境遇」"]},{"page":124,"word":"みのがす【見逃す】","reading":"みのがす","meaning":"【見逃す】","examples":["◆ 子供のいたずらだから、見逃してやろう。「饒恕、寬恕」","◆ これは見逃せない映畫だ。「錯過看的機會」","◆ せっかくのいい機會を見逃した。「放過、放跑」"]},{"page":124,"word":"みのまわり【身の回り】","reading":"みのまわり","meaning":"【身の回り】","examples":["◆ 「火事だ!」という聲に、身の回りのものだけ持って逃げた。「身邊衣物、物品等」","◆ 身の回りの世話をする。「日常生活」","◆ 身の回りをきれいにしておく。「應該自己處理的事」"]},{"page":124,"word":"みはからう【見計らう】","reading":"みはからう","meaning":"【見計らう】","examples":["◆ 帰宅する時間を見計らって、友人を訪ねた。「斟酌、估計」"]},{"page":124,"word":"みはらし【見晴らし】","reading":"みはらし","meaning":"【見晴らし】","examples":["◆ 彼の家は丘の上に建っているので、見晴らしがいい。「眺望、景緻」"]},{"page":124,"word":"みぶり【身振り】","reading":"みぶり","meaning":"【身振り】","examples":["◆ 外國語が分らなくても、身振り手振りで何とか通じる。「姿態、動作」"]},{"page":124,"word":"みれん【未練】","reading":"みれん","meaning":"【未練】","examples":["◆ 仕事に未練はあったが、出産を機に會社を辭めることにした。「依戀、戀戀不捨」"]},{"page":124,"word":"みわたす【見渡す】","reading":"みわたす","meaning":"【見渡す】","examples":["◆ 大火事の被害にあった町は、見渡す限り焼け野原だった。「放眼望去」"]},{"page":124,"word":"むくち【無口】","reading":"むくち","meaning":"【無口】","examples":["◆ いつもは無口なのに、今日はうれしいことがあったのか、よくしゃべる。「沉默寡言」"]},{"page":124,"word":"むしる","reading":"むしる","meaning":"","examples":["◆ タラの幹物をむしって食べる。「撕、揪、拔」"]},{"page":124,"word":"むちゃ【無茶】","reading":"むちゃ","meaning":"【無茶】","examples":["◆ 若い人は、むちゃな運転をして事故を起こしやすい。「胡亂、亂來」"]},{"page":124,"word":"むだづかい【無駄遣い】","reading":"むだづかい","meaning":"【無駄遣い】","examples":["◆ 夏は雨が少なく、水不足になるので、水の無駄遣いはやめよう。「浪費」"]},{"page":124,"word":"むなしい【空しい】","reading":"むなしい","meaning":"【空しい】","examples":["◆ いくら働いても、生活が楽にならないので、空しい。「空虛」","◆ むなしく１時間待った。「白白、徒然」"]},{"page":124,"word":"むやみに【無闇に】","reading":"むやみに","meaning":"【無闇に】","examples":["◆ むやみに山の木を切ると、洪水の原因になる。「過度、過分」","◆ むやみに他人を信じてはいけない。「隨便、輕率」"]},{"page":124,"word":"むら【斑】","reading":"むら","meaning":"【斑】","examples":["◆ ペンキを塗る時、むらができないように注意しよう。「斑、不均勻」","◆ ペンキの塗り方にむらがあって、濃いところと薄いところがある。「不均勻、有斑點」","◆ 成績にむらがある。「參差不齊」"]},{"page":125,"word":"むろん【無論】","reading":"むろん","meaning":"【無論】","examples":["◆ 駅まで遠いと、通勤には無論、買い物にも不便だ。「不用說」"]},{"page":125,"word":"めいちゅう【命中】","reading":"めいちゅう","meaning":"【命中】","examples":["◆ 弾が命中して、鳥が落ちてきた。「命中」"]},{"page":125,"word":"めいはく【明白】","reading":"めいはく","meaning":"【明白】","examples":["◆ 調査の結果、川の水は予想以上に汚染されていることが明白になった。「明顯」"]},{"page":125,"word":"めいりょう【明瞭】","reading":"めいりょう","meaning":"【明瞭】","examples":["◆ 発音が不明瞭で、何を言っているのかよく聞き取れなかった。「明瞭、明確」"]},{"page":125,"word":"めくる【捲る】","reading":"めくる","meaning":"【捲る】","examples":["◆ 月が変わったので、カレンダーをめくる。「揭下、翻」"]},{"page":125,"word":"めざましい【目覚ましい】","reading":"めざましい","meaning":"【目覚ましい】","examples":["◆ 第二次世界大戦後、日本はめざましい発展を遂げた。「驚人、異常顯著」"]},{"page":125,"word":"めつき【目つき】","reading":"めつき","meaning":"【目つき】","examples":["◆ 父は厳しい目つきで、いたずらをした息子をにらんだ。「眼神」"]},{"page":125,"word":"めど【目処】","reading":"めど","meaning":"【目処】","examples":["◆ 工事が遅れていて、完成のめどがつかない。「目標」"]},{"page":125,"word":"めもり【目盛り】","reading":"めもり","meaning":"【目盛り】","examples":["◆ 太陽が朝から照りつけて、溫度計の目盛りが30度を超えた。「刻度」"]},{"page":125,"word":"めんする【面する】","reading":"めんする","meaning":"【面する】","examples":["◆ その部屋は大通りに面しているので、車の音がうるさい。「面對、面向」"]},{"page":125,"word":"めんぼく【面目】","reading":"めんぼく","meaning":"【面目】","examples":["◆ 先生の推薦で會社に入社したのだから、頑張らないと先生の面目が立たない。「臉面」"]},{"page":125,"word":"もうける【設ける】","reading":"もうける","meaning":"【設ける】","examples":["◆ 社內に保育所を設けたので、小さい子を持つ母親が働きやすくなった。「設立」"]},{"page":125,"word":"もうしいれる【申し入れる】","reading":"もうしいれる","meaning":"【申し入れる】","examples":["◆ 事故が多い交差點に信號をつけるように、警察に申し入れた。「提出意見」"]},{"page":125,"word":"もうしでる【申し出る】","reading":"もうしでる","meaning":"【申し出る】","examples":["◆ 急いでいる人は申し出てください。「報名、提出」"]},{"page":125,"word":"もうしぶん【申し分】","reading":"もうしぶん","meaning":"【申し分】","examples":["◆ 卒業論文は、申し分ないほどよくできています。「欠缺、缺點」"]},{"page":125,"word":"もがく","reading":"もがく","meaning":"","examples":["◆ 小さな子が、プールでおぼれそうになってもがいている。「掙扎」"]},{"page":125,"word":"もくろみ【目論見】","reading":"もくろみ","meaning":"【目論見】","examples":["◆ 競馬でひともうけしようというもくろみがはずれて、大損をした。「計劃、策劃、企圖」"]},{"page":125,"word":"もしくは【若しくは】","reading":"もしくは","meaning":"【若しくは】","examples":["◆ 解答用紙には、鉛筆もしくはシャープペンシルで記入すること。「或者」"]},{"page":125,"word":"もたらす【齎す】","reading":"もたらす","meaning":"【齎す】","examples":["◆ 投手力の充実が、このチームに優勝をもたらした。「帶來、造成」"]},{"page":125,"word":"もちきり【持ち切り】","reading":"もちきり","meaning":"【持ち切り】","examples":["◆ 町は、昨夜UFOが空に浮かんでいたという噂で持ち切りだ。「始終談一件事、淨談」"]},{"page":125,"word":"もっか【目下】","reading":"もっか","meaning":"【目下】","examples":["◆ その件については、もっか検討中なのでもう少しお待ちください。「當前、目前」"]},{"page":126,"word":"もっぱら【専ら】","reading":"もっぱら","meaning":"【専ら】","examples":["◆ 最近は忙しいので、もっぱら外食だ。「主要、淨」"]},{"page":126,"word":"もてなす【持て成す】","reading":"もてなす","meaning":"【持て成す】","examples":["◆ 外國からのお客様を、日本料理でもてなした。「款待、招待」"]},{"page":126,"word":"ものずき【物好き】","reading":"ものずき","meaning":"【物好き】","examples":["◆ お金にならない研究を、一生懸命やるなんて物好きな人だ。「好奇，好事（者）」"]},{"page":126,"word":"ものたりない【物足りない】","reading":"ものたりない","meaning":"【物足りない】","examples":["◆ 一泊だけではものたりない気がして、もう一日泊まることにした。「美中不足、不能令人十分滿意」"]},{"page":126,"word":"もはや【最早】","reading":"もはや","meaning":"【最早】","examples":["◆ 病気は、もはや治療できないほど進行していた。「事到如今已經」"]},{"page":126,"word":"もめる【揉める】","reading":"もめる","meaning":"【揉める】","examples":["◆ もうけたお金の配分をめぐって、仲間同士でもめた。「發生爭執、起糾紛」"]},{"page":126,"word":"もよおす【催す】","reading":"もよおす","meaning":"【催す】","examples":["◆ 運転中眠気を催したので、車を止めてしばらく眠った。「感覺要、有…徵兆」","◆ このホールでは2000人の宴會を催すことができる。「舉辦」"]},{"page":126,"word":"もらす【漏らす】","reading":"もらす","meaning":"【漏らす】","examples":["◆ 祕密を漏らさないように注意する。「泄漏」"]},{"page":126,"word":"もろい【脆い】","reading":"もろい","meaning":"【脆い】","examples":["◆ 雨で地盤がもろくなっているので、崖崩れに注意が必要だ。「易壞、脆弱」"]},{"page":126,"word":"もろに","reading":"もろに","meaning":"","examples":["◆ 小船が大波をもろに受けて、沈んでしまった。「迎面、迎頭」"]},{"page":126,"word":"やがい【野外】","reading":"やがい","meaning":"【野外】","examples":["◆ 雨のため、野外でのパーティーは中止になった。「野外」"]},{"page":126,"word":"やけに","reading":"やけに","meaning":"","examples":["◆ 今日はやけにお客が多くて、閉店前に売り切れてしまった。「多得厲害、異常」"]},{"page":126,"word":"やしなう【養う】","reading":"やしなう","meaning":"【養う】","examples":["◆ 夫の収入だけで家族４人を養っている。「養活」","◆ 自宅で病気を養う。「修養」","◆ 良い習慣を養う。「培養」"]},{"page":126,"word":"やしん【野心】","reading":"やしん","meaning":"【野心】","examples":["◆ 彼は入社した時から、社長になるという野心を持っていた。「野心」"]},{"page":126,"word":"やすっぽい【安っぽい】","reading":"やすっぽい","meaning":"【安っぽい】","examples":["◆ 華製と比べて、ビニール製の靴は安っぽく見える。「便宜貨、不值錢；俗氣、庸俗」"]},{"page":126,"word":"やせい【野生】","reading":"やせい","meaning":"【野生】","examples":["◆ 山に近い村には、時折、えさを求めて野生の猿がやってくる。「野生」"]},{"page":126,"word":"ややこしい","reading":"ややこしい","meaning":"","examples":["◆ 話すとややこしいので、図に書いて説明します。「複雜、麻煩」"]},{"page":126,"word":"やりとおす【遣り通す】","reading":"やりとおす","meaning":"【遣り通す】","examples":["◆ 一度やると決めたことはやりとおす。「做到底」"]},{"page":126,"word":"やりなおす【遣り直す】","reading":"やりなおす","meaning":"【遣り直す】","examples":["◆ 何度もやりなおす。「重做、再做」"]},{"page":127,"word":"ゆうずう【融通】","reading":"ゆうずう","meaning":"【融通】","examples":["◆ アパートを借りるのにお金が必要なので、親に融通してもらった。「通融」","◆ 融通のきかない人。「臨機應變」"]},{"page":127,"word":"ゆうぼう【有望】","reading":"ゆうぼう","meaning":"【有望】","examples":["◆ 將來有望な新人がチームに加わった。「有前途、有希望」"]},{"page":127,"word":"ゆがむ【歪む】","reading":"ゆがむ","meaning":"【歪む】","examples":["◆ あまりの痛みに、彼の顔がゆがんだ。「歪曲」"]},{"page":127,"word":"ゆさぶる【揺さぶる】","reading":"ゆさぶる","meaning":"【揺さぶる】","examples":["◆ 演奏のすばらしさに、心を揺さぶられた。「震撼」","◆ 幹を揺さぶって実を落とす。「搖動」"]},{"page":127,"word":"ゆすぐ【濯ぐ】","reading":"ゆすぐ","meaning":"【濯ぐ】","examples":["◆ うがいをすると同時に、口をゆすぐ。「漱、涮洗」"]},{"page":127,"word":"ゆとり","reading":"ゆとり","meaning":"","examples":["◆ 忙しい現代人には、ゆとりが欠けている。「餘裕、餘地」"]},{"page":127,"word":"ゆらぐ【揺らぐ】","reading":"ゆらぐ","meaning":"【揺らぐ】","examples":["◆ 風で木の葉が揺らいでいる。「搖動、搖晃」"]},{"page":127,"word":"ゆるむ【緩む】","reading":"ゆるむ","meaning":"【緩む】","examples":["◆ 靴のひもが緩んだので、結び直す。「鬆動」","◆ 仕事が一段落して気が緩む。「鬆懈」","◆ 制限が緩む。「緩和、放寬」"]},{"page":127,"word":"ようする【要する】","reading":"ようする","meaning":"【要する】","examples":["◆ その仕事には、少なくとも一週間を要する。「需要」"]},{"page":127,"word":"ようするに【要するに】","reading":"ようするに","meaning":"【要するに】","examples":["◆ 要するに彼があきらめればよいのだ。「總之」"]},{"page":127,"word":"よける【避ける】","reading":"よける","meaning":"【避ける】","examples":["◆ 水たまりがあったのでよけて通った。「躲避」"]},{"page":127,"word":"よそみ【餘所見】","reading":"よそみ","meaning":"【餘所見】","examples":["◆ 授業中、よそ見をしていて先生にしかられた。「東張西望」"]},{"page":127,"word":"よち【餘地】","reading":"よち","meaning":"【餘地】","examples":["◆ 避難所は住民たちでいっぱいで、足をのばす餘地もないほどだった。「空地、餘地」"]},{"page":127,"word":"よふかし【夜更かし】","reading":"よふかし","meaning":"【夜更かし】","examples":["◆ 友達とお酒を飲んで夜更かししてしまい、朝起きられなかった。「熬夜」"]},{"page":127,"word":"よふけ【夜更け】","reading":"よふけ","meaning":"【夜更け】","examples":["◆ テストの前日は、夜更けまで勉強していた。「深夜」"]},{"page":127,"word":"よほど【餘程】","reading":"よほど","meaning":"【餘程】","examples":["◆ あのおとなしい彼が怒るなんて、よほどのことがあったに違いない。「很、頗、相當」","◆ よほどやってみようかと思う。「很想、差一點就」"]},{"page":127,"word":"よりかかる【寄り掛かる】","reading":"よりかかる","meaning":"【寄り掛かる】","examples":["◆ 子供は疲れていたのか、いすの背によりかかって寢てしまった。「依靠」","◆ いつまでも親によりかかってはいられない。「依賴」"]}
+];
+
+const APP_KEY = 'n1_cards_premium_fixed_v1';
+const DAY_MS = 86400000;
+const MIN10 = 600000;
+
+let app = loadApp();
+let currentId = 0;
+let flipped = false;
+let filterMode = app.filterMode || 'due';
+currentId = 0;
+
+const $ = s => document.querySelector(s);
+
+function loadApp(){
+  try {
+    const raw = localStorage.getItem(APP_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch (e) {}
+  return { progress: {}, daily: {}, queues: {}, queueLimit: {}, currentId: 0, filterMode: 'due', dailyGoal: 20, dailyLimit: 20 };
+}
+
+function saveApp(){
+  app.currentId = currentId;
+  app.filterMode = filterMode;
+  if (!Number.isInteger(app.dailyGoal) || app.dailyGoal < 1) app.dailyGoal = 20;
+  if (!Number.isInteger(app.dailyLimit) || app.dailyLimit < 1) app.dailyLimit = 20;
+  localStorage.setItem(APP_KEY, JSON.stringify(app));
+}
+
+function todayStr(){
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+function getProgress(i){
+  if(!app.progress[i]) {
+    app.progress[i] = { stage:0, starred:false, dueAt:0, lastRate:'', lapses:0, history:[], seen:0 };
+  }
+  if(typeof app.progress[i].stage !== 'number') app.progress[i].stage = 0;
+  if(typeof app.progress[i].lapses !== 'number') app.progress[i].lapses = 0;
+  if(typeof app.progress[i].seen !== 'number') app.progress[i].seen = 0;
+  return app.progress[i];
+}
+
+const STAGE_DAYS = [1,3,7,15,30,60];
+function nextDueFromStage(stage){
+  const days = STAGE_DAYS[Math.max(0, Math.min(stage, STAGE_DAYS.length - 1))];
+  return Date.now() + days * 86400000;
+}
+
+function isDue(i){
+  const p = getProgress(i);
+  return !p.dueAt || p.dueAt <= Date.now();
+}
+
+function isReview(i){
+  const p = getProgress(i);
+  return p.lapses > 0 || (p.stage || 0) < 2;
+}
+
+
+function getTodayQueue(){
+  const t = todayStr();
+  if(!app.queues) app.queues = {};
+  if(!Array.isArray(app.queues[t])) app.queues[t] = [];
+  refillTodayQueue();
+  return app.queues[t];
+}
+
+function getTodayDoneSet(){
+  const t = todayStr();
+  const day = app.daily[t] || {};
+  return new Set(Object.keys(day).map(Number));
+}
+
+function getTodayRemainingQueue(){
+  const queue = getTodayQueue();
+  const done = getTodayDoneSet();
+  return queue.filter(i => !done.has(i));
+}
+
+function visibleIndexes(){
+  const all = cards.map((_,i)=>i);
+  if(filterMode === 'all') return all;
+  if(filterMode === 'star') return all.filter(i => getProgress(i).starred);
+  if(filterMode === 'review') return all.filter(i => isReview(i));
+  return getTodayRemainingQueue();
+}
+
+function ensureCurrent(arr){
+  if (!arr.length) return;
+  if(!arr.includes(currentId)) currentId = arr[0];
+}
+
+function safeCard(idx){
+  if (typeof idx !== 'number' || idx < 0 || idx >= cards.length) return null;
+  return cards[idx];
+}
+
+function render(){
+  const arr = visibleIndexes();
+  if(arr.length) ensureCurrent(arr);
+
+  const hasCards = arr.length > 0;
+  const idx = hasCards ? currentId : 0;
+  const c = hasCards ? safeCard(idx) : null;
+  const p = c ? getProgress(idx) : null;
+  const pos = hasCards ? arr.indexOf(idx) : -1;
+  const challengeBtn = document.getElementById('challengeBtn');
+
+  if (!hasCards) {
+    if (filterMode === 'due') {
+      $('#frontWord').innerHTML = '<div class="emptyCardText">今日已完成</div>';
+      $('#frontReading').textContent = '';
+      $('#backWord').textContent = '今日已完成';
+      $('#backMeaning').textContent = '太棒啦';
+      $('#backExamples').innerHTML = '<div style="margin-bottom:8px">• 今天的待練題目已全部完成。</div><div style="margin-bottom:8px">• 可以按下方「繼續挑戰」繼續學習。</div>';
+      $('#frontMeta').textContent = '完成';
+      $('#backMeta').textContent = '完成';
+      $('#starBtn').textContent = '收藏';
+      $('#starBtn').disabled = true;
+      $('#mainBtn').disabled = true;
+      $('#prevBtn').disabled = true;
+      $('#nextBtn').disabled = true;
+      flipped = false;
+      $('#flipCard').classList.remove('flipped');
+      $('#mainBtn').style.display = 'none';
+      $('#rateGrid').style.display = 'none';
+      if (challengeBtn) { challengeBtn.style.display = 'block'; challengeBtn.disabled = false; }
+      $('#progressBar').style.width = '100%';
+    } else {
+      $('#frontWord').innerHTML = '<div class="emptyCardText">這個清單目前沒有卡片。<br>可以切到「全部」或先收藏/標記卡片。</div>';
+      $('#frontReading').textContent = '';
+      $('#backWord').textContent = '目前沒有卡片';
+      $('#backMeaning').textContent = '';
+      $('#backExamples').innerHTML = '<div class="empty">目前這個分類是空的。</div>';
+      $('#frontMeta').textContent = '空清單';
+      $('#backMeta').textContent = '空清單';
+      $('#starBtn').textContent = '收藏';
+      $('#starBtn').disabled = true;
+      $('#mainBtn').disabled = true;
+      $('#prevBtn').disabled = true;
+      $('#nextBtn').disabled = true;
+      flipped = false;
+      $('#flipCard').classList.remove('flipped');
+      $('#mainBtn').style.display = 'block';
+      $('#rateGrid').style.display = 'none';
+      if (challengeBtn) { challengeBtn.style.display = 'none'; challengeBtn.disabled = false; }
+      $('#progressBar').style.width = '0%';
+    }
+  } else {
+    $('#frontWord').textContent = c.word;
+    $('#frontReading').textContent = c.reading || '';
+    $('#backWord').textContent = c.word;
+    $('#backMeaning').textContent = c.meaning || '（無額外註記）';
+    $('#backExamples').innerHTML = (c.examples||[]).length
+      ? (c.examples||[]).map(ex => `<div style="margin-bottom:8px">• ${ex}</div>`).join('')
+      : '<div class="empty">目前沒有例句。</div>';
+
+    $('#frontMeta').textContent = `第 ${pos + 1} 張 ・ 第 ${c.page} 頁`;
+    $('#backMeta').textContent = `第 ${pos + 1} 張 ・ 第 ${c.page} 頁`;
+    $('#flipCard').classList.toggle('flipped', flipped);
+    $('#mainBtn').style.display = flipped ? 'none' : 'block';
+    $('#rateGrid').style.display = flipped ? 'grid' : 'none';
+    if (challengeBtn) { challengeBtn.style.display = 'none'; challengeBtn.disabled = false; }
+    $('#starBtn').textContent = p.starred ? '★ 已收藏' : '☆ 收藏';
+    $('#starBtn').disabled = false;
+    $('#mainBtn').disabled = false;
+    $('#prevBtn').disabled = false;
+    $('#nextBtn').disabled = false;
+    $('#progressBar').style.width = `${Math.max(0, ((pos + 1) / Math.max(arr.length, 1)) * 100)}%`;
+  }
+
+  document.querySelectorAll('[data-filter]').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.filter === filterMode);
+  });
+
+  $('#dueCount').textContent = getTodayRemainingQueue().length;
+  $('#visibleCount').textContent = arr.length;
+  $('#streakCount').textContent = cards.filter((_,i)=>isReview(i)).length;
+
+  const today = Object.values(app.daily[todayStr()] || {});
+  $('#todaySeen').textContent = today.length;
+  $('#todayGood').textContent = today.filter(v => v === 'good').length;
+
+  renderDateHistory();
+  renderSearchList($('#searchInput') ? $('#searchInput').value : '');
+  saveApp();
+  renderDateHistory();
+  renderTodayGoalBadge();
+  renderStats();
+}
+
+function toggleFlip(){
+  if (!safeCard(currentId) || !visibleIndexes().length) return;
+  flipped = !flipped;
+  render();
+}
+
+function move(step){
+  const arr = visibleIndexes();
+  if(!arr.length) return;
+  const pos = arr.indexOf(currentId);
+  let next = pos + step;
+  if(next < 0) next = 0;
+  if(next >= arr.length) next = arr.length - 1;
+  currentId = arr[next];
+  flipped = false;
+  render();
+}
+
+function applyRate(idx, rate){
+  const p = getProgress(idx);
+  p.seen = (p.seen || 0) + 1;
+  p.lastRate = rate;
+  p.history = p.history || [];
+  p.history.push({ t: Date.now(), rate });
+  if (p.history.length > 50) p.history = p.history.slice(-50);
+
+  if(rate === 'good'){
+    p.stage = Math.min((p.stage || 0) + 1, STAGE_DAYS.length - 1);
+    p.dueAt = nextDueFromStage(p.stage);
+  } else {
+    p.lapses = (p.lapses || 0) + 1;
+    p.stage = 0;
+    p.dueAt = Date.now() + 10 * 60 * 1000;
+  }
+
+  const t = todayStr();
+  if(!app.daily[t]) app.daily[t] = {};
+  app.daily[t][idx] = rate;
+
+  const remaining = getTodayRemainingQueue().filter(i => i !== idx);
+  if (remaining.length) currentId = remaining[0];
+  flipped = false;
+  render();
+}
+
+function toggleStar(){
+  const p = getProgress(currentId);
+  p.starred = !p.starred;
+  render();
+}
+
+function speakCurrent(){
+  const c = safeCard(currentId);
+  if(!c || !('speechSynthesis' in window)) return;
+  const utter = new SpeechSynthesisUtterance(c.reading || c.word);
+  utter.lang = 'ja-JP';
+  utter.rate = 0.92;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(utter);
+}
+
+function openOverlay(id){
+  const el = document.getElementById(id);
+  if (el) el.classList.add('show');
+}
+
+function closeOverlay(id){
+  const el = document.getElementById(id);
+  if (el) el.classList.remove('show');
+}
+
+
+
+function getDailyLimit(){
+  return 20;
+}
+
+function getTodayQueueLimit(){
+  const t = todayStr();
+  if(!app.queueLimit) app.queueLimit = {};
+  if(!Number.isInteger(app.queueLimit[t]) || app.queueLimit[t] < 20) app.queueLimit[t] = 20;
+  return app.queueLimit[t];
+}
+
+function refillTodayQueue(){
+  const t = todayStr();
+  if(!app.queues) app.queues = {};
+  if(!Array.isArray(app.queues[t])) app.queues[t] = [];
+  const duePool = cards.map((_,i)=>i).filter(i => isDue(i));
+  const existing = new Set(app.queues[t]);
+  for(const idx of duePool){
+    if(app.queues[t].length >= getTodayQueueLimit()) break;
+    if(!existing.has(idx)){
+      app.queues[t].push(idx);
+      existing.add(idx);
+    }
+  }
+  saveApp();
+}
+
+function extendTodayQueue(extra = 5){
+  const t = todayStr();
+  if(!app.queueLimit) app.queueLimit = {};
+  app.queueLimit[t] = getTodayQueueLimit() + extra;
+  refillTodayQueue();
+  const remaining = getTodayRemainingQueue();
+  if(remaining.length){
+    currentId = remaining[0];
+  }
+  flipped = false;
+  render();
+}
+
+
+function getTodaySeenCount(){
+  const today = Object.values(app.daily[todayStr()] || {});
+  return today.length;
+}
+
+function renderTodayGoalBadge(){
+  const wrap = $('#todayGoalBadge');
+  const banner = $('#goalBanner');
+  const topWrap = $('#topGoalBadge');
+  if(!wrap) return;
+  const goal = getTodayGoal();
+  const seen = getTodaySeenCount();
+  const dueLeft = getTodayRemainingQueue().length;
+  const done = dueLeft === 0 || seen >= goal;
+
+  wrap.innerHTML = done
+    ? `<span class="badgePill">🏅 今日已達成 ${goal} 張目標</span>`
+    : `<span class="badgePill badgeMuted">今日進度 ${goal - dueLeft} / ${goal}</span>`;
+
+  if(topWrap){
+    topWrap.innerHTML = done
+      ? `<span class="badgePill">🏅 今日待練已完成</span>`
+      : '';
+  }
+
+  if(banner){
+    if(done){
+      banner.classList.add('show');
+    }else{
+      banner.classList.remove('show');
+    }
+  }
+}
+
+function jumpToKanaHead(head){
+  if(!head){
+    alert('請先選擇開頭字。');
+    return;
+  }
+  const idx = cards.findIndex(c => getKanaHead(c.word) === head);
+  if (idx < 0) {
+    alert('找不到這個開頭字。');
+    return;
+  }
+  currentId = idx;
+  flipped = false;
+  closeOverlay('searchOverlay');
+  render();
+}
+
+function getTodayGoal(){
+  return 20;
+}
+
+function getKanaHead(word){
+  if(!word) return '';
+  const pure = String(word).replace(/【.*?】/g, '').trim();
+  return pure.charAt(0);
+}
+
+function uniqueKanaHeads(){
+  const heads = [...new Set(cards.map(c => getKanaHead(c.word)).filter(Boolean))];
+  return heads.sort((a,b)=>a.localeCompare(b, 'ja'));
+}
+
+function populateKanaFilter(){
+  const sel = $('#kanaFilterSelect');
+  if(!sel) return;
+  const current = sel.value;
+  sel.innerHTML = '<option value="">依開頭字分類（全部）</option>' + uniqueKanaHeads().map(h => `<option value="${h}">${h} 行</option>`).join('');
+  if ([...sel.options].some(o => o.value === current)) sel.value = current;
+}
+
+function jumpToPage(page){
+  const pageNum = Number(page);
+  if (!Number.isInteger(pageNum)) return;
+  const idx = cards.findIndex(c => Number(c.page) === pageNum);
+  if (idx < 0) {
+    alert('找不到這個頁碼。');
+    return;
+  }
+  currentId = idx;
+  flipped = false;
+  closeOverlay('searchOverlay');
+  render();
+}
+
+function computeStreak(){
+  const dates = Object.keys(app.daily || {});
+  if(!dates.length) return 0;
+  let streak = 0;
+  const cursor = new Date();
+  cursor.setHours(0,0,0,0);
+  while(true){
+    const key = `${cursor.getFullYear()}-${String(cursor.getMonth()+1).padStart(2,'0')}-${String(cursor.getDate()).padStart(2,'0')}`;
+    if(app.daily[key] && Object.keys(app.daily[key]).length){
+      streak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    } else {
+      break;
+    }
+  }
+  return streak;
+}
+
+function renderStats(){
+  const learned = cards.filter((_,i)=>getProgress(i).seen > 0).length;
+  const mastered = cards.filter((_,i)=>getProgress(i).stage >= 3).length;
+  const learning = cards.filter((_,i)=>getProgress(i).seen > 0 && getProgress(i).stage < 3).length;
+  const unseen = cards.length - learned;
+  if($('#statLearned')) $('#statLearned').textContent = learned;
+  if($('#statMastered')) $('#statMastered').textContent = mastered;
+  if($('#statLearning')) $('#statLearning').textContent = learning;
+  if($('#statUnseen')) $('#statUnseen').textContent = unseen;
+  if($('#statStreak')) $('#statStreak').textContent = computeStreak();
+  if($('#statTotal')) $('#statTotal').textContent = cards.length;
+}
+
+function renderDateHistory(){
+  const wrap = $('#dateHistory');
+  if(!wrap) return;
+  const daily = app.daily || {};
+  const goal = getTodayGoal();
+
+  const dates = Object.keys(daily).sort((a,b)=> b.localeCompare(a));
+  renderTodayGoalBadge();
+
+  if(!dates.length){
+    wrap.innerHTML = '<div class="empty">目前還沒有日期紀錄。</div>';
+    return;
+  }
+
+  wrap.innerHTML = dates.map(date => {
+    const entries = daily[date] || {};
+    const values = Object.values(entries);
+    const seen = values.length;
+    const good = values.filter(v => v === 'good').length;
+    const goalDone = seen >= goal;
+    const badge = goalDone
+      ? '<span class="badgePill">🏅 達成徽章</span>'
+      : '<span class="badgePill badgeMuted">未達成</span>';
+    return `
+      <div class="historyCard">
+        <div class="historyTop">
+          <div class="historyDate">${date}</div>
+          ${badge}
+        </div>
+        <div class="historyMeta">
+          練習：${seen} 張<br>
+          記住：${good} 張<br>
+          每日目標：${goal} 張
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function renderSearchList(q){
+  const root = $('#searchList');
+  if (!root) return;
+  const term = (q || '').trim().toLowerCase();
+  const kana = ($('#kanaFilterSelect') && $('#kanaFilterSelect').value) ? $('#kanaFilterSelect').value : '';
+  const list = cards.map((c,i)=>({c,i})).filter(({c}) => {
+    const hitTerm = !term || [c.word, c.reading, c.meaning, ...(c.examples||[])].join(' ').toLowerCase().includes(term);
+    const hitKana = !kana || getKanaHead(c.word) === kana;
+    return hitTerm && hitKana;
+  });
+  if (!list.length) {
+    root.innerHTML = '<div class="empty">找不到符合的卡片。</div>';
+    return;
+  }
+  root.innerHTML = list.map(({c,i}) => `
+    <div class="item">
+      <div>
+        <div>${c.word}</div>
+        <div class="itemMeta">第 ${c.page} 頁 ・ ${c.reading || '—'}${c.meaning ? ' ・ ' + c.meaning : ''}</div>
+      </div>
+      <button class="ghostBtn" data-jump="${i}">查看</button>
+    </div>
+  `).join('');
+  root.querySelectorAll('[data-jump]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      currentId = Number(e.currentTarget.dataset.jump);
+      flipped = false;
+      closeOverlay('searchOverlay');
+      render();
+    });
+  });
+}
+
+function computeStreak(){
+  const dates = Object.keys(app.daily || {});
+  if(!dates.length) return 0;
+  let streak = 0;
+  const cursor = new Date();
+  cursor.setHours(0,0,0,0);
+  while(true){
+    const key = `${cursor.getFullYear()}-${String(cursor.getMonth()+1).padStart(2,'0')}-${String(cursor.getDate()).padStart(2,'0')}`;
+    if(app.daily[key] && Object.keys(app.daily[key]).length){
+      streak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    } else {
+      break;
+    }
+  }
+  return streak;
+}
+
+function renderStats(){
+  const learned = cards.filter((_,i)=>getProgress(i).seen > 0).length;
+  const mastered = cards.filter((_,i)=>getProgress(i).stage >= 3).length;
+  const learning = cards.filter((_,i)=>getProgress(i).seen > 0 && getProgress(i).stage < 3).length;
+  const unseen = cards.length - learned;
+  if($('#statLearned')) $('#statLearned').textContent = learned;
+  if($('#statMastered')) $('#statMastered').textContent = mastered;
+  if($('#statLearning')) $('#statLearning').textContent = learning;
+  if($('#statUnseen')) $('#statUnseen').textContent = unseen;
+  if($('#statStreak')) $('#statStreak').textContent = computeStreak();
+  if($('#statTotal')) $('#statTotal').textContent = cards.length;
+}
+
+function renderDateHistory(){
+  const root = $('#dateHistory');
+  if (!root) return;
+  const entries = Object.entries(app.daily || {}).sort((a,b)=>b[0].localeCompare(a[0]));
+  if (!entries.length) {
+    root.innerHTML = '<div class="empty">目前還沒有日期紀錄。</div>';
+    return;
+  }
+  root.innerHTML = entries.map(([date, info]) => {
+    const vals = Object.values(info);
+    const seen = vals.length;
+    const good = vals.filter(v => v === 'good').length;
+    const again = vals.filter(v => v === 'again').length;
+    return `
+      <div class="item">
+        <div>
+          <div>${date}</div>
+          <div class="itemMeta">練習 ${seen} 張 ・ 記住 ${good} 張 ・ 還不會 ${again} 張</div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function resetProgress(){
+  if(confirm('確定要重設所有進度嗎？')){
+    localStorage.removeItem(APP_KEY);
+    app = loadApp();
+    currentId = 0;
+    flipped = false;
+    filterMode = 'due';
+    render();
+  }
+}
+
+let touchStartX = null;
+$('#flipCard').addEventListener('click', () => toggleFlip());
+$('#flipCard').addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, { passive:true });
+$('#flipCard').addEventListener('touchend', e => {
+  if (touchStartX == null) return;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  if (Math.abs(dx) > 60) {
+    if (dx < 0) move(1);
+    else move(-1);
+  }
+  touchStartX = null;
+}, { passive:true });
+
+$('#mainBtn').addEventListener('click', toggleFlip);
+$('#prevBtn').addEventListener('click', () => move(-1));
+$('#nextBtn').addEventListener('click', () => move(1));
+$('#starBtn').addEventListener('click', toggleStar);
+$('#searchOpenBtn').addEventListener('click', () => { openOverlay('searchOverlay'); setTimeout(()=>$('#searchInput').focus(), 50); });
+$('#dateOpenBtn').addEventListener('click', () => openOverlay('dateOverlay'));
+$('#resetBtn').addEventListener('click', resetProgress);
+$('#searchInput').addEventListener('input', e => renderSearchList(e.target.value));
+document.querySelectorAll('[data-rate]').forEach(btn => {
+  btn.addEventListener('click', () => applyRate(currentId, btn.dataset.rate));
+});
+document.querySelectorAll('[data-filter]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterMode = btn.dataset.filter;
+    flipped = false;
+    render();
+  });
+});
+document.querySelectorAll('[data-close]').forEach(btn => {
+  btn.addEventListener('click', e => closeOverlay(e.currentTarget.dataset.close));
+});
+document.querySelectorAll('.overlay').forEach(el => {
+  el.addEventListener('click', e => {
+    if (e.target === el) el.classList.remove('show');
+  });
+});
+
+window.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') move(1);
+  if (e.key === 'ArrowLeft') move(-1);
+  if (e.key === ' ') { e.preventDefault(); toggleFlip(); }
+});
+
+
+populateKanaFilter();
+renderDateHistory();
+renderTodayGoalBadge();
+renderSearchList('');
+const searchInputEl = $('#searchInput');
+if (searchInputEl) searchInputEl.addEventListener('input', e => renderSearchList(e.target.value));
+const kanaFilterSel = $('#kanaFilterSelect');
+if (kanaFilterSel) kanaFilterSel.addEventListener('change', () => {
+  renderSearchList($('#searchInput').value);
+  if (kanaFilterSel.value) jumpToKanaHead(kanaFilterSel.value);
+});
+const clearKanaBtn = $('#clearKanaBtn');
+if (clearKanaBtn) clearKanaBtn.addEventListener('click', () => { $('#kanaFilterSelect').value=''; renderSearchList($('#searchInput').value); });
+const kanaJumpBtn = $('#kanaJumpBtn');
+if (kanaJumpBtn) kanaJumpBtn.addEventListener('click', () => jumpToKanaHead($('#kanaFilterSelect').value));
+const pageJumpBtn = $('#pageJumpBtn');
+if (pageJumpBtn) pageJumpBtn.addEventListener('click', () => jumpToPage($('#pageJumpInput').value));
+const pageJumpInput = $('#pageJumpInput');
+if (pageJumpInput) pageJumpInput.addEventListener('keydown', e => { if (e.key === 'Enter') jumpToPage(e.target.value); });
+const challengeBtn = document.getElementById('challengeBtn');
+if (challengeBtn) challengeBtn.addEventListener('click', () => extendTodayQueue(5));
+
+render();
+
+(function(){
+  const flipCardEl = document.getElementById('flipCard');
+  const backExamplesEl = document.getElementById('backExamples');
+  let touchMovedInExamples = false;
+  let startY = 0;
+  let startScrollTop = 0;
+
+  if (backExamplesEl) {
+    backExamplesEl.addEventListener('touchstart', function(e){
+      touchMovedInExamples = false;
+      startY = e.touches[0].clientY;
+      startScrollTop = backExamplesEl.scrollTop;
+      e.stopPropagation();
+    }, { passive: true });
+
+    backExamplesEl.addEventListener('touchmove', function(e){
+      touchMovedInExamples = true;
+      const currentY = e.touches[0].clientY;
+      const dy = currentY - startY;
+      const atTop = backExamplesEl.scrollTop <= 0;
+      const atBottom = backExamplesEl.scrollTop + backExamplesEl.clientHeight >= backExamplesEl.scrollHeight - 1;
+
+      // Keep the scroll inside the example area whenever possible.
+      if ((!atTop || dy < 0) && (!atBottom || dy > 0)) {
+        e.stopPropagation();
+      }
+    }, { passive: true });
+
+    backExamplesEl.addEventListener('wheel', function(e){
+      e.stopPropagation();
+    }, { passive: true });
+
+    backExamplesEl.addEventListener('click', function(e){
+      e.stopPropagation();
+    });
+
+    backExamplesEl.addEventListener('touchend', function(e){
+      e.stopPropagation();
+    }, { passive: true });
+  }
+
+  if (flipCardEl) {
+    flipCardEl.addEventListener('click', function(e){
+      if (e.target.closest('#backExamples')) {
+        e.stopPropagation();
+      }
+    }, true);
+  }
+})();
+
+</script>
+
+<div style="
+position:fixed;
+bottom:8px;
+right:10px;
+font-size:11px;
+letter-spacing:0.5px;
+opacity:0.35;
+color:#d8d0b0;
+font-family:'Noto Serif JP','Hiragino Mincho Pro',serif;
+pointer-events:none;
+user-select:none;">
+JC Design
+</div>
+
+</body>
+</html>
